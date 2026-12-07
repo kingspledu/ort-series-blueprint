@@ -1,0 +1,44 @@
+{
+  "schema_version": "2.0",
+  "series_id": "ORT_SERIES",
+  "rules": {
+    "source_integrity": [
+      "core_zip_count == 8",
+      "total_pdf_count == 252",
+      "storybook_pdf_count == 251",
+      "workbook_pdf_count == 1",
+      "total_pages == 5740",
+      "every_file_has_sha256",
+      "anomalies_recorded_without_fabrication"
+    ],
+    "ocr_integrity": [
+      "ocr_raw_never_overwritten",
+      "verified_text_stored_separately",
+      "every_block_linked_to_page_id",
+      "unverified_text_never_marked_human_verified",
+      "bbox_normalized_within_0_to_1"
+    ],
+    "structural_integrity": [
+      "pdf_page_index_separated_from_printed_page_number",
+      "page_count_matches_pdf_and_template",
+      "no_missing_page_roles",
+      "reading_order_references_valid_block_ids"
+    ],
+    "layout_and_rendering": [
+      "exact_stage_page_size_pt_preserved",
+      "no_text_overflow_in_slots",
+      "no_automatic_font_shrinking_on_overflow",
+      "no_unplanned_page_addition",
+      "no_illustration_clipping"
+    ],
+    "copyright_and_originality": [
+      "no_original_ort_story_sentences",
+      "no_original_ort_character_names",
+      "no_original_ort_logos_or_publisher_marks",
+      "independent_illustrations_and_brand_only"
+    ]
+  },
+  "forbidden_original_character_names_in_new_books": [
+    "Biff", "Chip", "Kipper", "Floppy", "Wilf", "Wilma", "Nadim", "Anneena", "Oxford Reading Tree"
+  ]
+}

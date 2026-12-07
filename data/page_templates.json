@@ -1,0 +1,354 @@
+{
+  "schema_version": "2.0",
+  "series_id": "ORT_SERIES",
+  "description": "Fixed-layout page templates and content slot constraints derived from ORT Series Blueprint v2.0 Section 7.",
+  "templates": {
+    "COVER_STANDARD": {
+      "template_id": "COVER_STANDARD",
+      "page_role": "cover",
+      "applicable_book_types": ["storybook"],
+      "applicable_stages": ["STAGE_1_PLUS", "STAGE_2", "STAGE_3", "STAGE_4", "STAGE_5", "STAGE_6", "STAGE_7", "STAGE_8"],
+      "slots": {
+        "series_brand": {
+          "slot_id": "COVER_BRAND",
+          "component_type": "series_logo",
+          "bbox_normalized": [0.07, 0.04, 0.68, 0.11],
+          "style_id": "STYLE_GUIDE_HEADING",
+          "max_words": 5,
+          "max_chars": 36,
+          "max_lines": 1,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "stage_badge": {
+          "slot_id": "COVER_STAGE_BADGE",
+          "component_type": "stage_badge",
+          "bbox_normalized": [0.70, 0.04, 0.93, 0.11],
+          "style_id": "STYLE_PAGE_NUMBER",
+          "max_words": 3,
+          "max_chars": 16,
+          "max_lines": 1,
+          "align": "center",
+          "allow_overflow": false
+        },
+        "book_title": {
+          "slot_id": "COVER_TITLE",
+          "component_type": "book_title",
+          "bbox_normalized": [0.08, 0.13, 0.92, 0.27],
+          "style_id": "STYLE_COVER_TITLE",
+          "max_words": 8,
+          "max_chars": 48,
+          "max_lines": 2,
+          "align": "center",
+          "allow_overflow": false
+        },
+        "cover_illustration": {
+          "slot_id": "COVER_ILLUSTRATION",
+          "component_type": "cover_illustration",
+          "bbox_normalized": [0.08, 0.29, 0.92, 0.86],
+          "allow_overflow": false
+        },
+        "author_credit": {
+          "slot_id": "COVER_CREDIT",
+          "component_type": "author_illustrator_credit",
+          "bbox_normalized": [0.08, 0.88, 0.92, 0.95],
+          "style_id": "STYLE_GUIDE_BODY",
+          "max_words": 12,
+          "max_chars": 72,
+          "max_lines": 2,
+          "align": "center",
+          "allow_overflow": false
+        }
+      }
+    },
+    "READING_GUIDE_STANDARD": {
+      "template_id": "READING_GUIDE_STANDARD",
+      "page_role": "reading_guide",
+      "applicable_book_types": ["storybook"],
+      "applicable_stages": ["STAGE_1_PLUS", "STAGE_2", "STAGE_3", "STAGE_4", "STAGE_5", "STAGE_6", "STAGE_7", "STAGE_8"],
+      "slots": {
+        "guide_title": {
+          "slot_id": "RG_HEADER",
+          "component_type": "stage_badge",
+          "bbox_normalized": [0.08, 0.06, 0.92, 0.12],
+          "style_id": "STYLE_GUIDE_HEADING",
+          "max_words": 8,
+          "max_chars": 50,
+          "max_lines": 1,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "before_reading": {
+          "slot_id": "RG_BEFORE",
+          "component_type": "before_reading",
+          "bbox_normalized": [0.08, 0.15, 0.92, 0.39],
+          "style_id": "STYLE_GUIDE_BODY",
+          "max_words": 65,
+          "max_chars": 400,
+          "max_lines": 8,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "during_reading": {
+          "slot_id": "RG_DURING",
+          "component_type": "during_reading",
+          "bbox_normalized": [0.08, 0.42, 0.92, 0.67],
+          "style_id": "STYLE_GUIDE_BODY",
+          "max_words": 65,
+          "max_chars": 400,
+          "max_lines": 8,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "about_the_words": {
+          "slot_id": "RG_WORDS",
+          "component_type": "about_the_words",
+          "bbox_normalized": [0.08, 0.70, 0.92, 0.92],
+          "style_id": "STYLE_GUIDE_BODY",
+          "max_words": 60,
+          "max_chars": 380,
+          "max_lines": 7,
+          "align": "left",
+          "allow_overflow": false
+        }
+      }
+    },
+    "STORY_PAGE_EARLY": {
+      "template_id": "STORY_PAGE_EARLY",
+      "page_role": "story_page",
+      "applicable_book_types": ["storybook"],
+      "applicable_stages": ["STAGE_1_PLUS", "STAGE_2", "STAGE_3"],
+      "slots": {
+        "story_illustration": {
+          "slot_id": "SP_EARLY_ILLUS",
+          "component_type": "story_illustration",
+          "bbox_normalized": [0.06, 0.04, 0.94, 0.72],
+          "allow_overflow": false
+        },
+        "story_caption": {
+          "slot_id": "SP_EARLY_CAPTION",
+          "component_type": "story_caption",
+          "bbox_normalized": [0.09, 0.75, 0.91, 0.90],
+          "style_id": "STYLE_STORY_CAPTION_EARLY",
+          "max_words": 18,
+          "max_chars": 100,
+          "max_lines": 3,
+          "max_sentences": 2,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "story_page_number": {
+          "slot_id": "SP_PAGE_NUM",
+          "component_type": "story_page_number",
+          "bbox_normalized": [0.44, 0.92, 0.56, 0.97],
+          "style_id": "STYLE_PAGE_NUMBER",
+          "max_words": 1,
+          "max_chars": 3,
+          "max_lines": 1,
+          "align": "center",
+          "allow_overflow": false
+        }
+      }
+    },
+    "STORY_PAGE_MID": {
+      "template_id": "STORY_PAGE_MID",
+      "page_role": "story_page",
+      "applicable_book_types": ["storybook"],
+      "applicable_stages": ["STAGE_4", "STAGE_5"],
+      "slots": {
+        "story_illustration": {
+          "slot_id": "SP_MID_ILLUS",
+          "component_type": "story_illustration",
+          "bbox_normalized": [0.06, 0.04, 0.94, 0.66],
+          "allow_overflow": false
+        },
+        "story_caption": {
+          "slot_id": "SP_MID_CAPTION",
+          "component_type": "story_caption",
+          "bbox_normalized": [0.08, 0.69, 0.92, 0.90],
+          "style_id": "STYLE_STORY_CAPTION_MID",
+          "max_words": 45,
+          "max_chars": 260,
+          "max_lines": 5,
+          "max_sentences": 4,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "story_page_number": {
+          "slot_id": "SP_PAGE_NUM",
+          "component_type": "story_page_number",
+          "bbox_normalized": [0.44, 0.92, 0.56, 0.97],
+          "style_id": "STYLE_PAGE_NUMBER",
+          "max_words": 1,
+          "max_chars": 3,
+          "max_lines": 1,
+          "align": "center",
+          "allow_overflow": false
+        }
+      }
+    },
+    "STORY_PAGE_UPPER": {
+      "template_id": "STORY_PAGE_UPPER",
+      "page_role": "story_page",
+      "applicable_book_types": ["storybook"],
+      "applicable_stages": ["STAGE_6", "STAGE_7", "STAGE_8"],
+      "slots": {
+        "story_illustration": {
+          "slot_id": "SP_UPPER_ILLUS",
+          "component_type": "story_illustration",
+          "bbox_normalized": [0.06, 0.04, 0.94, 0.54],
+          "allow_overflow": false
+        },
+        "story_caption": {
+          "slot_id": "SP_UPPER_CAPTION",
+          "component_type": "story_caption",
+          "bbox_normalized": [0.08, 0.57, 0.92, 0.90],
+          "style_id": "STYLE_STORY_CAPTION_UPPER",
+          "max_words": 110,
+          "max_chars": 640,
+          "max_lines": 10,
+          "max_sentences": 8,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "story_page_number": {
+          "slot_id": "SP_PAGE_NUM",
+          "component_type": "story_page_number",
+          "bbox_normalized": [0.44, 0.92, 0.56, 0.97],
+          "style_id": "STYLE_PAGE_NUMBER",
+          "max_words": 1,
+          "max_chars": 3,
+          "max_lines": 1,
+          "align": "center",
+          "allow_overflow": false
+        }
+      }
+    },
+    "AFTER_READING_STANDARD": {
+      "template_id": "AFTER_READING_STANDARD",
+      "page_role": "after_reading",
+      "applicable_book_types": ["storybook"],
+      "applicable_stages": ["STAGE_1_PLUS", "STAGE_2", "STAGE_3", "STAGE_4", "STAGE_5", "STAGE_6", "STAGE_7", "STAGE_8"],
+      "slots": {
+        "after_reading_title": {
+          "slot_id": "AR_TITLE",
+          "component_type": "after_reading_prompt",
+          "bbox_normalized": [0.08, 0.06, 0.92, 0.12],
+          "style_id": "STYLE_GUIDE_HEADING",
+          "max_words": 6,
+          "max_chars": 40,
+          "max_lines": 1,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "comprehension_questions": {
+          "slot_id": "AR_QUESTIONS",
+          "component_type": "after_reading_prompt",
+          "bbox_normalized": [0.08, 0.15, 0.92, 0.58],
+          "style_id": "STYLE_GUIDE_BODY",
+          "max_words": 110,
+          "max_chars": 680,
+          "max_lines": 14,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "followup_activity": {
+          "slot_id": "AR_FOLLOWUP",
+          "component_type": "after_reading_prompt",
+          "bbox_normalized": [0.08, 0.61, 0.92, 0.80],
+          "style_id": "STYLE_GUIDE_BODY",
+          "max_words": 60,
+          "max_chars": 360,
+          "max_lines": 6,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "copyright_notice": {
+          "slot_id": "AR_COPYRIGHT",
+          "component_type": "copyright_publication_text",
+          "bbox_normalized": [0.08, 0.84, 0.92, 0.95],
+          "style_id": "STYLE_COPYRIGHT",
+          "max_words": 50,
+          "max_chars": 320,
+          "max_lines": 4,
+          "align": "left",
+          "allow_overflow": false
+        }
+      }
+    },
+    "END_MATTER_STANDARD": {
+      "template_id": "END_MATTER_STANDARD",
+      "page_role": "end_matter",
+      "applicable_book_types": ["storybook"],
+      "applicable_stages": ["STAGE_1_PLUS", "STAGE_2", "STAGE_3", "STAGE_4", "STAGE_5", "STAGE_6", "STAGE_7", "STAGE_8"],
+      "slots": {
+        "series_brand": {
+          "slot_id": "EM_BRAND",
+          "component_type": "series_logo",
+          "bbox_normalized": [0.08, 0.06, 0.68, 0.13],
+          "style_id": "STYLE_GUIDE_HEADING",
+          "max_words": 5,
+          "max_chars": 36,
+          "max_lines": 1,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "stage_badge": {
+          "slot_id": "EM_STAGE",
+          "component_type": "stage_badge",
+          "bbox_normalized": [0.70, 0.06, 0.92, 0.13],
+          "style_id": "STYLE_PAGE_NUMBER",
+          "max_words": 3,
+          "max_chars": 16,
+          "max_lines": 1,
+          "align": "center",
+          "allow_overflow": false
+        },
+        "book_title": {
+          "slot_id": "EM_TITLE",
+          "component_type": "book_title",
+          "bbox_normalized": [0.08, 0.17, 0.92, 0.25],
+          "style_id": "STYLE_GUIDE_HEADING",
+          "max_words": 8,
+          "max_chars": 48,
+          "max_lines": 2,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "book_summary": {
+          "slot_id": "EM_SUMMARY",
+          "component_type": "book_summary",
+          "bbox_normalized": [0.08, 0.28, 0.92, 0.50],
+          "style_id": "STYLE_GUIDE_BODY",
+          "max_words": 55,
+          "max_chars": 340,
+          "max_lines": 7,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "vocabulary_list": {
+          "slot_id": "EM_VOCAB",
+          "component_type": "vocabulary_list",
+          "bbox_normalized": [0.08, 0.54, 0.92, 0.74],
+          "style_id": "STYLE_GUIDE_BODY",
+          "max_words": 40,
+          "max_chars": 260,
+          "max_lines": 5,
+          "align": "left",
+          "allow_overflow": false
+        },
+        "publisher_mark": {
+          "slot_id": "EM_PUBLISHER",
+          "component_type": "publisher_mark",
+          "bbox_normalized": [0.08, 0.82, 0.92, 0.93],
+          "style_id": "STYLE_COPYRIGHT",
+          "max_words": 30,
+          "max_chars": 200,
+          "max_lines": 3,
+          "align": "left",
+          "allow_overflow": false
+        }
+      }
+    }
+  }
+}

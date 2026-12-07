@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.0",
+  "series_id": "ORT_SERIES",
+  "description": "Content generation rules for independent original storybooks following ORT Series Blueprint v2.0 Section 11.",
+  "fixed_elements": [
+    "selected_book_page_count",
+    "page_sequence_and_roles",
+    "exact_stage_page_size_pt",
+    "layout_template_and_slot_bboxes",
+    "component_types_and_counts",
+    "slot_line_and_word_limits",
+    "stage_language_complexity_band"
+  ],
+  "variable_elements": [
+    "original_story_theme",
+    "original_characters_and_designs",
+    "original_setting_and_plot",
+    "original_vocabulary_and_sentences",
+    "original_dialogue",
+    "original_illustrations",
+    "original_before_during_after_questions",
+    "independent_brand_and_imprint"
+  ],
+  "prohibitions": [
+    "Never reuse original ORT sentences with minor word swaps.",
+    "Never replicate distinctive plot beats from original ORT titles.",
+    "Never use original ORT character names, logos, or illustrations.",
+    "Never assign arbitrary Lexile/grade levels without measured text data.",
+    "Never auto-shrink font sizes or add extra pages to solve text overflow."
+  ],
+  "stage_generation_bands": {
+    "STAGE_1_PLUS": {
+      "default_page_count": 12,
+      "story_page_count": 8,
+      "page_size_pt": [475.7, 543.6],
+      "story_template_id": "STORY_PAGE_EARLY",
+      "words_per_story_page_range": [2, 14],
+      "max_sentence_words": 8,
+      "target_features": ["high repetition", "present/simple past", "high-frequency sight words", "strong illustration-text match"]
+    },
+    "STAGE_4": {
+      "default_page_count": 20,
+      "alternate_page_count": 28,
+      "story_page_count": 16,
+      "page_size_pt": [472.8, 543.6],
+      "story_template_id": "STORY_PAGE_MID",
+      "words_per_story_page_range": [12, 38],
+      "max_sentence_words": 14,
+      "target_features": ["dialogue with quotation marks", "clear cause-and-effect sequence", "compound sentences with and/but/so"]
+    },
+    "STAGE_8": {
+      "default_page_count": 36,
+      "story_page_count": 32,
+      "page_size_pt": [464.4, 611.5],
+      "story_template_id": "STORY_PAGE_UPPER",
+      "words_per_story_page_range": [35, 95],
+      "max_sentence_words": 22,
+      "target_features": ["multi-paragraph narrative", "complex clauses", "varied dialogue tags", "inference-based comprehension questions"]
+    }
+  }
+}

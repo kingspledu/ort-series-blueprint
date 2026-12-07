@@ -1,0 +1,157 @@
+{
+  "schema_version": "2.0",
+  "series_id": "ORT_SERIES",
+  "scan_limitation_note": "Source PDFs are single-image scanned pages with no embedded text or font objects. Page sizes are verified directly from PDF MediaBox; typography and color tokens are measured/estimated from scan imagery with explicit confidence metadata.",
+  "page_size_groups_pt": {
+    "SIZE_GROUP_S1P": {
+      "width_pt": 475.7,
+      "height_pt": 543.6,
+      "aspect_ratio": 0.875,
+      "applicable_stages": ["STAGE_1_PLUS"],
+      "measurement_method": "pdf_mediabox_exact",
+      "confidence": 1.0
+    },
+    "SIZE_GROUP_S2_A": {
+      "width_pt": 472.8,
+      "height_pt": 546.5,
+      "aspect_ratio": 0.865,
+      "applicable_stages": ["STAGE_2"],
+      "measurement_method": "pdf_mediabox_exact",
+      "confidence": 1.0
+    },
+    "SIZE_GROUP_S2_B": {
+      "width_pt": 475.7,
+      "height_pt": 546.5,
+      "aspect_ratio": 0.870,
+      "applicable_stages": ["STAGE_2"],
+      "measurement_method": "pdf_mediabox_exact",
+      "confidence": 1.0
+    },
+    "SIZE_GROUP_S3_S5": {
+      "width_pt": 472.8,
+      "height_pt": 543.6,
+      "aspect_ratio": 0.870,
+      "applicable_stages": ["STAGE_3", "STAGE_4", "STAGE_5"],
+      "measurement_method": "pdf_mediabox_exact",
+      "confidence": 1.0
+    },
+    "SIZE_GROUP_S6_S8": {
+      "width_pt": 464.4,
+      "height_pt": 611.5,
+      "aspect_ratio": 0.759,
+      "applicable_stages": ["STAGE_6", "STAGE_7", "STAGE_8"],
+      "measurement_method": "pdf_mediabox_exact",
+      "confidence": 1.0
+    },
+    "SIZE_GROUP_WORKBOOK_A4": {
+      "width_pt": 595.0,
+      "height_pt": 842.0,
+      "aspect_ratio": 0.707,
+      "applicable_stages": ["STAGE_1_PLUS"],
+      "book_type": "workbook",
+      "measurement_method": "pdf_mediabox_exact",
+      "confidence": 1.0
+    }
+  },
+  "typography": {
+    "STYLE_COVER_TITLE": {
+      "font_family_guess": "Rounded Geometric Sans (Infant / Primary School Sans)",
+      "substitute_font": "Helvetica-Bold",
+      "size_pt": 28,
+      "line_height_pt": 33,
+      "align": "center",
+      "measurement_method": "visual_scan_estimation",
+      "confidence": 0.75
+    },
+    "STYLE_STORY_CAPTION_EARLY": {
+      "applicable_stages": ["STAGE_1_PLUS", "STAGE_2", "STAGE_3"],
+      "font_family_guess": "Primary Infant Sans (single-story a/g)",
+      "substitute_font": "Helvetica",
+      "size_pt": 18,
+      "line_height_pt": 25,
+      "align": "left",
+      "measurement_method": "visual_scan_estimation",
+      "confidence": 0.8
+    },
+    "STYLE_STORY_CAPTION_MID": {
+      "applicable_stages": ["STAGE_4", "STAGE_5"],
+      "font_family_guess": "Primary Infant Sans (single-story a/g)",
+      "substitute_font": "Helvetica",
+      "size_pt": 14.5,
+      "line_height_pt": 20,
+      "align": "left",
+      "measurement_method": "visual_scan_estimation",
+      "confidence": 0.8
+    },
+    "STYLE_STORY_CAPTION_UPPER": {
+      "applicable_stages": ["STAGE_6", "STAGE_7", "STAGE_8"],
+      "font_family_guess": "Clean Humanist / Primary Reader Sans",
+      "substitute_font": "Helvetica",
+      "size_pt": 12.5,
+      "line_height_pt": 17.5,
+      "align": "left",
+      "measurement_method": "visual_scan_estimation",
+      "confidence": 0.8
+    },
+    "STYLE_GUIDE_HEADING": {
+      "font_family_guess": "Bold Sans-Serif",
+      "substitute_font": "Helvetica-Bold",
+      "size_pt": 13,
+      "line_height_pt": 17,
+      "align": "left",
+      "measurement_method": "visual_scan_estimation",
+      "confidence": 0.75
+    },
+    "STYLE_GUIDE_BODY": {
+      "font_family_guess": "Regular Sans-Serif",
+      "substitute_font": "Helvetica",
+      "size_pt": 10,
+      "line_height_pt": 14,
+      "align": "left",
+      "measurement_method": "visual_scan_estimation",
+      "confidence": 0.75
+    },
+    "STYLE_PAGE_NUMBER": {
+      "font_family_guess": "Primary Sans-Serif",
+      "substitute_font": "Helvetica-Bold",
+      "size_pt": 11,
+      "line_height_pt": 13,
+      "align": "center",
+      "measurement_method": "visual_scan_estimation",
+      "confidence": 0.8
+    },
+    "STYLE_COPYRIGHT": {
+      "font_family_guess": "Small Sans-Serif",
+      "substitute_font": "Helvetica",
+      "size_pt": 7.5,
+      "line_height_pt": 10,
+      "align": "left",
+      "measurement_method": "visual_scan_estimation",
+      "confidence": 0.7
+    }
+  },
+  "color_palette": {
+    "paper_background": "#FFFFFF",
+    "ink_primary": "#1A1A1A",
+    "ink_secondary": "#4A5568",
+    "guide_box_bg": "#F4F7FB",
+    "guide_border": "#CBD5E1",
+    "stage_accent_colors": {
+      "STAGE_1_PLUS": "#E53E3E",
+      "STAGE_2": "#DD6B20",
+      "STAGE_3": "#D69E2E",
+      "STAGE_4": "#38A169",
+      "STAGE_5": "#319795",
+      "STAGE_6": "#3182CE",
+      "STAGE_7": "#5A67D8",
+      "STAGE_8": "#805AD5"
+    },
+    "measurement_method": "independent_creation_palette_inspired_by_stage_coding",
+    "confidence": 0.9
+  },
+  "margins_normalized": {
+    "story_page": { "top": 0.04, "bottom": 0.05, "left": 0.07, "right": 0.07 },
+    "reading_guide": { "top": 0.06, "bottom": 0.06, "left": 0.08, "right": 0.08 },
+    "cover": { "top": 0.05, "bottom": 0.05, "left": 0.06, "right": 0.06 }
+  }
+}

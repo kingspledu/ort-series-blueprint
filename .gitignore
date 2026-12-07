@@ -1,0 +1,14 @@
+# Exclude copyrighted source archives, scans, raw OCR, and local-path manifests
+source/
+page-scans/
+ocr/
+data/books/
+data/pages/
+data/book_master.json
+data/page_master.json
+manifest/
+assets/source_page_images/
+assets/source_crops/
+__pycache__/
+*.pyc
+.DS_Store

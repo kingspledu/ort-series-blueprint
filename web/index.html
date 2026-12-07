@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORT Series Blueprint v2.0 — AI Reference Workspace</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <aside>
+    <h1>ORT Series Blueprint</h1>
+    <div class="subtitle">Stage 1+–8 Reference &amp; Studio (v2.0)</div>
+    <button class="nav-btn active" data-sec="overview">1. Series Overview</button>
+    <button class="nav-btn" data-sec="archive">2. Source Archive (252)</button>
+    <button class="nav-btn" data-sec="stages">3. Stage Comparison</button>
+    <button class="nav-btn" data-sec="viewer">4. Page Viewer &amp; OCR Overlay</button>
+    <button class="nav-btn" data-sec="review">5. OCR Review Queue</button>
+    <button class="nav-btn" data-sec="templates">6. Page Blueprint &amp; Design</button>
+    <button class="nav-btn" data-sec="components">7. Component Library</button>
+    <button class="nav-btn" data-sec="preview">8. Live Pilot Preview</button>
+    <button class="nav-btn" data-sec="validation">9. Validation &amp; Exports</button>
+  </aside>
+
+  <main>
+    <section id="sec-overview" class="section active">
+      <h2>Series Overview</h2>
+      <div id="overview-cards" class="grid-4"></div>
+      <h3>Source Anomalies &amp; Integrity Tracking</h3>
+      <div id="overview-anomalies" class="card"></div>
+    </section>
+
+    <section id="sec-archive" class="section">
+      <h2>Source Archive (252 Core PDFs)</h2>
+      <div class="controls">
+        <input id="archive-search" type="text" placeholder="Search title, ORT code, book_id..." style="min-width:260px;" />
+        <select id="archive-stage"><option value="">All Stages</option></select>
+        <select id="archive-type">
+          <option value="">All Types</option>
+          <option value="storybook">Storybook</option>
+          <option value="workbook">Workbook</option>
+        </select>
+      </div>
+      <div id="archive-table-wrap"></div>
+    </section>
+
+    <section id="sec-stages" class="section">
+      <h2>Stage Comparison (Stage 1+ to Stage 8)</h2>
+      <div id="stages-table-wrap"></div>
+    </section>
+
+    <section id="sec-viewer" class="section">
+      <h2>Page Viewer &amp; Live OCR Bounding-Box Overlay</h2>
+      <div class="controls">
+        <select id="viewer-book"></select>
+        <select id="viewer-page"></select>
+        <label style="font-size:13px;"><input type="checkbox" id="toggle-boxes" checked /> Show OCR Bounding Boxes</label>
+      </div>
+      <div class="viewer-split">
+        <div>
+          <div class="page-stage" id="page-stage">
+            <img id="viewer-img" alt="Original scan page" />
+            <svg id="viewer-svg" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg>
+          </div>
+          <div id="viewer-meta" class="card" style="margin-top:12px;"></div>
+        </div>
+        <div id="viewer-blocks" class="card"></div>
+      </div>
+    </section>
+
+    <section id="sec-review" class="section">
+      <h2>OCR Review Queue (Lowest Confidence First)</h2>
+      <p style="color:var(--muted);font-size:13px;">Raw OCR is never auto-promoted to <code>human_verified</code>. Items below 0.78 confidence are prioritized here for visual inspection.</p>
+      <div id="review-table-wrap"></div>
+    </section>
+
+    <section id="sec-templates" class="section">
+      <h2>Page Blueprint Templates &amp; Design Tokens</h2>
+      <div id="templates-wrap"></div>
+      <h3>Design Tokens (PDF Sizes &amp; Typography)</h3>
+      <div id="design-wrap"></div>
+    </section>
+
+    <section id="sec-components" class="section">
+      <h2>Component Library</h2>
+      <div id="components-wrap"></div>
+    </section>
+
+    <section id="sec-preview" class="section">
+      <h2>Live Pilot Preview (Independent Original Creations)</h2>
+      <div class="controls">
+        <select id="preview-book">
+          <option value="NEW_S1P_PILOT_001_MINA_AND_THE_RED_KITE">Stage 1+ (12p) — Mina and the Red Kite</option>
+          <option value="NEW_S4_PILOT_001_THE_LANTERN_IN_THE_ATTIC">Stage 4 (20p) — The Lantern in the Attic</option>
+        </select>
+        <a id="preview-pdf-link" class="badge b-info" target="_blank" style="padding:8px 12px;text-decoration:none;">Open Rendered PDF</a>
+      </div>
+      <div id="preview-grid" class="preview-grid"></div>
+    </section>
+
+    <section id="sec-validation" class="section">
+      <h2>Validation Report &amp; JSON Exports</h2>
+      <div id="validation-wrap"></div>
+      <h3>Direct Reference JSON Downloads</h3>
+      <div class="card" style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a class="badge b-info" href="../manifest/source_manifest.json" target="_blank">source_manifest.json</a>
+        <a class="badge b-info" href="../manifest/source_anomalies.json" target="_blank">source_anomalies.json</a>
+        <a class="badge b-info" href="../data/series_master.json" target="_blank">series_master.json</a>
+        <a class="badge b-info" href="../data/stage_profiles.json" target="_blank">stage_profiles.json</a>
+        <a class="badge b-info" href="../data/page_templates.json" target="_blank">page_templates.json</a>
+        <a class="badge b-info" href="../data/components/components.json" target="_blank">components.json</a>
+        <a class="badge b-info" href="../data/design/design_tokens.json" target="_blank">design_tokens.json</a>
+        <a class="badge b-info" href="../ocr/raw/ocr_raw.json" target="_blank">ocr_raw.json</a>
+        <a class="badge b-info" href="../validation/reports/validation_report.json" target="_blank">validation_report.json</a>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+{
+  "schema_version": "2.0",
+  "generated_at": "2026-12-07T06:05:38.153315+00:00",
+  "checks": {
+    "source_integrity": {
+      "core_zip_count_is_8": true,
+      "total_pdf_count_is_252": true,
+      "storybook_pdf_count_is_251": true,
+      "workbook_pdf_count_is_1": true,
+      "total_pages_is_5740": true,
+      "all_files_have_sha256": true,
+      "ort022_duplicate_recorded": true,
+      "ort048_missing_recorded": true,
+      "ort169_missing_recorded": true,
+      "unique_book_ids": true
+    },
+    "page_json_validation": {
+      "total_page_jsons_checked": 35,
+      "valid_count": 35,
+      "invalid_count": 0,
+      "ocr_verification_policy_violations": 0
+    },
+    "new_original_books": [
+      {
+        "book_id": "NEW_S1P_PILOT_001_MINA_AND_THE_RED_KITE",
+        "target_stage_id": "STAGE_1_PLUS",
+        "page_count": 12,
+        "status": "PASS",
+        "errors": []
+      },
+      {
+        "book_id": "NEW_S4_PILOT_001_THE_LANTERN_IN_THE_ATTIC",
+        "target_stage_id": "STAGE_4",
+        "page_count": 20,
+        "status": "PASS",
+        "errors": []
+      }
+    ]
+  },
+  "errors": [],
+  "warnings": [],
+  "overall_status": "PASS"
+}

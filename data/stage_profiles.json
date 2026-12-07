@@ -1,0 +1,257 @@
+{
+  "schema_version": "2.0",
+  "series_id": "ORT_SERIES",
+  "generated_at": "2026-12-07T05:50:30.403332+00:00",
+  "stages": [
+    {
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_zip": "ORT_Stage1+-20261206T132234Z-1-001.zip",
+      "total_pdf_count": 49,
+      "source_book_count": 48,
+      "workbook_count": 1,
+      "total_storybook_pages": 600,
+      "total_workbook_pages": 72,
+      "page_count_distribution": {
+        "12": 42,
+        "16": 6
+      },
+      "page_size_distribution_pt": {
+        "475.7x543.6": 48
+      },
+      "language_profile": {
+        "total_words": 22,
+        "unique_words": null,
+        "word_repetition_rate": 0.1363,
+        "average_sentence_length": 5.5,
+        "maximum_sentence_length": 7,
+        "average_words_per_story_page": 5.5,
+        "dialogue_ratio": null,
+        "high_frequency_word_ratio": null,
+        "decodable_pattern_profile": []
+      },
+      "learning_features": [],
+      "evidence_status": "pilot_ocr_measured_unverified",
+      "pilot_sample_books": [
+        "ORT_S1P_ORT001_HIDE_AND_SEEK",
+        "ORT_S1P_ORT013_THE_SANDCASTLE"
+      ]
+    },
+    {
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_zip": "ORT Stage 2-20261206T132232Z-1-001.zip",
+      "total_pdf_count": 48,
+      "source_book_count": 48,
+      "workbook_count": 0,
+      "total_storybook_pages": 960,
+      "total_workbook_pages": 0,
+      "page_count_distribution": {
+        "20": 48
+      },
+      "page_size_distribution_pt": {
+        "475.7x546.5": 12,
+        "472.8x546.5": 36
+      },
+      "language_profile": {
+        "total_words": null,
+        "unique_words": null,
+        "word_repetition_rate": null,
+        "average_sentence_length": null,
+        "maximum_sentence_length": null,
+        "average_words_per_story_page": null,
+        "dialogue_ratio": null,
+        "high_frequency_word_ratio": null,
+        "decodable_pattern_profile": []
+      },
+      "learning_features": [],
+      "evidence_status": "pending_text_analysis"
+    },
+    {
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_zip": "ORT Stage 3-20261206T132238Z-1-001.zip",
+      "total_pdf_count": 36,
+      "source_book_count": 36,
+      "workbook_count": 0,
+      "total_storybook_pages": 720,
+      "total_workbook_pages": 0,
+      "page_count_distribution": {
+        "20": 36
+      },
+      "page_size_distribution_pt": {
+        "472.8x543.6": 36
+      },
+      "language_profile": {
+        "total_words": null,
+        "unique_words": null,
+        "word_repetition_rate": null,
+        "average_sentence_length": null,
+        "maximum_sentence_length": null,
+        "average_words_per_story_page": null,
+        "dialogue_ratio": null,
+        "high_frequency_word_ratio": null,
+        "decodable_pattern_profile": []
+      },
+      "learning_features": [],
+      "evidence_status": "pending_text_analysis"
+    },
+    {
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_zip": "ORT_Stage4-20261206T132241Z-1-001.zip",
+      "total_pdf_count": 36,
+      "source_book_count": 36,
+      "workbook_count": 0,
+      "total_storybook_pages": 816,
+      "total_workbook_pages": 0,
+      "page_count_distribution": {
+        "20": 24,
+        "28": 12
+      },
+      "page_size_distribution_pt": {
+        "472.8x543.6": 36
+      },
+      "language_profile": {
+        "total_words": 22,
+        "unique_words": null,
+        "word_repetition_rate": 0.2273,
+        "average_sentence_length": 7.33,
+        "maximum_sentence_length": 10,
+        "average_words_per_story_page": 11,
+        "dialogue_ratio": null,
+        "high_frequency_word_ratio": null,
+        "decodable_pattern_profile": []
+      },
+      "learning_features": [],
+      "evidence_status": "pilot_ocr_measured_unverified",
+      "pilot_sample_books": [
+        "ORT_S4_ORT136_THE_SECRET_ROOM"
+      ]
+    },
+    {
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_zip": "ORT_Stage5-20261206T132245Z-1-001.zip",
+      "total_pdf_count": 35,
+      "source_book_count": 35,
+      "workbook_count": 0,
+      "total_storybook_pages": 980,
+      "total_workbook_pages": 0,
+      "page_count_distribution": {
+        "28": 35
+      },
+      "page_size_distribution_pt": {
+        "472.8x543.6": 35
+      },
+      "language_profile": {
+        "total_words": null,
+        "unique_words": null,
+        "word_repetition_rate": null,
+        "average_sentence_length": null,
+        "maximum_sentence_length": null,
+        "average_words_per_story_page": null,
+        "dialogue_ratio": null,
+        "high_frequency_word_ratio": null,
+        "decodable_pattern_profile": []
+      },
+      "learning_features": [],
+      "evidence_status": "pending_text_analysis"
+    },
+    {
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_zip": "ORT_Stage6-20261206T132249Z-1-001.zip",
+      "total_pdf_count": 18,
+      "source_book_count": 18,
+      "workbook_count": 0,
+      "total_storybook_pages": 512,
+      "total_workbook_pages": 0,
+      "page_count_distribution": {
+        "28": 17,
+        "36": 1
+      },
+      "page_size_distribution_pt": {
+        "464.4x611.5": 18
+      },
+      "language_profile": {
+        "total_words": 48,
+        "unique_words": null,
+        "word_repetition_rate": 0.2917,
+        "average_sentence_length": 9.6,
+        "maximum_sentence_length": 13,
+        "average_words_per_story_page": 24,
+        "dialogue_ratio": null,
+        "high_frequency_word_ratio": null,
+        "decodable_pattern_profile": []
+      },
+      "learning_features": [],
+      "evidence_status": "pilot_ocr_measured_unverified",
+      "pilot_sample_books": [
+        "ORT_S6_ORT210_THE_TREASURE_CHEST"
+      ]
+    },
+    {
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_zip": "ORT_Stage7-20261206T132253Z-1-001.zip",
+      "total_pdf_count": 18,
+      "source_book_count": 18,
+      "workbook_count": 0,
+      "total_storybook_pages": 648,
+      "total_workbook_pages": 0,
+      "page_count_distribution": {
+        "36": 18
+      },
+      "page_size_distribution_pt": {
+        "464.4x611.5": 18
+      },
+      "language_profile": {
+        "total_words": null,
+        "unique_words": null,
+        "word_repetition_rate": null,
+        "average_sentence_length": null,
+        "maximum_sentence_length": null,
+        "average_words_per_story_page": null,
+        "dialogue_ratio": null,
+        "high_frequency_word_ratio": null,
+        "decodable_pattern_profile": []
+      },
+      "learning_features": [],
+      "evidence_status": "pending_text_analysis"
+    },
+    {
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_zip": "ORT_Stage8-20261206T132257Z-1-001.zip",
+      "total_pdf_count": 12,
+      "source_book_count": 12,
+      "workbook_count": 0,
+      "total_storybook_pages": 432,
+      "total_workbook_pages": 0,
+      "page_count_distribution": {
+        "36": 12
+      },
+      "page_size_distribution_pt": {
+        "464.4x611.5": 12
+      },
+      "language_profile": {
+        "total_words": 58,
+        "unique_words": null,
+        "word_repetition_rate": 0.3103,
+        "average_sentence_length": 8.29,
+        "maximum_sentence_length": 19,
+        "average_words_per_story_page": 29,
+        "dialogue_ratio": null,
+        "high_frequency_word_ratio": null,
+        "decodable_pattern_profile": []
+      },
+      "learning_features": [],
+      "evidence_status": "pilot_ocr_measured_unverified",
+      "pilot_sample_books": [
+        "ORT_S8_ORT241_THE_KIDNAPPERS"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-07T06:05:27.999646+00:00"
+}

@@ -1,0 +1,196 @@
+{
+  "schema_version": "2.0",
+  "creation_mode": "new_original_creation",
+  "book_id": "NEW_S1P_PILOT_001_MINA_AND_THE_RED_KITE",
+  "target_stage_id": "STAGE_1_PLUS",
+  "reference_template_profile": "STAGE_1_PLUS_12P_STANDARD",
+  "title": "Mina and the Red Kite",
+  "subtitle": null,
+  "brand_series_name": "Sunbeam Readers",
+  "author": "Hana Park",
+  "illustrator": "Studio Sunbeam",
+  "learning_objectives": [
+    "Recognize repeated high-frequency sight words in short sentences.",
+    "Connect visual scene cues with simple action verbs.",
+    "Recall beginning, problem, and resolution in an 8-page story."
+  ],
+  "page_count": 12,
+  "geometry": {
+    "width_pt": 475.7,
+    "height_pt": 543.6
+  },
+  "characters": [
+    {
+      "name": "Mina",
+      "appearance": "6-year-old girl with twin braids and a bright yellow raincoat",
+      "role": "protagonist",
+      "signature_props": [
+        "red diamond kite"
+      ]
+    },
+    {
+      "name": "Leo",
+      "appearance": "5-year-old boy wearing a green cap and striped shirt",
+      "role": "friend",
+      "signature_props": [
+        "blue rubber ball"
+      ]
+    },
+    {
+      "name": "Dad",
+      "appearance": "Tall friendly father in a navy sweater and glasses",
+      "role": "helper",
+      "signature_props": [
+        "wooden pole"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "pdf_page_index": 1,
+      "printed_page_number": null,
+      "page_role": "cover",
+      "layout_template_id": "COVER_STANDARD",
+      "illustration_prompt": "Front cover illustration: Mina and Leo laughing on a sunny green hill while a bright red diamond kite flies above them. Warm storybook watercolor style.",
+      "illustration_asset_path": null,
+      "slots": {
+        "series_brand": "Sunbeam Readers",
+        "stage_badge": "Stage 1+",
+        "book_title": "Mina and the Red Kite",
+        "author_credit": "Written by Hana Park  |  Illustrated by Studio Sunbeam"
+      }
+    },
+    {
+      "pdf_page_index": 2,
+      "printed_page_number": null,
+      "page_role": "reading_guide",
+      "layout_template_id": "READING_GUIDE_STANDARD",
+      "illustration_prompt": null,
+      "illustration_asset_path": null,
+      "slots": {
+        "guide_title": "Reading Guide · Stage 1+ (12-Page Pattern)",
+        "before_reading": "BEFORE READING\n• Look at the cover together and point to the red kite.\n• Ask: Have you ever flown a kite on a windy day?\n• Introduce the characters: Mina, Leo, and Dad.",
+        "during_reading": "DURING READING\n• Encourage the child to point under each word as they read.\n• Notice repeated words like 'red', 'kite', 'up', and 'run'.\n• Pause on page 6 and ask: How can Mina get the kite down?",
+        "about_the_words": "ABOUT THE WORDS IN THIS BOOK\n• High-frequency words: the, a, is, in, it, has, can, look\n• Topic & phonics words: red, kite, wind, run, tree, fly, help"
+      }
+    },
+    {
+      "pdf_page_index": 3,
+      "printed_page_number": 1,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_EARLY",
+      "illustration_prompt": "Sunny park lawn. Mina (6-year-old girl in yellow jacket) holds a bright red diamond kite.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "Mina has a red kite."
+      }
+    },
+    {
+      "pdf_page_index": 4,
+      "printed_page_number": 2,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_EARLY",
+      "illustration_prompt": "Leo (5-year-old boy in green cap) bounces a shiny blue rubber ball beside Mina.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "Leo has a blue ball."
+      }
+    },
+    {
+      "pdf_page_index": 5,
+      "printed_page_number": 3,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_EARLY",
+      "illustration_prompt": "Tree leaves flutter sideways. Mina points excitedly at the breezy sky.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "Look! The wind is up."
+      }
+    },
+    {
+      "pdf_page_index": 6,
+      "printed_page_number": 4,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_EARLY",
+      "illustration_prompt": "Mina sprints across the grass holding the kite string as the kite lifts off.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "Run, Mina, run!"
+      }
+    },
+    {
+      "pdf_page_index": 7,
+      "printed_page_number": 5,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_EARLY",
+      "illustration_prompt": "The red kite climbs high above the park trees; Leo cheers and waves.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "Up, up, up goes the kite!"
+      }
+    },
+    {
+      "pdf_page_index": 8,
+      "printed_page_number": 6,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_EARLY",
+      "illustration_prompt": "The red kite tail catches on a low oak branch. Mina and Leo look up worriedly.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "Oh no! It is in the tree!"
+      }
+    },
+    {
+      "pdf_page_index": 9,
+      "printed_page_number": 7,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_EARLY",
+      "illustration_prompt": "Mina's dad arrives smiling with a long wooden pole and gently frees the kite.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "Dad can help."
+      }
+    },
+    {
+      "pdf_page_index": 10,
+      "printed_page_number": 8,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_EARLY",
+      "illustration_prompt": "Mina, Leo, and Dad watch the red kite soar happily in the clear sky.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "The red kite can fly again!"
+      }
+    },
+    {
+      "pdf_page_index": 11,
+      "printed_page_number": null,
+      "page_role": "after_reading",
+      "layout_template_id": "AFTER_READING_STANDARD",
+      "illustration_prompt": null,
+      "illustration_asset_path": null,
+      "slots": {
+        "after_reading_title": "After Reading",
+        "comprehension_questions": "TALK ABOUT THE STORY\n1. What color is Mina's kite? (Look back at page 1.)\n2. What happened when the wind blew the kite high? (Page 6.)\n3. Who helped Mina get the kite out of the tree? (Page 7.)\n4. How did Mina feel at the end of the story?",
+        "followup_activity": "FOLLOW-UP ACTIVITY\nDraw your own kite and write two words to describe it (for example: 'big blue kite').",
+        "copyright_notice": "Sunbeam Readers Original Pilot Edition (2026). Created independently using ORT Series Blueprint v2.0 structural specifications. Original text and characters."
+      }
+    },
+    {
+      "pdf_page_index": 12,
+      "printed_page_number": null,
+      "page_role": "end_matter",
+      "layout_template_id": "END_MATTER_STANDARD",
+      "illustration_prompt": null,
+      "illustration_asset_path": null,
+      "slots": {
+        "series_brand": "Sunbeam Readers",
+        "stage_badge": "Stage 1+",
+        "book_title": "Mina and the Red Kite",
+        "book_summary": "It is a windy day in the park! Mina wants to fly her bright red kite, but the breeze carries it into a tall oak tree. Can Dad help save the day?",
+        "vocabulary_list": "KEY WORDS: red, kite, blue, ball, wind, run, up, tree, help, fly",
+        "publisher_mark": "Sunbeam Learning Press · Independent Blueprint Pilot · Stage 1+ (475.7 x 543.6 pt)"
+      }
+    }
+  ]
+}

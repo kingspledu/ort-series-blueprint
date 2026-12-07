@@ -1,0 +1,220 @@
+{
+  "schema_version": "2.0",
+  "series_id": "ORT_SERIES",
+  "description": "Reusable page component library derived from ORT Series Blueprint v2.0 Section 7-2.",
+  "components": [
+    {
+      "component_id": "COMP_SERIES_LOGO",
+      "component_type": "series_logo",
+      "role": "Brand/series identity mark (replaced with independent brand in new_creation_mode)",
+      "required_data": ["series_name"],
+      "optional_data": ["logo_asset_id"],
+      "applicable_templates": ["COVER", "END_MATTER"],
+      "reading_order_priority": 1,
+      "overflow_policy": "error_no_shrink"
+    },
+    {
+      "component_id": "COMP_STAGE_BADGE",
+      "component_type": "stage_badge",
+      "role": "Indicates reading stage/level (e.g. Stage 1+, Stage 4, Stage 8)",
+      "required_data": ["stage_label"],
+      "optional_data": ["stage_color_token"],
+      "applicable_templates": ["COVER", "READING_GUIDE", "END_MATTER"],
+      "reading_order_priority": 2,
+      "overflow_policy": "error_no_shrink"
+    },
+    {
+      "component_id": "COMP_BOOK_TITLE",
+      "component_type": "book_title",
+      "role": "Primary book title on cover and back cover",
+      "required_data": ["title"],
+      "optional_data": ["subtitle"],
+      "applicable_templates": ["COVER", "END_MATTER"],
+      "reading_order_priority": 3,
+      "max_lines": 2,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_AUTHOR_ILLUSTRATOR",
+      "component_type": "author_illustrator_credit",
+      "role": "Author and illustrator credit block",
+      "required_data": ["author", "illustrator"],
+      "optional_data": [],
+      "applicable_templates": ["COVER", "AFTER_READING", "END_MATTER"],
+      "reading_order_priority": 5,
+      "max_lines": 2,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_COVER_ILLUSTRATION",
+      "component_type": "cover_illustration",
+      "role": "Main front cover scene illustration",
+      "required_data": ["asset_id"],
+      "optional_data": ["scene_description"],
+      "applicable_templates": ["COVER"],
+      "reading_order_priority": 4,
+      "overflow_policy": "aspect_fit_no_crop"
+    },
+    {
+      "component_id": "COMP_BEFORE_READING",
+      "component_type": "before_reading",
+      "role": "Pre-reading guidance prompts for parents/teachers",
+      "required_data": ["heading", "prompts"],
+      "optional_data": ["icon_asset_id"],
+      "applicable_templates": ["READING_GUIDE"],
+      "reading_order_priority": 1,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_DURING_READING",
+      "component_type": "during_reading",
+      "role": "Guided reading questions and strategies during story reading",
+      "required_data": ["heading", "prompts"],
+      "optional_data": ["icon_asset_id"],
+      "applicable_templates": ["READING_GUIDE"],
+      "reading_order_priority": 2,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_ABOUT_THE_WORDS",
+      "component_type": "about_the_words",
+      "role": "Key phonics, high-frequency, and story vocabulary notes",
+      "required_data": ["heading", "word_list"],
+      "optional_data": ["phonics_notes"],
+      "applicable_templates": ["READING_GUIDE"],
+      "reading_order_priority": 3,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_STORY_ILLUSTRATION",
+      "component_type": "story_illustration",
+      "role": "Narrative scene illustration paired with story text",
+      "required_data": ["asset_id"],
+      "optional_data": ["scene_description", "characters_present"],
+      "applicable_templates": ["STORY_PAGE"],
+      "reading_order_priority": 1,
+      "overflow_policy": "aspect_fit_no_crop"
+    },
+    {
+      "component_id": "COMP_STORY_CAPTION",
+      "component_type": "story_caption",
+      "role": "Primary narrative/dialogue text block on a story page",
+      "required_data": ["text"],
+      "optional_data": ["speaker"],
+      "applicable_templates": ["STORY_PAGE"],
+      "reading_order_priority": 2,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_DIALOGUE",
+      "component_type": "dialogue",
+      "role": "Quoted character speech within story text",
+      "required_data": ["text", "speaker"],
+      "optional_data": [],
+      "applicable_templates": ["STORY_PAGE"],
+      "reading_order_priority": 2,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_SPEECH_BUBBLE",
+      "component_type": "speech_bubble",
+      "role": "In-illustration speech bubble text",
+      "required_data": ["text", "bbox_normalized"],
+      "optional_data": ["speaker"],
+      "applicable_templates": ["STORY_PAGE"],
+      "reading_order_priority": 3,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_EMBEDDED_SIGN_TEXT",
+      "component_type": "embedded_sign_text",
+      "role": "Environmental print (signs, labels, notes) inside illustration",
+      "required_data": ["text", "bbox_normalized"],
+      "optional_data": [],
+      "applicable_templates": ["STORY_PAGE", "COVER"],
+      "reading_order_priority": 4,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_STORY_PAGE_NUMBER",
+      "component_type": "story_page_number",
+      "role": "Printed story page number (separate from pdf_page_index)",
+      "required_data": ["printed_page_number"],
+      "optional_data": [],
+      "applicable_templates": ["STORY_PAGE"],
+      "reading_order_priority": 99,
+      "overflow_policy": "error_no_shrink"
+    },
+    {
+      "component_id": "COMP_AFTER_READING_PROMPT",
+      "component_type": "after_reading_prompt",
+      "role": "Post-reading comprehension, recall, and discussion questions",
+      "required_data": ["heading", "questions"],
+      "optional_data": ["reread_page_refs"],
+      "applicable_templates": ["AFTER_READING"],
+      "reading_order_priority": 1,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_READING_GUIDE_ICON",
+      "component_type": "reading_guide_icon",
+      "role": "Small visual icon accompanying guidance sections",
+      "required_data": ["icon_type"],
+      "optional_data": ["asset_id"],
+      "applicable_templates": ["READING_GUIDE", "AFTER_READING"],
+      "reading_order_priority": 10,
+      "overflow_policy": "aspect_fit_no_crop"
+    },
+    {
+      "component_id": "COMP_BOOK_SUMMARY",
+      "component_type": "book_summary",
+      "role": "Short back-cover blurb describing the story",
+      "required_data": ["summary_text"],
+      "optional_data": [],
+      "applicable_templates": ["END_MATTER"],
+      "reading_order_priority": 3,
+      "max_lines": 5,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_VOCABULARY_LIST",
+      "component_type": "vocabulary_list",
+      "role": "Summary list of key or new words introduced in the book",
+      "required_data": ["words"],
+      "optional_data": [],
+      "applicable_templates": ["READING_GUIDE", "END_MATTER"],
+      "reading_order_priority": 4,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_PUBLISHER_MARK",
+      "component_type": "publisher_mark",
+      "role": "Publisher emblem (replaced with independent imprint in new_creation_mode)",
+      "required_data": ["publisher_name"],
+      "optional_data": ["asset_id"],
+      "applicable_templates": ["END_MATTER", "AFTER_READING"],
+      "reading_order_priority": 90,
+      "overflow_policy": "error_no_shrink"
+    },
+    {
+      "component_id": "COMP_COPYRIGHT_TEXT",
+      "component_type": "copyright_publication_text",
+      "role": "Colophon, edition, and copyright metadata block",
+      "required_data": ["publication_notice"],
+      "optional_data": ["isbn_placeholder"],
+      "applicable_templates": ["AFTER_READING", "END_MATTER"],
+      "reading_order_priority": 95,
+      "overflow_policy": "rewrite_text"
+    },
+    {
+      "component_id": "COMP_WORKBOOK_EXERCISE",
+      "component_type": "workbook_exercise",
+      "role": "Activity/worksheet exercise block for workbook PDFs",
+      "required_data": ["instruction", "items"],
+      "optional_data": ["answer_space_type"],
+      "applicable_templates": ["WORKBOOK_ACTIVITY"],
+      "reading_order_priority": 1,
+      "overflow_policy": "rewrite_text"
+    }
+  ]
+}

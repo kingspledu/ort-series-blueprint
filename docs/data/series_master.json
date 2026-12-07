@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.0",
+  "series_id": "ORT_SERIES",
+  "series_name": "Oxford Reading Tree (Stage 1+ to Stage 8 Reference Corpus)",
+  "generated_at": "2026-12-07T05:50:30.403332+00:00",
+  "modes": {
+    "archive_mode": "Read-only preservation and inspection of provided source PDFs and scans",
+    "new_creation_mode": "Independent original storybook creation adhering to verified structural and pedagogical specs"
+  },
+  "inventory_summary": {
+    "core_zip_count": 8,
+    "total_pdf_count": 252,
+    "storybook_pdf_count": 251,
+    "workbook_pdf_count": 1,
+    "total_pages": 5740,
+    "storybook_pages": 5668,
+    "workbook_pages": 72,
+    "pdfs_with_text_layer": 0,
+    "total_image_objects": 5740
+  },
+  "stages": [
+    {
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_count": 48,
+      "workbook_count": 1,
+      "total_storybook_pages": 600,
+      "page_count_distribution": {
+        "12": 42,
+        "16": 6
+      },
+      "page_size_distribution_pt": {
+        "475.7x543.6": 48
+      }
+    },
+    {
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_count": 48,
+      "workbook_count": 0,
+      "total_storybook_pages": 960,
+      "page_count_distribution": {
+        "20": 48
+      },
+      "page_size_distribution_pt": {
+        "475.7x546.5": 12,
+        "472.8x546.5": 36
+      }
+    },
+    {
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_count": 36,
+      "workbook_count": 0,
+      "total_storybook_pages": 720,
+      "page_count_distribution": {
+        "20": 36
+      },
+      "page_size_distribution_pt": {
+        "472.8x543.6": 36
+      }
+    },
+    {
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_count": 36,
+      "workbook_count": 0,
+      "total_storybook_pages": 816,
+      "page_count_distribution": {
+        "20": 24,
+        "28": 12
+      },
+      "page_size_distribution_pt": {
+        "472.8x543.6": 36
+      }
+    },
+    {
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_count": 35,
+      "workbook_count": 0,
+      "total_storybook_pages": 980,
+      "page_count_distribution": {
+        "28": 35
+      },
+      "page_size_distribution_pt": {
+        "472.8x543.6": 35
+      }
+    },
+    {
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_count": 18,
+      "workbook_count": 0,
+      "total_storybook_pages": 512,
+      "page_count_distribution": {
+        "28": 17,
+        "36": 1
+      },
+      "page_size_distribution_pt": {
+        "464.4x611.5": 18
+      }
+    },
+    {
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_count": 18,
+      "workbook_count": 0,
+      "total_storybook_pages": 648,
+      "page_count_distribution": {
+        "36": 18
+      },
+      "page_size_distribution_pt": {
+        "464.4x611.5": 18
+      }
+    },
+    {
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_count": 12,
+      "workbook_count": 0,
+      "total_storybook_pages": 432,
+      "page_count_distribution": {
+        "36": 12
+      },
+      "page_size_distribution_pt": {
+        "464.4x611.5": 12
+      }
+    }
+  ]
+}

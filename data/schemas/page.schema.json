@@ -1,0 +1,164 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ort-series-blueprint.local/schemas/page.schema.json",
+  "title": "ORT Series Page Master & OCR Schema (v2.0)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "series_id",
+    "stage_id",
+    "book_id",
+    "book_type",
+    "page"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.0" },
+    "series_id": { "type": "string", "const": "ORT_SERIES" },
+    "stage_id": {
+      "type": "string",
+      "enum": ["STAGE_1_PLUS", "STAGE_2", "STAGE_3", "STAGE_4", "STAGE_5", "STAGE_6", "STAGE_7", "STAGE_8"]
+    },
+    "book_id": { "type": "string", "minLength": 3 },
+    "source_book_code": { "type": ["string", "null"] },
+    "book_type": { "type": "string", "enum": ["storybook", "workbook"] },
+    "page": {
+      "type": "object",
+      "required": [
+        "page_id",
+        "pdf_page_index",
+        "printed_page_number",
+        "page_role",
+        "layout_template_id",
+        "geometry",
+        "source_asset_id",
+        "reading_order",
+        "blocks"
+      ],
+      "properties": {
+        "page_id": { "type": "string", "minLength": 5 },
+        "pdf_page_index": { "type": "integer", "minimum": 1 },
+        "printed_page_number": { "type": ["integer", "null"], "minimum": 1 },
+        "page_role": {
+          "type": "string",
+          "enum": ["cover", "reading_guide", "story_page", "after_reading", "end_matter", "workbook_activity", "unknown"]
+        },
+        "layout_template_id": { "type": "string" },
+        "geometry": {
+          "type": "object",
+          "required": ["width_pt", "height_pt", "coordinate_system"],
+          "properties": {
+            "width_pt": { "type": "number", "exclusiveMinimum": 0 },
+            "height_pt": { "type": "number", "exclusiveMinimum": 0 },
+            "image_width_px": { "type": "integer", "minimum": 1 },
+            "image_height_px": { "type": "integer", "minimum": 1 },
+            "coordinate_system": { "type": "string", "enum": ["pdf_points"] }
+          }
+        },
+        "source_asset_id": { "type": "string" },
+        "source_image_relpath": { "type": "string" },
+        "text_illustration_relation": {
+          "type": ["string", "null"],
+          "enum": [
+            "illustration_only",
+            "caption_below_illustration",
+            "speech_bubble_dialogue",
+            "embedded_sign_text",
+            "text_and_illustration_combined",
+            "instructional_layout",
+            null
+          ]
+        },
+        "reading_order": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["block_id", "component_type", "content_role", "bbox_normalized"],
+            "properties": {
+              "block_id": { "type": "string" },
+              "component_type": {
+                "type": "string",
+                "enum": [
+                  "series_logo",
+                  "stage_badge",
+                  "book_title",
+                  "author_illustrator_credit",
+                  "cover_illustration",
+                  "before_reading",
+                  "during_reading",
+                  "about_the_words",
+                  "story_illustration",
+                  "story_caption",
+                  "dialogue",
+                  "speech_bubble",
+                  "embedded_sign_text",
+                  "story_page_number",
+                  "after_reading_prompt",
+                  "reading_guide_icon",
+                  "book_summary",
+                  "vocabulary_list",
+                  "publisher_mark",
+                  "copyright_publication_text",
+                  "workbook_instruction",
+                  "workbook_exercise"
+                ]
+              },
+              "content_role": {
+                "type": "string",
+                "enum": ["illustration", "story_text", "title", "guidance", "activity", "metadata", "page_number", "embedded_text"]
+              },
+              "bbox_normalized": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": { "type": "number", "minimum": 0, "maximum": 1 }
+              },
+              "bbox_px": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": { "type": "number", "minimum": 0 }
+              },
+              "bbox_pt": {
+                "type": "array",
+                "minItems": 4,
+                "maxItems": 4,
+                "items": { "type": "number", "minimum": 0 }
+              },
+              "asset_id": { "type": ["string", "null"] },
+              "reading_order": { "type": ["integer", "null"], "minimum": 0 },
+              "style_id": { "type": ["string", "null"] },
+              "review_status": {
+                "type": "string",
+                "enum": ["raw_ocr", "needs_review", "human_verified", "corrected", "not_text", "unreadable"]
+              },
+              "text": {
+                "type": "object",
+                "required": ["ocr_raw", "verified_text", "status"],
+                "properties": {
+                  "ocr_raw": { "type": ["string", "null"] },
+                  "verified_text": { "type": ["string", "null"] },
+                  "normalized_text": { "type": ["string", "null"] },
+                  "status": {
+                    "type": "string",
+                    "enum": ["raw_ocr", "needs_review", "human_verified", "corrected", "not_text", "unreadable"]
+                  }
+                }
+              },
+              "ocr": {
+                "type": "object",
+                "properties": {
+                  "engine": { "type": "string" },
+                  "confidence": { "type": ["number", "null"], "minimum": 0, "maximum": 1 }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

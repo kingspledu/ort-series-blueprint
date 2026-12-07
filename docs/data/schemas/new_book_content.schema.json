@@ -1,0 +1,89 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ort-series-blueprint.local/schemas/new_book_content.schema.json",
+  "title": "New Original Storybook Content Schema (ORT Structural Spec v2.0)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "creation_mode",
+    "book_id",
+    "target_stage_id",
+    "reference_template_profile",
+    "title",
+    "brand_series_name",
+    "page_count",
+    "geometry",
+    "characters",
+    "pages"
+  ],
+  "properties": {
+    "schema_version": { "type": "string", "const": "2.0" },
+    "creation_mode": { "type": "string", "const": "new_original_creation" },
+    "book_id": { "type": "string" },
+    "target_stage_id": {
+      "type": "string",
+      "enum": ["STAGE_1_PLUS", "STAGE_2", "STAGE_3", "STAGE_4", "STAGE_5", "STAGE_6", "STAGE_7", "STAGE_8"]
+    },
+    "reference_template_profile": { "type": "string" },
+    "title": { "type": "string", "minLength": 1 },
+    "subtitle": { "type": ["string", "null"] },
+    "brand_series_name": { "type": "string", "minLength": 1 },
+    "author": { "type": "string" },
+    "illustrator": { "type": "string" },
+    "learning_objectives": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "page_count": { "type": "integer", "minimum": 8 },
+    "geometry": {
+      "type": "object",
+      "required": ["width_pt", "height_pt"],
+      "properties": {
+        "width_pt": { "type": "number", "exclusiveMinimum": 0 },
+        "height_pt": { "type": "number", "exclusiveMinimum": 0 }
+      }
+    },
+    "characters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "appearance", "role"],
+        "properties": {
+          "name": { "type": "string" },
+          "appearance": { "type": "string" },
+          "role": { "type": "string" },
+          "signature_props": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "pages": {
+      "type": "array",
+      "minItems": 8,
+      "items": {
+        "type": "object",
+        "required": ["pdf_page_index", "printed_page_number", "page_role", "layout_template_id", "slots"],
+        "properties": {
+          "pdf_page_index": { "type": "integer", "minimum": 1 },
+          "printed_page_number": { "type": ["integer", "null"] },
+          "page_role": {
+            "type": "string",
+            "enum": ["cover", "reading_guide", "story_page", "after_reading", "end_matter"]
+          },
+          "layout_template_id": { "type": "string" },
+          "illustration_prompt": { "type": ["string", "null"] },
+          "illustration_asset_path": { "type": ["string", "null"] },
+          "slots": {
+            "type": "object",
+            "additionalProperties": {
+              "oneOf": [
+                { "type": "string" },
+                { "type": "array", "items": { "type": "string" } },
+                { "type": "null" }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

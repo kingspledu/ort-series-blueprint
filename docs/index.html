@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORT Series Blueprint v2.0 — 판형 재현 AI 레퍼런스</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="header-top">
+        <div>
+          <h1>ORT Series Blueprint · 판형 재현 AI 레퍼런스 (v2.0)</h1>
+          <p class="tagline">
+            Stage 1+부터 Stage 8까지 리딩북 시리즈의 판형(PDF pt 규격), 페이지 역할 구조, 고정 레이아웃 슬롯, 디자인 토큰 및 교육적 전개 규칙을 정리한 공개 구조 명세서입니다.
+          </p>
+        </div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <a class="btn btn-primary" href="https://github.com/kingspledu/ort-series-blueprint" target="_blank" rel="noopener">GitHub Repository</a>
+          <a class="btn" href="ai-reference/AI_MASTER_REFERENCE.md" target="_blank">AI Master Reference (.md)</a>
+        </div>
+      </div>
+      <div class="pill-row">
+        <span class="pill">Stage 1+ – Stage 8 판형 규격</span>
+        <span class="pill">7종 고정 페이지 템플릿</span>
+        <span class="pill">21종 재사용 컴포넌트</span>
+        <span class="pill">오버플로 엄격 차단 (Zero Auto-Shrink)</span>
+        <span class="pill">저작권 준수 · 100% 독립 창작 파일럿 포함</span>
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="nav-inner">
+      <button class="tab-btn active" data-tab="overview">1. 판형·시리즈 개요</button>
+      <button class="tab-btn" data-tab="blueprint">2. 인터랙티브 레이아웃 블루프린트</button>
+      <button class="tab-btn" data-tab="stages">3. Stage별 규격 비교</button>
+      <button class="tab-btn" data-tab="components">4. 컴포넌트 &amp; 디자인 토큰</button>
+      <button class="tab-btn" data-tab="pilots">5. 오리지널 파일럿 미리보기</button>
+      <button class="tab-btn" data-tab="downloads">6. AI 레퍼런스 &amp; JSON 스키마</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <section id="tab-overview" class="panel active">
+      <h2>판형 및 시리즈 구조 개요</h2>
+      <div id="overview-stats" class="grid-4"></div>
+
+      <h3>확인된 Stage별 PDF 판형 규격 (PDF Points)</h3>
+      <div id="size-groups-table"></div>
+
+      <h3>핵심 구조 재현 원칙</h3>
+      <div class="card">
+        <ul style="margin:0;padding-left:20px;line-height:1.9;font-size:13.5px;">
+          <li><strong>Stage별 실측 판형 유지:</strong> 모든 Stage에 A4를 일괄 적용하지 않고, 확인된 6개 판형 그룹(<code>475.7×543.6</code>, <code>472.8×546.5</code>, <code>472.8×543.6</code>, <code>464.4×611.5</code>, 워크북 <code>595×842 pt</code>)을 분리 적용합니다.</li>
+          <li><strong>페이지 인덱스 분리:</strong> 물리적 <code>pdf_page_index</code>(1..N)와 이야기 본문 인쇄 번호 <code>printed_page_number</code>(표지·안내·후속활동·마지막 페이지는 <code>null</code>)를 반드시 분리합니다.</li>
+          <li><strong>표준 페이지 역할 시퀀스:</strong> <code>cover</code>(1p) → <code>reading_guide</code>(1p) → <code>story_page</code>(8 / 12 / 16 / 24 / 32p) → <code>after_reading</code>(1p) → <code>end_matter</code>(1p).</li>
+          <li><strong>고정 슬롯 &amp; 오버플로 차단:</strong> 텍스트가 슬롯의 최대 단어 수·줄 수·높이를 초과하면 글꼴 크기를 자동 축소하거나 페이지를 늘리지 않고 오류를 발생시켜 문장을 재작성합니다.</li>
+          <li><strong>저작권 및 독립 창작:</strong> 이 공개 레퍼런스는 판형·구조·편집 규칙과 100% 독립 창작 파일럿만 포함하며, 제3자 저작권 원문·스캔 이미지·캐릭터·로고를 포함하지 않습니다.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="tab-blueprint" class="panel">
+      <h2>인터랙티브 페이지 레이아웃 블루프린트</h2>
+      <p style="color:var(--muted);font-size:13.5px;margin-top:0;">
+        템플릿과 Stage 판형을 선택하면 정확한 가로·세로 비율로 각 슬롯의 정규화 좌표(<code>0–1</code>)와 실측 PDF 포인트(<code>pt</code>) 좌표를 시각화합니다.
+      </p>
+      <div class="controls">
+        <label style="font-size:13px;color:var(--muted);">템플릿:</label>
+        <select id="bp-template"></select>
+        <label style="font-size:13px;color:var(--muted);">판형 그룹:</label>
+        <select id="bp-size"></select>
+      </div>
+      <div class="blueprint-split">
+        <div>
+          <div class="wireframe-wrap">
+            <svg id="bp-svg"></svg>
+          </div>
+          <div id="bp-dim-note" style="font-size:12px;color:var(--muted);margin-top:8px;text-align:center;"></div>
+        </div>
+        <div id="bp-slot-table"></div>
+      </div>
+    </section>
+
+    <section id="tab-stages" class="panel">
+      <h2>Stage 1+ – Stage 8 규격 및 교육적 전개 비교</h2>
+      <div id="stages-table"></div>
+      <h3>신규 교재 생성 난이도 밴드 (Content Rules)</h3>
+      <div id="rules-table"></div>
+    </section>
+
+    <section id="tab-components" class="panel">
+      <h2>컴포넌트 라이브러리 (21종)</h2>
+      <div id="components-table"></div>
+      <h3>타이포그래피 &amp; 디자인 토큰</h3>
+      <div id="typography-table"></div>
+    </section>
+
+    <section id="tab-pilots" class="panel">
+      <h2>100% 오리지널 파일럿 도서 미리보기 (판형 재현 실증)</h2>
+      <p style="color:var(--muted);font-size:13.5px;margin-top:0;">
+        고정 템플릿 PDF 렌더러(<code>renderer/pdf_renderer.py</code>)가 Stage 1+ 및 Stage 4 판형 규격으로 실제 출력한 독립 창작 파일럿 도서(Sunbeam Readers)입니다.
+      </p>
+      <div class="controls">
+        <select id="pilot-select">
+          <option value="NEW_S1P_PILOT_001_MINA_AND_THE_RED_KITE">Stage 1+ (12p · 475.7×543.6 pt) — Mina and the Red Kite</option>
+          <option value="NEW_S4_PILOT_001_THE_LANTERN_IN_THE_ATTIC">Stage 4 (20p · 472.8×543.6 pt) — The Lantern in the Attic</option>
+        </select>
+        <a id="pilot-pdf-btn" class="btn btn-primary" target="_blank">렌더링된 PDF 열기</a>
+        <a id="pilot-json-btn" class="btn" target="_blank">도서 콘텐츠 JSON 보기</a>
+      </div>
+      <div id="pilot-grid" class="preview-grid"></div>
+    </section>
+
+    <section id="tab-downloads" class="panel">
+      <h2>AI 독립 제작용 JSON 명세 및 스키마 다운로드</h2>
+      <p style="color:var(--muted);font-size:13.5px;margin-top:0;">
+        별도의 AI 에이전트가 원본 PDF 없이도 아래 JSON 명세와 스키마만으로 동일한 판형·구조 규격의 신규 리딩 교재를 생성하고 렌더링할 수 있습니다.
+      </p>
+      <div class="grid-4" id="download-cards"></div>
+      <h3>빠른 실행 명령 (로컬 렌더러 및 검증기)</h3>
+      <pre>git clone https://github.com/kingspledu/ort-series-blueprint.git
+cd ort-series-blueprint
+
+# 1. 신규 오리지널 파일럿 도서 2권 PDF + PNG 미리보기 렌더링
+python scripts/create_pilot_new_books.py
+
+# 2. 특정 신규 도서 JSON 단독 렌더링 (슬롯 오버플로 시 자동 차단)
+python renderer/pdf_renderer.py exports/new_books/NEW_S1P_PILOT_001_MINA_AND_THE_RED_KITE.json
+
+# 3. 스키마 및 저작권/금지어 자동 검증
+python validation/validator.py</pre>
+    </section>
+  </main>
+
+  <footer>
+    ORT Series Blueprint v2.0 · Structural &amp; Format Reproduction Reference · Published via GitHub Pages (No copyrighted third-party scans or story text included)
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
