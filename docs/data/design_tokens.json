@@ -61,16 +61,16 @@
   },
   "typography": {
     "STYLE_COVER_TITLE": {
-      "font_family_guess": "Quirky Angular Cut-Paper Display (Chunky Faceted Storybook Display)",
-      "web_font_equivalent": "Slackey / Freckle Face / Londrina Solid",
-      "substitute_font": "Slackey",
-      "ttf_file": "assets/fonts/Slackey-Regular.ttf",
-      "size_pt": 37,
-      "line_height_pt": 44,
+      "font_family_guess": "Quirky Storybook Display Serif (Ribeye)",
+      "web_font_equivalent": "Ribeye / Barriecito / Rubik Distressed",
+      "substitute_font": "Ribeye",
+      "ttf_file": "assets/fonts/Ribeye-Regular.ttf",
+      "size_pt": 40,
+      "line_height_pt": 46,
       "align": "center",
       "color": "#E62020",
       "measurement_method": "direct_visual_scan_calibration",
-      "confidence": 0.94
+      "confidence": 0.95
     },
     "STYLE_COVER_CREDIT": {
       "font_family_guess": "Warm Book Slab/Serif (White on Stage Color Strip)",

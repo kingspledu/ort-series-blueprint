@@ -34,6 +34,7 @@ WIN_FONTS_DIR = Path(r"C:\Windows\Fonts")
 LOCAL_FONTS_DIR = PROJECT_DIR / "assets/fonts"
 
 FONT_MAP = {
+    "Ribeye": LOCAL_FONTS_DIR / "Ribeye-Regular.ttf",
     "Slackey": LOCAL_FONTS_DIR / "Slackey-Regular.ttf",
     "FreckleFace": LOCAL_FONTS_DIR / "FreckleFace-Regular.ttf",
     "LondrinaSolid": LOCAL_FONTS_DIR / "LondrinaSolid-Black.ttf",
@@ -477,8 +478,8 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
             bt_spec = tpl["slots"]["book_title"]
             bt_st = styles[bt_spec["style_id"]]
             tx, ty, tw, th = norm_to_rl_rect(bt_spec["bbox_normalized"], page_w, page_h)
-            # Slightly tighter 25pt on back cover left column for wide quirky display font
-            bt_st_back = dict(bt_st, size_pt=25, line_height_pt=31)
+            # Slightly tighter 28pt on back cover left column for Ribeye display font
+            bt_st_back = dict(bt_st, size_pt=28, line_height_pt=33)
             lines, errs = check_and_wrap(bt_spec, slots_data.get("book_title"), bt_st_back, tw, th, pdf_idx)
             all_errors.extend(errs)
             if not errs:

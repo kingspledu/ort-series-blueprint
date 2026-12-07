@@ -12,3 +12,6 @@ assets/source_crops/
 __pycache__/
 *.pyc
 .DS_Store
+
+assets/fonts/candidates/
+assets/fonts/body_candidates/
