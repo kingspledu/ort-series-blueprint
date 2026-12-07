@@ -1,0 +1,4557 @@
+{
+  "schema_version": "2.0",
+  "generated_at": "2026-12-07T12:32:14.473931+00:00",
+  "total_storybooks_analyzed": 251,
+  "total_characters": 24,
+  "total_backgrounds": 24,
+  "books": [
+    {
+      "book_id": "ORT_S1P_ORT001_HIDE_AND_SEEK",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT001",
+      "title": "Hide and Seek",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT002_LOOK_AT_ME",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT002",
+      "title": "Look at Me",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT003_GO_AWAY_FLOPPY",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT003",
+      "title": "Go Away Floppy",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT004_REDS_AND_BLUES",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT004",
+      "title": "Reds and Blues",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT005_BIG_FEET",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT005",
+      "title": "Big Feet",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT006_KIPPER_S_DIARY",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT006",
+      "title": "Kipper s Diary",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT007_WHAT_DOGS_LIKE",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT007",
+      "title": "What Dogs Like",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT008_PRESENTS_FOR_DAD",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT008",
+      "title": "Presents for Dad",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kitchen_birthday_party"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT009_TOP_DOG",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT009",
+      "title": "Top Dog",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT010_LOOK_AFTER_ME",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT010",
+      "title": "Look After Me",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT011_GO_ON_MUM",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT011",
+      "title": "Go On Mum",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mom_hannah"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT012_GO_AWAY_CAT",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT012",
+      "title": "Go Away Cat",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "whiskers_cat"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT013_THE_SANDCASTLE",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT013",
+      "title": "The Sandcastle",
+      "page_count": 16,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "beach_shore",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT014_FLOPPY_S_BONE",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT014",
+      "title": "Floppy s Bone",
+      "page_count": 16,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT015_THE_BOX_OF_TREASURE",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT015",
+      "title": "The Box of Treasure",
+      "page_count": 16,
+      "character_ids": [
+        "captain_vance",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT016_HOOK_A_DUCK",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT016",
+      "title": "Hook a Duck",
+      "page_count": 16,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "fairground_carnival",
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT017_CHIP_S_ROBOT",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT017",
+      "title": "Chip s Robot",
+      "page_count": 16,
+      "character_ids": [
+        "dad_daniel",
+        "dev_patel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT018_ONE_WHEEL",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT018",
+      "title": "One Wheel",
+      "page_count": 16,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT019_THE_ICE_CREAM",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT019",
+      "title": "The Ice Cream",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "pet_shop_street"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT020_CAN_YOU_SEE_ME",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT020",
+      "title": "Can You See Me",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT021_GOOD_DOG",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT021",
+      "title": "Good Dog",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT022_SEE_ME_SKIP",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT022",
+      "title": "See Me Skip",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT022_WHAT_A_DIN",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT022",
+      "title": "What a Din",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT023_THE_MUD_PIE",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT023",
+      "title": "The Mud Pie",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT024_THE_HEADACHE",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT024",
+      "title": "The Headache",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT025_AT_THE_PARK",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT025",
+      "title": "At the Park",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT026_FANCY_DRESS",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT026",
+      "title": "Fancy Dress",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT027_PUSH",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT027",
+      "title": "Push",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT028_GOOD_OLD_MUM",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT028",
+      "title": "Good Old Mum",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mom_hannah"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT029_THE_PET_SHOP",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT029",
+      "title": "The Pet Shop",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mrs_chen"
+      ],
+      "background_ids": [
+        "pet_shop_street"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT030_WHAT_A_MESS",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT030",
+      "title": "What a Mess",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT031_MAKING_FACES",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT031",
+      "title": "Making Faces",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT032_THE_JOURNEY",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT032",
+      "title": "The Journey",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "city_street_museum_london"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT033_GOAL",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT033",
+      "title": "Goal",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mr_henderson"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT034_WHO_DID_THAT",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT034",
+      "title": "Who Did That",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT035_SHOPPING",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT035",
+      "title": "Shopping",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mrs_chen"
+      ],
+      "background_ids": [
+        "pet_shop_street"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT036_HOP_HOP_POP",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT036",
+      "title": "Hop Hop Pop",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT037_CATKIN_THE_KITTEN",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT037",
+      "title": "Catkin the Kitten",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "whiskers_cat"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT038_IN_THE_TROLLEY",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT038",
+      "title": "In the Trolley",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mrs_chen"
+      ],
+      "background_ids": [
+        "pet_shop_street"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT039_THE_TRAMPOLINE",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT039",
+      "title": "The Trampoline",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT040_THE_ENORMOUS_CRAB",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT040",
+      "title": "The Enormous Crab",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "beach_shore"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT041_THE_CATERPILLAR",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT041",
+      "title": "The Caterpillar",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "whiskers_cat"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT042_THE_PICTURE_BOOK_MAN",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT042",
+      "title": "The Picture Book Man",
+      "page_count": 12,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mrs_chen"
+      ],
+      "background_ids": [
+        "grade1_classroom"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT043_IN_THE_TENT",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT043",
+      "title": "In the Tent",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT044_THE_BAG_IN_THE_BIN",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT044",
+      "title": "The Bag in the Bin",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT045_STUCK",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT045",
+      "title": "Stuck",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT046_THE_BIG_RED_BUS",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT046",
+      "title": "The Big Red Bus",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "city_street_museum_london"
+      ]
+    },
+    {
+      "book_id": "ORT_S1P_ORT047_THE_SOCK",
+      "stage_id": "STAGE_1_PLUS",
+      "stage_label": "Stage 1+",
+      "source_book_code": "ORT047",
+      "title": "The Sock",
+      "page_count": 12,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT049_THE_TOY_S_PARTY",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT049",
+      "title": "The Toy s Party",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kitchen_birthday_party"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT050_NEW_TRAINERS",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT050",
+      "title": "New Trainers",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "pet_shop_street"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT051_A_NEW_DOG",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT051",
+      "title": "A New Dog",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT052_WHAT_A_BAD_DOG",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT052",
+      "title": "What a Bad Dog",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT053_THE_GO_KART",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT053",
+      "title": "The Go-kart",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "noah",
+        "owen_blake"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT054_THE_DREAM",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT054",
+      "title": "The Dream",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT055_THE_BIG_EGG",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT055",
+      "title": "The Big Egg",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT056_POOR_FLOPPY",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT056",
+      "title": "Poor Floppy",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT057_PUT_IT_BACK",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT057",
+      "title": "Put It Back",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT058_IN_A_BIT",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT058",
+      "title": "In a Bit",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT059_A_PRESENT_FOR_MUM",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT059",
+      "title": "A Present for Mum",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mom_hannah"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT060_THE_HOLE_IN_THE_SAND",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT060",
+      "title": "The Hole in the Sand",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "beach_shore"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT061_FLOPPY_A_BATH",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT061",
+      "title": "Floppy a Bath",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT062_THE_BABY_SITTER",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT062",
+      "title": "The Baby-sitter",
+      "page_count": 20,
+      "character_ids": [
+        "aunt_claire",
+        "baby_lily",
+        "dad_daniel",
+        "grandpa_arthur",
+        "leo",
+        "maya",
+        "mom_hannah"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT063_THE_WATER_FIGHT",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT063",
+      "title": "The Water Fight",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT064_KIPPER_S_BALLOON",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT064",
+      "title": "Kipper s Balloon",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT065_SPOTS",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT065",
+      "title": "Spots",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "tessa_brooks"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT066_KIPPER_S_BIRTHDAY",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT066",
+      "title": "Kipper s Birthday",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam",
+        "tessa_brooks"
+      ],
+      "background_ids": [
+        "kitchen_birthday_party"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT067_KIPPER_S_LACES",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT067",
+      "title": "Kipper s Laces",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT068_THE_WOBBLY_TOOTH",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT068",
+      "title": "The Wobbly Tooth",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT069_THE_FOGGY_DAY",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT069",
+      "title": "The Foggy Day",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "snowy_village_ice_rink"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT070_BIFF_S_AEROPLANE",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT070",
+      "title": "Biff s Aeroplane",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT071_FLOPPY_THE_HERO",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT071",
+      "title": "Floppy the Hero",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT072_THE_CHASE",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT072",
+      "title": "The Chase",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT073_MONKEY_TRICKS",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT073",
+      "title": "Monkey Tricks",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT074_HEY_PRESTO",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT074",
+      "title": "Hey Presto",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT075_IT_S_THE_WEATHER",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT075",
+      "title": "It s the Weather",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT076_NAUGHTY_CHILDREN",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT076",
+      "title": "Naughty Children",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT077_A_SINKING_FEELING",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT077",
+      "title": "A Sinking Feeling",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT078_CREEPY_CRAWLY",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT078",
+      "title": "Creepy-crawly",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT079_WHAT_IS_IT",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT079",
+      "title": "What Is It",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT080_THE_LOST_PUPPY",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT080",
+      "title": "The Lost Puppy",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT081_NEW_TREES",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT081",
+      "title": "New Trees",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT082_UP_AND_DOWN",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT082",
+      "title": "Up and Down",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT083_THE_LITTLE_DRAGON",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT083",
+      "title": "The Little Dragon",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT084_THE_BAND",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT084",
+      "title": "The Band",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT085_THE_ODD_EGG",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT085",
+      "title": "The Odd Egg",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT086_OUT",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT086",
+      "title": "Out",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT087_FIRE",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT087",
+      "title": "Fire",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "officer_garcia"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT088_THE_GULLS_PICNIC",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT088",
+      "title": "The Gulls Picnic",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "beach_shore"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT089_RED_NOSES",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT089",
+      "title": "Red Noses",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT090_THE_BALL_PIT",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT090",
+      "title": "The Ball Pit",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "tessa_brooks"
+      ],
+      "background_ids": [
+        "fairground_carnival"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT091_GOT_A_JOB",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT091",
+      "title": "Got a Job",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "city_street_museum_london"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT092_THE_NEW_GINGERBREAD_MAN",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT092",
+      "title": "The New Gingerbread Man",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kitchen_birthday_party"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT093_HICCUPS",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT093",
+      "title": "Hiccups",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "tessa_brooks"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT094_GORILLA_ON_THE_RUN",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT094",
+      "title": "Gorilla on the Run",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT095_A_BIG_BUNCH_OF_FLOWERS",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT095",
+      "title": "A Big Bunch of Flowers",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "grandma_cottage_garden"
+      ]
+    },
+    {
+      "book_id": "ORT_S2_ORT096_CATCH_IT",
+      "stage_id": "STAGE_2",
+      "stage_label": "Stage 2",
+      "source_book_code": "ORT096",
+      "title": "Catch It",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "whiskers_cat"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT097_THE_DUCK_RACE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT097",
+      "title": "The Duck Race",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "noah",
+        "owen_blake"
+      ],
+      "background_ids": [
+        "oak_park",
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT098_SNIFF",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT098",
+      "title": "Sniff",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT099_POND_DIPPING",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT099",
+      "title": "Pond Dipping",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT100_THE_ICE_RINK",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT100",
+      "title": "The Ice Rink",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "snowy_village_ice_rink"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT101_THE_MUD_BATH",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT101",
+      "title": "The Mud Bath",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT102_THE_STEEL_BAND",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT102",
+      "title": "The Steel Band",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT103_ON_THE_SAND",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT103",
+      "title": "On the Sand",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "beach_shore"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT104_THE_EGG_HUNT",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT104",
+      "title": "The Egg Hunt",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT105_NOBODY_WANTED_TO_PLAY",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT105",
+      "title": "Nobody Wanted to Play",
+      "page_count": 20,
+      "character_ids": [
+        "chloe",
+        "leo",
+        "maya",
+        "ms_carter",
+        "noah",
+        "tessa_brooks"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT106_A_CAT_IN_THE_TREE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT106",
+      "title": "A Cat in the Tree",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "whiskers_cat"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT107_THE_ROPE_SWING",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT107",
+      "title": "The Rope Swing",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park",
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT108_BY_THE_STREAM",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT108",
+      "title": "By the Stream",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT109_KIPPER_THE_CLOWN",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT109",
+      "title": "Kipper the Clown",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam",
+        "tessa_brooks"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT110_STRAWBERRY_JAM",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT110",
+      "title": "Strawberry Jam",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kitchen_birthday_party"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT111_THE_JUMBLE_SALE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT111",
+      "title": "The Jumble Sale",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mrs_chen"
+      ],
+      "background_ids": [
+        "pet_shop_street"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT112_AT_THE_SEASIDE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT112",
+      "title": "At the Seaside",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "beach_shore"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT113_KIPPER_S_IDEA",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT113",
+      "title": "Kipper s Idea",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT114_THE_SNOWMAN",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT114",
+      "title": "The Snowman",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "snowy_village_ice_rink"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT115_THE_BARBECUE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT115",
+      "title": "The Barbecue",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mr_henderson"
+      ],
+      "background_ids": [
+        "kitchen_birthday_party"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT116_THE_CARNIVAL",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT116",
+      "title": "The Carnival",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "fairground_carnival"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT117_AT_THE_POOL",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT117",
+      "title": "At the Pool",
+      "page_count": 20,
+      "character_ids": [
+        "chloe",
+        "leo",
+        "maya",
+        "ms_carter",
+        "noah"
+      ],
+      "background_ids": [
+        "indoor_swimming_pool"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT118_BULL_S_EYE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT118",
+      "title": "Bull s-eye",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "fairground_carnival"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT119_BOOK_WEEK",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT119",
+      "title": "Book Week",
+      "page_count": 20,
+      "character_ids": [
+        "chloe",
+        "leo",
+        "maya",
+        "ms_carter",
+        "noah"
+      ],
+      "background_ids": [
+        "grade1_classroom"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT120_THE_COLD_DAY",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT120",
+      "title": "The Cold Day",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "snowy_village_ice_rink"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT121_FLOPPY_AND_THE_PUPPETS",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT121",
+      "title": "Floppy and the Puppets",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT122_MONKEYS_ON_THE_CAR",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT122",
+      "title": "Monkeys on the Car",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT123_DRAGONS",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT123",
+      "title": "Dragons",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT124_THE_ENORMOUS_PICTURE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT124",
+      "title": "The Enormous Picture",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "grade1_classroom"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT125_GRAN_AND_THE_GO_KART",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT125",
+      "title": "Gran and the Go-kart",
+      "page_count": 20,
+      "character_ids": [
+        "grandma_rose",
+        "leo",
+        "maya",
+        "noah",
+        "owen_blake",
+        "sam"
+      ],
+      "background_ids": [
+        "grandma_cottage_garden",
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT126_HELICOPTER_RESCUE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT126",
+      "title": "Helicopter Rescue",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mom_hannah",
+        "officer_garcia"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT127_KING_OF_THE_CASTLE",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT127",
+      "title": "King of the Castle",
+      "page_count": 20,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT128_BUG_HUNT",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT128",
+      "title": "Bug Hunt",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT129_MISTER_HAGGIS",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT129",
+      "title": "Mister Haggis",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "grandma_cottage_garden"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT130_A_WALK_IN_THE_SUN",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT130",
+      "title": "A Walk in the Sun",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT131_GREEN_SHEETS",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT131",
+      "title": "Green Sheets",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S3_ORT132_ROAD_BURNER",
+      "stage_id": "STAGE_3",
+      "stage_label": "Stage 3",
+      "source_book_code": "ORT132",
+      "title": "Road Burner",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT133_HOUSE_FOR_SALE",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT133",
+      "title": "House for Sale",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT134_THE_NEW_HOUSE",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT134",
+      "title": "The New House",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT135_COME_IN",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT135",
+      "title": "Come In",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT136_THE_SECRET_ROOM",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT136",
+      "title": "The Secret Room",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT137_THE_PLAY",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT137",
+      "title": "The Play",
+      "page_count": 28,
+      "character_ids": [
+        "chloe",
+        "leo",
+        "maya",
+        "ms_carter",
+        "noah"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT138_THE_STORM",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT138",
+      "title": "The Storm",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "officer_garcia"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT139_NOBODY_GOT_WET",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT139",
+      "title": "Nobody Got Wet",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT140_THE_WEATHER_VANE",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT140",
+      "title": "The Weather Vane",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT141_POOR_OLD_MUM",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT141",
+      "title": "Poor Old Mum",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mom_hannah"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT142_THE_WEDDING",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT142",
+      "title": "The Wedding",
+      "page_count": 28,
+      "character_ids": [
+        "aunt_claire",
+        "baby_lily",
+        "dad_daniel",
+        "grandpa_arthur",
+        "leo",
+        "maya",
+        "mom_hannah"
+      ],
+      "background_ids": [
+        "city_street_museum_london"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT143_THE_CAMCORDER",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT143",
+      "title": "The Camcorder",
+      "page_count": 28,
+      "character_ids": [
+        "dev_patel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT144_THE_BALLOON",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT144",
+      "title": "The Balloon",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT145_WET_PAINT",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT145",
+      "title": "Wet Paint",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT146_SWAP",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT146",
+      "title": "Swap",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "pet_shop_street"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT147_THE_FLYING_ELEPHANT",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT147",
+      "title": "The Flying Elephant",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT148_THE_SCARF",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT148",
+      "title": "The Scarf",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT149_THE_DRAGON_DANCE",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT149",
+      "title": "The Dragon Dance",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "priya_nair"
+      ],
+      "background_ids": [
+        "ancient_china_willow_garden"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT150_EVERYONE_GOT_WET",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT150",
+      "title": "Everyone Got Wet",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT151_DAD_S_JACKET",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT151",
+      "title": "Dad s Jacket",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT152_STUCK_IN_THE_MUD",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT152",
+      "title": "Stuck in the Mud",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park",
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT153_THE_DEN",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT153",
+      "title": "The Den",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT154_LOOK_SMART",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT154",
+      "title": "Look Smart",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT155_TUG_OF_WAR",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT155",
+      "title": "Tug of War",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mr_henderson",
+        "noah",
+        "owen_blake"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT156_AN_IMPORTANT_CASE",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT156",
+      "title": "An Important Case",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "city_street_museum_london"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT157_THE_STARS",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT157",
+      "title": "The Stars",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "red_planet_inventor_lab"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT158_LONG_LEGS",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT158",
+      "title": "Long Legs",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT159_FLOPPY_AND_THE_SKATEBOARD",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT159",
+      "title": "Floppy and the Skateboard",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT160_GRAN_S_NEW_GLASSES",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT160",
+      "title": "Gran s New Glasses",
+      "page_count": 20,
+      "character_ids": [
+        "grandma_rose",
+        "leo",
+        "maya",
+        "sam"
+      ],
+      "background_ids": [
+        "grandma_cottage_garden"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT161_THE_BIRTHDAY_CANDLE",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT161",
+      "title": "The Birthday Candle",
+      "page_count": 20,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam",
+        "tessa_brooks"
+      ],
+      "background_ids": [
+        "kitchen_birthday_party"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT162_THE_SEAL_PUP",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT162",
+      "title": "The Seal Pup",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "beach_shore"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT163_FINGER_SNAPPER",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT163",
+      "title": "Finger Snapper",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT164_THE_BOWLING_TRIP",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT164",
+      "title": "The Bowling Trip",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "fairground_carnival"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT165_THE_MINIBEAST_ZOO",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT165",
+      "title": "The Minibeast Zoo",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT166_THE_GOOD_LUCK_STONE",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT166",
+      "title": "The Good Luck Stone",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT167_TOP_OF_THE_MOUNTAIN",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT167",
+      "title": "Top of the Mountain",
+      "page_count": 20,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S4_ORT168_KID_ROCKET",
+      "stage_id": "STAGE_4",
+      "stage_label": "Stage 4",
+      "source_book_code": "ORT168",
+      "title": "Kid Rocket",
+      "page_count": 20,
+      "character_ids": [
+        "dev_patel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "red_planet_inventor_lab"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT170_PIRATE_ADVENTURE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT170",
+      "title": "Pirate Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "captain_vance",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "harbor_ocean_island",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT171_THE_DRAGON_TREE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT171",
+      "title": "The Dragon Tree",
+      "page_count": 28,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT172_GRAN",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT172",
+      "title": "Gran",
+      "page_count": 28,
+      "character_ids": [
+        "grandma_rose",
+        "leo",
+        "maya",
+        "sam"
+      ],
+      "background_ids": [
+        "grandma_cottage_garden"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT173_CASTLE_ADVENTURE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT173",
+      "title": "Castle Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT174_VILLAGE_IN_THE_SNOW",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT174",
+      "title": "Village in the Snow",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "snowy_village_ice_rink"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT175_THE_WHATSIT",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT175",
+      "title": "The Whatsit",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "red_planet_inventor_lab"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT176_UNDERGROUND_ADVENTURE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT176",
+      "title": "Underground Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT177_VANISHING_CREAM",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT177",
+      "title": "Vanishing Cream",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "professor_aldridge"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "red_planet_inventor_lab"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT178_IT_S_NOT_FAIR",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT178",
+      "title": "It s Not Fair",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT179_THE_GREAT_RACE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT179",
+      "title": "The Great Race",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "noah",
+        "owen_blake"
+      ],
+      "background_ids": [
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT180_A_MONSTER_MISTAKE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT180",
+      "title": "A Monster Mistake",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT181_THE_NEW_BABY",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT181",
+      "title": "The New Baby",
+      "page_count": 28,
+      "character_ids": [
+        "aunt_claire",
+        "baby_lily",
+        "dad_daniel",
+        "grandpa_arthur",
+        "leo",
+        "maya",
+        "mom_hannah"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT182_CAMPING_ADVENTURE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT182",
+      "title": "Camping Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT183_SCARECROWS",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT183",
+      "title": "Scarecrows",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT184_NOAH_S_ARK_ADVENTURE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT184",
+      "title": "Noah s Ark Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "jungle_dinosaur_outback",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT185_A_NEW_CLASSROOM",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT185",
+      "title": "A New Classroom",
+      "page_count": 28,
+      "character_ids": [
+        "chloe",
+        "leo",
+        "maya",
+        "ms_carter",
+        "noah"
+      ],
+      "background_ids": [
+        "grade1_classroom"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT186_MUM_TO_THE_RESCUE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT186",
+      "title": "Mum to the Rescue",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mom_hannah",
+        "officer_garcia"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT187_SLEEPING_BEAUTY",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT187",
+      "title": "Sleeping Beauty",
+      "page_count": 28,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT188_THE_ADVENTURE_PARK",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT188",
+      "title": "The Adventure Park",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "fairground_carnival",
+        "kids_bedroom_magic_portal",
+        "oak_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT189_KIPPER_AND_THE_TROLLS",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT189",
+      "title": "Kipper and the Trolls",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT190_SAFARI_ADVENTURE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT190",
+      "title": "Safari Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT191_DAD_S_RUN",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT191",
+      "title": "Dad s Run",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT192_DRAWING_ADVENTURE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT192",
+      "title": "Drawing Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "dev_patel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT193_HIGHLAND_GAMES",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT193",
+      "title": "Highland Games",
+      "page_count": 28,
+      "character_ids": [
+        "grandma_rose",
+        "leo",
+        "maya",
+        "sam"
+      ],
+      "background_ids": [
+        "grandma_cottage_garden"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT194_THE_ORCHID_THIEF",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT194",
+      "title": "The Orchid Thief",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "priya_nair"
+      ],
+      "background_ids": [
+        "jungle_dinosaur_outback",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT195_RATS",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT195",
+      "title": "Rats",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "zoo_farm_animal_park"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT196_A_PET_CALLED_CUCUMBER",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT196",
+      "title": "A Pet Called Cucumber",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT197_BUSH_FIRE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT197",
+      "title": "Bush Fire",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "officer_garcia"
+      ],
+      "background_ids": [
+        "city_street_museum_london",
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT198_BEESIE_S_FLYING_CIRCUS",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT198",
+      "title": "Beesie s Flying Circus",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "fairground_carnival"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT199_QUEEN_OF_THE_WAVES",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT199",
+      "title": "Queen of the Waves",
+      "page_count": 28,
+      "character_ids": [
+        "captain_vance",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "harbor_ocean_island"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT200_CRAB_ISLAND",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT200",
+      "title": "Crab Island",
+      "page_count": 28,
+      "character_ids": [
+        "captain_vance",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "beach_shore",
+        "harbor_ocean_island",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT201_WHERE_NEXT",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT201",
+      "title": "Where Next",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT202_GOTCHA",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT202",
+      "title": "Gotcha",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT203_IN_THE_DARK",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT203",
+      "title": "In the Dark",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S5_ORT204_THE_FROG_S_TALE",
+      "stage_id": "STAGE_5",
+      "stage_label": "Stage 5",
+      "source_book_code": "ORT204",
+      "title": "The Frog s Tale",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT205_IN_THE_GARDEN",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT205",
+      "title": "In the Garden",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "grandma_cottage_garden",
+        "woodland_stream_camp"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT206_KIPPER_AND_THE_GIANT",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT206",
+      "title": "Kipper and the Giant",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT207_THE_OUTING",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT207",
+      "title": "The Outing",
+      "page_count": 28,
+      "character_ids": [
+        "chloe",
+        "leo",
+        "maya",
+        "ms_carter",
+        "noah"
+      ],
+      "background_ids": [
+        "city_street_museum_london"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT208_LAND_OF_THE_DINOSAURS",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT208",
+      "title": "Land of the Dinosaurs",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "jungle_dinosaur_outback",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT209_ROBIN_HOOD",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT209",
+      "title": "Robin Hood",
+      "page_count": 28,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT210_THE_TREASURE_CHEST",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT210",
+      "title": "The Treasure Chest",
+      "page_count": 36,
+      "character_ids": [
+        "captain_vance",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "harbor_ocean_island"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT211_A_FRIGHT_IN_THE_NIGHT",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT211",
+      "title": "A Fright in the Night",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT212_ROTTEN_APPLES",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT212",
+      "title": "Rotten Apples",
+      "page_count": 28,
+      "character_ids": [
+        "grandma_rose",
+        "leo",
+        "maya",
+        "sam"
+      ],
+      "background_ids": [
+        "grandma_cottage_garden"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT213_THE_LAUGHING_PRINCESS",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT213",
+      "title": "The Laughing Princess",
+      "page_count": 28,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT214_CHRISTMAS_ADVENTURE",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT214",
+      "title": "Christmas Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "snowy_village_ice_rink"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT215_THE_GO_KART_RACE",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT215",
+      "title": "The Go-kart Race",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "noah",
+        "owen_blake"
+      ],
+      "background_ids": [
+        "oak_park",
+        "school_hall_stage"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT216_THE_SHINY_KEY",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT216",
+      "title": "The Shiny Key",
+      "page_count": 28,
+      "character_ids": [
+        "leo",
+        "maya",
+        "professor_aldridge"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT217_PATIS_ADVENTURE",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT217",
+      "title": "Patis Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT218_THE_STOLEN_CROWN_PART_1",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT218",
+      "title": "The Stolen Crown-Part 1",
+      "page_count": 28,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT219_THE_STOLEN_CROWN_PART_2",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT219",
+      "title": "The Stolen Crown-Part 2",
+      "page_count": 28,
+      "character_ids": [
+        "lady_eleanor",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "medieval_castle_forest"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT220_SHIP_IN_TROUBLE",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT220",
+      "title": "Ship in Trouble",
+      "page_count": 28,
+      "character_ids": [
+        "captain_vance",
+        "leo",
+        "maya",
+        "officer_garcia"
+      ],
+      "background_ids": [
+        "harbor_ocean_island"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT221_HOMEWORK",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT221",
+      "title": "Homework",
+      "page_count": 28,
+      "character_ids": [
+        "chloe",
+        "leo",
+        "maya",
+        "ms_carter",
+        "noah"
+      ],
+      "background_ids": [
+        "grade1_classroom"
+      ]
+    },
+    {
+      "book_id": "ORT_S6_ORT222_OLYMPIC_ADVENTURE",
+      "stage_id": "STAGE_6",
+      "stage_label": "Stage 6",
+      "source_book_code": "ORT222",
+      "title": "Olympic Adventure",
+      "page_count": 28,
+      "character_ids": [
+        "chloe",
+        "leo",
+        "maya",
+        "mr_henderson",
+        "ms_carter",
+        "noah"
+      ],
+      "background_ids": [
+        "ancient_egypt_rome_greece",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT223_RED_PLANET",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT223",
+      "title": "Red Planet",
+      "page_count": 36,
+      "character_ids": [
+        "dev_patel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "red_planet_inventor_lab"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT224_LOST_IN_THE_JUNGLE",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT224",
+      "title": "Lost in the Jungle",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "jungle_dinosaur_outback",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT225_THE_BROKEN_ROOF",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT225",
+      "title": "The Broken Roof",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT226_THE_LOST_KEY",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT226",
+      "title": "The Lost Key",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "professor_aldridge"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT227_THE_WILLOW_PATTERN_PLOT",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT227",
+      "title": "The Willow Pattern Plot",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "priya_nair"
+      ],
+      "background_ids": [
+        "ancient_china_willow_garden",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT228_SUBMARINE_ADVENTURE",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT228",
+      "title": "Submarine Adventure",
+      "page_count": 36,
+      "character_ids": [
+        "dev_patel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "harbor_ocean_island",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT229_THE_MOTORWAY",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT229",
+      "title": "The Motorway",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "city_street_museum_london"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT230_THE_BULLY",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT230",
+      "title": "The Bully",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "noah",
+        "owen_blake"
+      ],
+      "background_ids": [
+        "fairground_carnival",
+        "grade1_classroom"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT231_THE_HUNT_FOR_GOLD",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT231",
+      "title": "The Hunt for Gold",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT232_CHINESE_ADVENTURE",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT232",
+      "title": "Chinese Adventure",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "priya_nair"
+      ],
+      "background_ids": [
+        "ancient_china_willow_garden",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT233_ROMAN_ADVENTURE",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT233",
+      "title": "Roman Adventure",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "professor_aldridge"
+      ],
+      "background_ids": [
+        "ancient_egypt_rome_greece",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT234_THE_JIGSAW_PUZZLE",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT234",
+      "title": "The Jigsaw Puzzle",
+      "page_count": 36,
+      "character_ids": [
+        "dev_patel",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT235_THE_POWER_CUT",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT235",
+      "title": "The Power Cut",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "new_house_attic_secret_room"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT236_AUSTRALIAN_ADVENTURE",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT236",
+      "title": "Australian Adventure",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "jungle_dinosaur_outback",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT237_THE_RIDDLE_STONE_PART_1",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT237",
+      "title": "The Riddle Stone-Part 1",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "priya_nair"
+      ],
+      "background_ids": [
+        "ancient_egypt_rome_greece",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT238_THE_RIDDLE_STONE_PART_2",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT238",
+      "title": "The Riddle Stone-Part 2",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "priya_nair"
+      ],
+      "background_ids": [
+        "ancient_egypt_rome_greece",
+        "kids_bedroom_magic_portal"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT239_A_SEA_MYSTERY",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT239",
+      "title": "A Sea Mystery",
+      "page_count": 36,
+      "character_ids": [
+        "captain_vance",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "harbor_ocean_island"
+      ]
+    },
+    {
+      "book_id": "ORT_S7_ORT240_THE_BIG_BREAKFAST",
+      "stage_id": "STAGE_7",
+      "stage_label": "Stage 7",
+      "source_book_code": "ORT240",
+      "title": "The Big Breakfast",
+      "page_count": 36,
+      "character_ids": [
+        "grandpa_arthur",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kitchen_birthday_party"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT241_THE_KIDNAPPERS",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT241",
+      "title": "The Kidnappers",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "victorian_london_viking_village"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT242_VIKING_ADVENTURE",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT242",
+      "title": "Viking Adventure",
+      "page_count": 36,
+      "character_ids": [
+        "captain_vance",
+        "leo",
+        "maya"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "victorian_london_viking_village"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT243_THE_RAINBOW_MACHINE",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT243",
+      "title": "The Rainbow Machine",
+      "page_count": 36,
+      "character_ids": [
+        "dev_patel",
+        "leo",
+        "maya",
+        "professor_aldridge"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "red_planet_inventor_lab"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT244_THE_FLYING_CARPET",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT244",
+      "title": "The Flying Carpet",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "red_planet_inventor_lab"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT245_A_DAY_IN_LONDON",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT245",
+      "title": "A Day in London",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mrs_chen",
+        "priya_nair"
+      ],
+      "background_ids": [
+        "city_street_museum_london"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT246_VICTORIAN_ADVENTURE",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT246",
+      "title": "Victorian Adventure",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "professor_aldridge"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "victorian_london_viking_village"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT247_POCKET_MONEY",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT247",
+      "title": "Pocket Money",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "mrs_chen"
+      ],
+      "background_ids": [
+        "pet_shop_street"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT248_THE_EVIL_GENIE",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT248",
+      "title": "The Evil Genie",
+      "page_count": 36,
+      "character_ids": [
+        "dad_daniel",
+        "leo",
+        "maya",
+        "mom_hannah",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "kids_bedroom_magic_portal",
+        "red_planet_inventor_lab"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT249_SAVE_FLOPPY",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT249",
+      "title": "Save Floppy",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "pip",
+        "sam"
+      ],
+      "background_ids": [
+        "home_backyard"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT250_WHAT_WAS_IT_LIKE",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT250",
+      "title": "What Was It Like",
+      "page_count": 36,
+      "character_ids": [
+        "grandpa_arthur",
+        "leo",
+        "maya",
+        "professor_aldridge"
+      ],
+      "background_ids": [
+        "victorian_london_viking_village"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT251_FLOOD",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT251",
+      "title": "Flood",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "officer_garcia"
+      ],
+      "background_ids": [
+        "storm_flood_mountain"
+      ]
+    },
+    {
+      "book_id": "ORT_S8_ORT252_EGYPTIAN_ADVENTURE",
+      "stage_id": "STAGE_8",
+      "stage_label": "Stage 8",
+      "source_book_code": "ORT252",
+      "title": "Egyptian Adventure",
+      "page_count": 36,
+      "character_ids": [
+        "leo",
+        "maya",
+        "priya_nair",
+        "professor_aldridge"
+      ],
+      "background_ids": [
+        "ancient_egypt_rome_greece",
+        "kids_bedroom_magic_portal"
+      ]
+    }
+  ]
+}

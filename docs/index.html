@@ -38,7 +38,8 @@
       <button class="tab-btn" data-tab="stages">3. Stage별 규격 비교</button>
       <button class="tab-btn" data-tab="components">4. 컴포넌트 &amp; 디자인 토큰</button>
       <button class="tab-btn" data-tab="pilots">5. 오리지널 파일럿 미리보기</button>
-      <button class="tab-btn" data-tab="downloads">6. AI 레퍼런스 &amp; JSON 스키마</button>
+      <button class="tab-btn" data-tab="consistency">6. 캐릭터(24)·배경(24) 일관성 소스</button>
+      <button class="tab-btn" data-tab="downloads">7. AI 레퍼런스 &amp; JSON 스키마</button>
     </div>
   </nav>
 
@@ -114,6 +115,20 @@
         <a id="pilot-json-btn" class="btn" target="_blank">도서 콘텐츠 JSON 보기</a>
       </div>
       <div id="pilot-grid" class="preview-grid"></div>
+    </section>
+
+    <section id="tab-consistency" class="panel">
+      <h2>실사 캐릭터(24인) · 배경(24곳) 일관성 소스 (251권 전수 분석)</h2>
+      <p style="color:var(--muted);font-size:13.5px;margin-top:0;">
+        기존 <a href="https://kingspledu.github.io/ort-lf-g1-characters/" target="_blank" style="color:var(--accent);">ort-lf-g1-characters</a>(10인+5배경)를 100% 보존하고, Stage 1+–8 전체 251권 분석을 바탕으로 <strong>신규 캐릭터 14인 + 키 라인업 2종 + 신규 배경 19곳(2×2 + 우측 14% 여백)</strong>을 확장했습니다.
+      </p>
+      <div id="cons-summary" class="grid-4"></div>
+      <h3>캐릭터 일관성 바이블 (24인 · 기존 10 + 신규 14)</h3>
+      <div id="cons-chars-table"></div>
+      <h3>키 비교 라인업 프롬프트 (3종)</h3>
+      <div id="cons-heights-table"></div>
+      <h3>배경 4뷰 로케이션 바이블 (24곳 · 기존 5 + 신규 19)</h3>
+      <div id="cons-bgs-table"></div>
     </section>
 
     <section id="tab-downloads" class="panel">

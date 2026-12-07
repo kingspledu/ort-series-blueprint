@@ -1,0 +1,710 @@
+{
+  "project": "ORT Series (Stage 1+–8 · 251 Books) — Expanded Photorealistic 4-View Background Consistency Bible",
+  "generated_at": "2026-12-07T12:32:14.473931+00:00",
+  "meta_standards": {
+    "character_consistency_meta": "https://kingspledu.github.io/character-consistency-meta/",
+    "illustration_pipeline_meta": "https://kingspledu.github.io/reading-illustration-pipeline-meta/",
+    "background_consistency_meta": "https://kingspledu.github.io/background-consistency-meta/",
+    "base_characters_page": "https://kingspledu.github.io/ort-lf-g1-characters/"
+  },
+  "style_core": "Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).",
+  "canvas_spec": {
+    "aspect_ratio": "16:9",
+    "target_resolution": "1376x768",
+    "layout": "2x2 four-panel grid in LEFT 86% + solid #FFFFFF watermark isolation margin in RIGHT 14%",
+    "people_in_frame": 0,
+    "text_in_frame": "strictly_none"
+  },
+  "summary": {
+    "total_backgrounds": 24,
+    "existing_backgrounds": 5,
+    "new_backgrounds_added": 19,
+    "storybooks_covered": 251
+  },
+  "backgrounds": [
+    {
+      "id": "home_backyard",
+      "name": "Family Home & Backyard",
+      "name_ko": "가족의 집과 뒷마당",
+      "location_token": "Sunny 2020s American suburban two-story clapboard family home and green backyard with wooden fence, patio table, and leafy oak tree with a wooden tree house",
+      "sheet": "backgrounds_4view/home_backyard.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide exterior front view of a cozy cream two-story American suburban house with front porch and sunny green lawn.",
+        "Panel 2 (Top-Right): Sunny backyard view with green grass, wooden privacy fence, red patio table, and a tall oak tree with a wooden tree house.",
+        "Panel 3 (Bottom-Left): Bright warm family living room interior with soft sofa, sunlit window, bookshelves, and hardwood floor.",
+        "Panel 4 (Bottom-Right): Cozy sunny kids' bedroom with twin wooden beds, window overlooking green trees, and neatly shelved picture books."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide exterior front view of a cozy cream two-story American suburban house with front porch and sunny green lawn.\nPanel 2 (Top-Right): Sunny backyard view with green grass, wooden privacy fence, red patio table, and a tall oak tree with a wooden tree house.\nPanel 3 (Bottom-Left): Bright warm family living room interior with soft sofa, sunlit window, bookshelves, and hardwood floor.\nPanel 4 (Bottom-Right): Cozy sunny kids' bedroom with twin wooden beds, window overlooking green trees, and neatly shelved picture books.",
+      "tier": "Tier 0: Existing Core (ort-lf-g1-characters)",
+      "source_origin": "existing_ort_lf_g1_characters",
+      "asset_status": "generated",
+      "book_count": 81,
+      "sample_books": [
+        "ORT001:Hide and Seek",
+        "ORT002:Look at Me",
+        "ORT003:Go Away Floppy",
+        "ORT004:Reds and Blues",
+        "ORT005:Big Feet",
+        "ORT006:Kipper s Diary",
+        "ORT007:What Dogs Like",
+        "ORT009:Top Dog",
+        "ORT010:Look After Me",
+        "ORT011:Go On Mum",
+        "ORT012:Go Away Cat",
+        "ORT014:Floppy s Bone",
+        "ORT015:The Box of Treasure",
+        "ORT017:Chip s Robot",
+        "ORT018:One Wheel"
+      ]
+    },
+    {
+      "id": "grade1_classroom",
+      "name": "Grade 1 Classroom & Schoolyard",
+      "name_ko": "1학년 교실과 학교 운동장",
+      "location_token": "Bright contemporary American elementary Grade 1 classroom with wooden student desks, colorful wall displays (no readable text), sunny windows, and schoolyard",
+      "sheet": "backgrounds_4view/grade1_classroom.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide shot of a bright American Grade 1 elementary classroom with small wooden desks, reading rug, and large sunny windows.",
+        "Panel 2 (Top-Right): Cozy classroom reading corner with low wooden bookcases, colorful floor cushions, and soft morning sunlight.",
+        "Panel 3 (Bottom-Left): Clean elementary school brick hallway with small student cubbies and sunlight streaming through glass doors.",
+        "Panel 4 (Bottom-Right): Sunny elementary schoolyard with red-brick school building, asphalt hopscotch court, and green lawn."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide shot of a bright American Grade 1 elementary classroom with small wooden desks, reading rug, and large sunny windows.\nPanel 2 (Top-Right): Cozy classroom reading corner with low wooden bookcases, colorful floor cushions, and soft morning sunlight.\nPanel 3 (Bottom-Left): Clean elementary school brick hallway with small student cubbies and sunlight streaming through glass doors.\nPanel 4 (Bottom-Right): Sunny elementary schoolyard with red-brick school building, asphalt hopscotch court, and green lawn.",
+      "tier": "Tier 0: Existing Core (ort-lf-g1-characters)",
+      "source_origin": "existing_ort_lf_g1_characters",
+      "asset_status": "generated",
+      "book_count": 6,
+      "sample_books": [
+        "ORT042:The Picture Book Man",
+        "ORT119:Book Week",
+        "ORT124:The Enormous Picture",
+        "ORT185:A New Classroom",
+        "ORT221:Homework",
+        "ORT230:The Bully"
+      ]
+    },
+    {
+      "id": "oak_park",
+      "name": "Oak Park & Playground",
+      "name_ko": "오크 공원과 놀이터",
+      "location_token": "Warm sunlit neighborhood park with wooden playground swings, sandbox, paved walking path, leafy oak trees, and calm duck pond",
+      "sheet": "backgrounds_4view/oak_park.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide sunlit neighborhood park lawn framed by mature oak trees and a gently curving paved walking path.",
+        "Panel 2 (Top-Right): Wooden neighborhood playground with swing set, slide, and timber-framed sandbox in golden afternoon light.",
+        "Panel 3 (Bottom-Left): Peaceful park duck pond with grassy banks, wooden footbridge, and dappled sunlight on the water.",
+        "Panel 4 (Bottom-Right): Shaded wooden picnic bench under a large oak tree overlooking open green park fields."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide sunlit neighborhood park lawn framed by mature oak trees and a gently curving paved walking path.\nPanel 2 (Top-Right): Wooden neighborhood playground with swing set, slide, and timber-framed sandbox in golden afternoon light.\nPanel 3 (Bottom-Left): Peaceful park duck pond with grassy banks, wooden footbridge, and dappled sunlight on the water.\nPanel 4 (Bottom-Right): Shaded wooden picnic bench under a large oak tree overlooking open green park fields.",
+      "tier": "Tier 0: Existing Core (ort-lf-g1-characters)",
+      "source_origin": "existing_ort_lf_g1_characters",
+      "asset_status": "generated",
+      "book_count": 17,
+      "sample_books": [
+        "ORT016:Hook a Duck",
+        "ORT022:See Me Skip",
+        "ORT023:The Mud Pie",
+        "ORT025:At the Park",
+        "ORT033:Goal",
+        "ORT039:The Trampoline",
+        "ORT053:The Go-kart",
+        "ORT064:Kipper s Balloon",
+        "ORT097:The Duck Race",
+        "ORT101:The Mud Bath",
+        "ORT107:The Rope Swing",
+        "ORT125:Gran and the Go-kart",
+        "ORT144:The Balloon",
+        "ORT152:Stuck in the Mud",
+        "ORT159:Floppy and the Skateboard"
+      ]
+    },
+    {
+      "id": "pet_shop_street",
+      "name": "Neighborhood Main Street & Pet Shop",
+      "name_ko": "동네 메인 스트리트와 펫샵",
+      "location_token": "Friendly small-town American sidewalk with red-brick storefronts, bright pet shop display window, striped awning, and parked red neighborhood bus",
+      "sheet": "backgrounds_4view/pet_shop_street.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide view of a friendly small-town American main street with red-brick shops, green trees, and sunny sidewalk.",
+        "Panel 2 (Top-Right): Cozy red-brick pet shop storefront with a striped canvas awning and bright clean glass display window (no readable text).",
+        "Panel 3 (Bottom-Left): Sunny sidewalk crosswalk with a cheerful red local bus parked at a quiet neighborhood stop.",
+        "Panel 4 (Bottom-Right): Warm neighborhood bakery and bookshop corner with flower boxes and dappled afternoon sunlight."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide view of a friendly small-town American main street with red-brick shops, green trees, and sunny sidewalk.\nPanel 2 (Top-Right): Cozy red-brick pet shop storefront with a striped canvas awning and bright clean glass display window (no readable text).\nPanel 3 (Bottom-Left): Sunny sidewalk crosswalk with a cheerful red local bus parked at a quiet neighborhood stop.\nPanel 4 (Bottom-Right): Warm neighborhood bakery and bookshop corner with flower boxes and dappled afternoon sunlight.",
+      "tier": "Tier 0: Existing Core (ort-lf-g1-characters)",
+      "source_origin": "existing_ort_lf_g1_characters",
+      "asset_status": "generated",
+      "book_count": 8,
+      "sample_books": [
+        "ORT019:The Ice Cream",
+        "ORT029:The Pet Shop",
+        "ORT035:Shopping",
+        "ORT038:In the Trolley",
+        "ORT050:New Trainers",
+        "ORT111:The Jumble Sale",
+        "ORT146:Swap",
+        "ORT247:Pocket Money"
+      ]
+    },
+    {
+      "id": "beach_shore",
+      "name": "Sunny Beach & Sandcastle Shore",
+      "name_ko": "햇살 가득한 해변과 모래사장",
+      "location_token": "Bright sunny sandy family beach with gentle blue ocean waves, wooden boardwalk, coastal dunes, and clear blue sky",
+      "sheet": "backgrounds_4view/beach_shore.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide sunlit golden sandy beach with gentle foamy turquoise ocean waves and clear blue sky.",
+        "Panel 2 (Top-Right): Close view of damp smooth shoreline sand with colorful plastic beach buckets and a sandcastle (no people).",
+        "Panel 3 (Bottom-Left): Weathered wooden beach boardwalk winding through grassy sand dunes toward the sparkling ocean.",
+        "Panel 4 (Bottom-Right): Quiet sunny coastal pier and calm shallow tide pools reflecting soft afternoon clouds."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide sunlit golden sandy beach with gentle foamy turquoise ocean waves and clear blue sky.\nPanel 2 (Top-Right): Close view of damp smooth shoreline sand with colorful plastic beach buckets and a sandcastle (no people).\nPanel 3 (Bottom-Left): Weathered wooden beach boardwalk winding through grassy sand dunes toward the sparkling ocean.\nPanel 4 (Bottom-Right): Quiet sunny coastal pier and calm shallow tide pools reflecting soft afternoon clouds.",
+      "tier": "Tier 0: Existing Core (ort-lf-g1-characters)",
+      "source_origin": "existing_ort_lf_g1_characters",
+      "asset_status": "generated",
+      "book_count": 8,
+      "sample_books": [
+        "ORT013:The Sandcastle",
+        "ORT040:The Enormous Crab",
+        "ORT060:The Hole in the Sand",
+        "ORT088:The Gulls Picnic",
+        "ORT103:On the Sand",
+        "ORT112:At the Seaside",
+        "ORT162:The Seal Pup",
+        "ORT200:Crab Island"
+      ]
+    },
+    {
+      "id": "new_house_attic_secret_room",
+      "name": "New House, Moving Day & Secret Attic",
+      "name_ko": "새집 · 이사 날과 다락 비밀방",
+      "tier": "Tier 1: Home Expansion",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Spacious sunlit 2020s American brick-and-wood suburban house with moving boxes, hallway staircase, and cozy wooden attic secret room with skylight and vintage doll house",
+      "sheet": "backgrounds_4view/new_house_attic_secret_room.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide exterior view of a charming two-story suburban family house on moving day with open front door and cardboard boxes neatly stacked on the porch.",
+        "Panel 2 (Top-Right): Eye-level interior hallway with wooden staircase, floral wallpaper being refreshed, and bright natural light from upstairs.",
+        "Panel 3 (Bottom-Left): Cozy wooden-floored secret attic room with angled ceiling beams, vintage wooden trunks, and a handcrafted miniature wooden dollhouse near the window.",
+        "Panel 4 (Bottom-Right): Warm late-afternoon golden sunlight streaming through the attic skylight onto dusty wood floorboards and an old brass lantern."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary 2020s American suburban family home interior and attic, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide exterior view of a charming two-story suburban family house on moving day with open front door and cardboard boxes neatly stacked on the porch.\nPanel 2 (Top-Right): Eye-level interior hallway with wooden staircase, floral wallpaper being refreshed, and bright natural light from upstairs.\nPanel 3 (Bottom-Left): Cozy wooden-floored secret attic room with angled ceiling beams, vintage wooden trunks, and a handcrafted miniature wooden dollhouse near the window.\nPanel 4 (Bottom-Right): Warm late-afternoon golden sunlight streaming through the attic skylight onto dusty wood floorboards and an old brass lantern.",
+      "book_count": 9,
+      "sample_books": [
+        "ORT133:House for Sale",
+        "ORT134:The New House",
+        "ORT135:Come In",
+        "ORT136:The Secret Room",
+        "ORT145:Wet Paint",
+        "ORT176:Underground Adventure",
+        "ORT203:In the Dark",
+        "ORT225:The Broken Roof",
+        "ORT235:The Power Cut"
+      ]
+    },
+    {
+      "id": "kids_bedroom_magic_portal",
+      "name": "Kids' Bedroom & Magic Key Desk",
+      "name_ko": "아이들 침실과 마법 열쇠 책상",
+      "tier": "Tier 1: Home Expansion",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Cozy sunlit children's bedroom with twin wooden beds, painted bookshelf, miniature wooden dollhouse on a low table, and a warm brass antique key resting in a small carved box",
+      "sheet": "backgrounds_4view/kids_bedroom_magic_portal.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide shot of a warm children's bedroom with two wooden beds, colorful quilts, window overlooking oak trees, and a miniature wooden house on a table.",
+        "Panel 2 (Top-Right): Eye-level view from child height looking toward a wooden desk with storybooks, crayons, and a small carved wooden box.",
+        "Panel 3 (Bottom-Left): Close-up detail of an antique ornate brass key resting on a folded linen cloth beside a miniature wooden house.",
+        "Panel 4 (Bottom-Right): Evening twilight mood in the bedroom with bedside lamp off and a soft warm golden light emanating gently from the brass key on the wooden desk."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary 2020s cozy children's bedroom with subtle magical golden glow, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide shot of a warm children's bedroom with two wooden beds, colorful quilts, window overlooking oak trees, and a miniature wooden house on a table.\nPanel 2 (Top-Right): Eye-level view from child height looking toward a wooden desk with storybooks, crayons, and a small carved wooden box.\nPanel 3 (Bottom-Left): Close-up detail of an antique ornate brass key resting on a folded linen cloth beside a miniature wooden house.\nPanel 4 (Bottom-Right): Evening twilight mood in the bedroom with bedside lamp off and a soft warm golden light emanating gently from the brass key on the wooden desk.",
+      "book_count": 44,
+      "sample_books": [
+        "ORT170:Pirate Adventure",
+        "ORT171:The Dragon Tree",
+        "ORT173:Castle Adventure",
+        "ORT175:The Whatsit",
+        "ORT176:Underground Adventure",
+        "ORT177:Vanishing Cream",
+        "ORT180:A Monster Mistake",
+        "ORT182:Camping Adventure",
+        "ORT184:Noah s Ark Adventure",
+        "ORT187:Sleeping Beauty",
+        "ORT188:The Adventure Park",
+        "ORT189:Kipper and the Trolls",
+        "ORT190:Safari Adventure",
+        "ORT192:Drawing Adventure",
+        "ORT194:The Orchid Thief"
+      ]
+    },
+    {
+      "id": "grandma_cottage_garden",
+      "name": "Grandma Rose's Cottage & Flower Garden",
+      "name_ko": "로즈 할머니의 코티지와 정원",
+      "tier": "Tier 1: Home Expansion",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Charming stone-and-timber countryside cottage with climbing roses, brick garden path, apple trees, and cozy tea-time parlor interior",
+      "sheet": "backgrounds_4view/grandma_cottage_garden.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide exterior of a charming cream stone cottage with a painted sage-green front door, climbing pink roses, and white picket gate.",
+        "Panel 2 (Top-Right): Eye-level sunny garden pathway lined with lavender, sunflowers, wooden shed, and leafy apple trees.",
+        "Panel 3 (Bottom-Left): Cozy cottage kitchen table with porcelain teapot, fresh strawberries, glass jam jars, and checkered cotton tablecloth.",
+        "Panel 4 (Bottom-Right): Soft golden-hour evening light across the cottage garden with warm glowing windows."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, warm contemporary countryside cottage and lush garden, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide exterior of a charming cream stone cottage with a painted sage-green front door, climbing pink roses, and white picket gate.\nPanel 2 (Top-Right): Eye-level sunny garden pathway lined with lavender, sunflowers, wooden shed, and leafy apple trees.\nPanel 3 (Bottom-Left): Cozy cottage kitchen table with porcelain teapot, fresh strawberries, glass jam jars, and checkered cotton tablecloth.\nPanel 4 (Bottom-Right): Soft golden-hour evening light across the cottage garden with warm glowing windows.",
+      "book_count": 8,
+      "sample_books": [
+        "ORT095:A Big Bunch of Flowers",
+        "ORT125:Gran and the Go-kart",
+        "ORT129:Mister Haggis",
+        "ORT160:Gran s New Glasses",
+        "ORT172:Gran",
+        "ORT193:Highland Games",
+        "ORT205:In the Garden",
+        "ORT212:Rotten Apples"
+      ]
+    },
+    {
+      "id": "kitchen_birthday_party",
+      "name": "Family Kitchen & Birthday Dining Room",
+      "name_ko": "가족 주방과 생일 파티 식탁",
+      "tier": "Tier 1: Home Expansion",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Bright warm American family kitchen and wooden dining room table decorated with colorful paper bunting, birthday cake, and sunlit garden window",
+      "sheet": "backgrounds_4view/kitchen_birthday_party.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide sunlit family kitchen with wooden island, ceramic bowls, baking ingredients, and open glass door to the backyard.",
+        "Panel 2 (Top-Right): Eye-level view of a cheerful wooden dining table set with colorful plates, cloth napkins, and paper bunting overhead.",
+        "Panel 3 (Bottom-Left): Detail of a homemade frosted birthday cake with unlit colorful candles, wooden mixing spoon, and fresh fruit.",
+        "Panel 4 (Bottom-Right): Warm cozy evening dining room lighting with glowing pendant lamp over the table."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary 2020s bright family kitchen and dining area, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide sunlit family kitchen with wooden island, ceramic bowls, baking ingredients, and open glass door to the backyard.\nPanel 2 (Top-Right): Eye-level view of a cheerful wooden dining table set with colorful plates, cloth napkins, and paper bunting overhead.\nPanel 3 (Bottom-Left): Detail of a homemade frosted birthday cake with unlit colorful candles, wooden mixing spoon, and fresh fruit.\nPanel 4 (Bottom-Right): Warm cozy evening dining room lighting with glowing pendant lamp over the table.",
+      "book_count": 8,
+      "sample_books": [
+        "ORT008:Presents for Dad",
+        "ORT049:The Toy s Party",
+        "ORT066:Kipper s Birthday",
+        "ORT092:The New Gingerbread Man",
+        "ORT110:Strawberry Jam",
+        "ORT115:The Barbecue",
+        "ORT161:The Birthday Candle",
+        "ORT240:The Big Breakfast"
+      ]
+    },
+    {
+      "id": "indoor_swimming_pool",
+      "name": "Community Indoor Swimming Pool",
+      "name_ko": "지역 실내 수영장",
+      "tier": "Tier 2: Community & Town",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Bright clean community indoor swimming pool with turquoise tiled water, stainless-steel pool ladders, lane ropes, and large sunlit windows",
+      "sheet": "backgrounds_4view/indoor_swimming_pool.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide interior of a bright indoor community swimming pool with shimmering turquoise water, tiled deck, and large glass windows overlooking trees.",
+        "Panel 2 (Top-Right): Eye-level view along the shallow-end pool edge with stainless-steel handrails, colorful foam kickboards, and lane markers.",
+        "Panel 3 (Bottom-Left): Close-up of crystal-clear rippling pool water reflecting ceiling skylights and crisp blue ceramic edge tiles.",
+        "Panel 4 (Bottom-Right): Warm late-afternoon sunbeams slanting across the calm empty indoor swimming pool."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary clean community aquatic center, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide interior of a bright indoor community swimming pool with shimmering turquoise water, tiled deck, and large glass windows overlooking trees.\nPanel 2 (Top-Right): Eye-level view along the shallow-end pool edge with stainless-steel handrails, colorful foam kickboards, and lane markers.\nPanel 3 (Bottom-Left): Close-up of crystal-clear rippling pool water reflecting ceiling skylights and crisp blue ceramic edge tiles.\nPanel 4 (Bottom-Right): Warm late-afternoon sunbeams slanting across the calm empty indoor swimming pool.",
+      "book_count": 1,
+      "sample_books": [
+        "ORT117:At the Pool"
+      ]
+    },
+    {
+      "id": "fairground_carnival",
+      "name": "Town Fairground & Summer Carnival",
+      "name_ko": "마을 축제 · 카니발 놀이공원",
+      "tier": "Tier 2: Community & Town",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Lively outdoor summer town fairground with classic striped canvas booths, duck-pond game stall, colorful bunting flags, and vintage Ferris wheel",
+      "sheet": "backgrounds_4view/fairground_carnival.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide sunny view of a cheerful community fairground with colorful striped canvas stalls, bunting flags, and a classic Ferris wheel against a blue sky.",
+        "Panel 2 (Top-Right): Eye-level midway walkway lined with red-and-white game booths, wooden ring-toss counters, and plush prizes.",
+        "Panel 3 (Bottom-Left): Close-up of a wooden carnival booth with floating yellow rubber ducks in a clear water trough and bamboo fishing poles.",
+        "Panel 4 (Bottom-Right): Golden dusk twilight at the fairground with warm string bulbs and glowing Ferris wheel lights."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary sunny American summer town fairground, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide sunny view of a cheerful community fairground with colorful striped canvas stalls, bunting flags, and a classic Ferris wheel against a blue sky.\nPanel 2 (Top-Right): Eye-level midway walkway lined with red-and-white game booths, wooden ring-toss counters, and plush prizes.\nPanel 3 (Bottom-Left): Close-up of a wooden carnival booth with floating yellow rubber ducks in a clear water trough and bamboo fishing poles.\nPanel 4 (Bottom-Right): Golden dusk twilight at the fairground with warm string bulbs and glowing Ferris wheel lights.",
+      "book_count": 8,
+      "sample_books": [
+        "ORT016:Hook a Duck",
+        "ORT090:The Ball Pit",
+        "ORT116:The Carnival",
+        "ORT118:Bull s-eye",
+        "ORT164:The Bowling Trip",
+        "ORT188:The Adventure Park",
+        "ORT198:Beesie s Flying Circus",
+        "ORT230:The Bully"
+      ]
+    },
+    {
+      "id": "school_hall_stage",
+      "name": "School Assembly Hall, Stage & Sports Field",
+      "name_ko": "학교 강당 무대와 운동장",
+      "tier": "Tier 2: Community & Town",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Elementary school multipurpose hall with polished wood floor, velvet stage curtains, painted cardboard scenery, and grassy outdoor sports field",
+      "sheet": "backgrounds_4view/school_hall_stage.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide interior of a sunny elementary school hall with polished parquet floor and a raised wooden stage framed by deep-red curtains.",
+        "Panel 2 (Top-Right): Eye-level view from the front row looking up at the school stage with handmade painted cardboard tree props and stage lights.",
+        "Panel 3 (Bottom-Left): Outdoor grassy school sports field with white chalk track lines, soccer goalposts, and wooden bleachers.",
+        "Panel 4 (Bottom-Right): Warm theatrical spotlighting on the empty school stage ready for an evening class play."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary elementary school auditorium and sports field, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide interior of a sunny elementary school hall with polished parquet floor and a raised wooden stage framed by deep-red curtains.\nPanel 2 (Top-Right): Eye-level view from the front row looking up at the school stage with handmade painted cardboard tree props and stage lights.\nPanel 3 (Bottom-Left): Outdoor grassy school sports field with white chalk track lines, soccer goalposts, and wooden bleachers.\nPanel 4 (Bottom-Right): Warm theatrical spotlighting on the empty school stage ready for an evening class play.",
+      "book_count": 11,
+      "sample_books": [
+        "ORT026:Fancy Dress",
+        "ORT084:The Band",
+        "ORT097:The Duck Race",
+        "ORT102:The Steel Band",
+        "ORT105:Nobody Wanted to Play",
+        "ORT109:Kipper the Clown",
+        "ORT137:The Play",
+        "ORT154:Look Smart",
+        "ORT155:Tug of War",
+        "ORT179:The Great Race",
+        "ORT215:The Go-kart Race"
+      ]
+    },
+    {
+      "id": "zoo_farm_animal_park",
+      "name": "Safari Animal Park & Countryside Farm",
+      "name_ko": "동물원 · 사파리 파크와 시골 농장",
+      "tier": "Tier 2: Community & Town",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Sunlit open-air wildlife park and countryside red-barn farm with split-rail wooden fences, hay bales, leafy enclosures, and winding gravel paths",
+      "sheet": "backgrounds_4view/zoo_farm_animal_park.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide scenic view of a sunlit countryside red timber barn, golden wheat field, wooden fence, and distant rolling green hills.",
+        "Panel 2 (Top-Right): Eye-level gravel pathway through a botanical wildlife park with natural rock enclosures, bamboo groves, and wooden viewing deck.",
+        "Panel 3 (Bottom-Left): Close-up detail of rustic wooden fence posts, stacked golden hay bales, and a hand-built straw scarecrow in a vegetable patch.",
+        "Panel 4 (Bottom-Right): Soft amber sunset light over the farm fields and wildlife park trees."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary sunlit animal park and countryside farm, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide scenic view of a sunlit countryside red timber barn, golden wheat field, wooden fence, and distant rolling green hills.\nPanel 2 (Top-Right): Eye-level gravel pathway through a botanical wildlife park with natural rock enclosures, bamboo groves, and wooden viewing deck.\nPanel 3 (Bottom-Left): Close-up detail of rustic wooden fence posts, stacked golden hay bales, and a hand-built straw scarecrow in a vegetable patch.\nPanel 4 (Bottom-Right): Soft amber sunset light over the farm fields and wildlife park trees.",
+      "book_count": 12,
+      "sample_books": [
+        "ORT041:The Caterpillar",
+        "ORT055:The Big Egg",
+        "ORT073:Monkey Tricks",
+        "ORT085:The Odd Egg",
+        "ORT094:Gorilla on the Run",
+        "ORT104:The Egg Hunt",
+        "ORT122:Monkeys on the Car",
+        "ORT128:Bug Hunt",
+        "ORT165:The Minibeast Zoo",
+        "ORT183:Scarecrows",
+        "ORT190:Safari Adventure",
+        "ORT195:Rats"
+      ]
+    },
+    {
+      "id": "city_street_museum_london",
+      "name": "Historic City Street, Double-Decker Bus & Museum",
+      "name_ko": "도심 거리 · 빨간 2층 버스와 박물관",
+      "tier": "Tier 2: Community & Town",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Vibrant historic European/London-style city avenue with red double-decker bus, classical stone museum columns, cobbled plaza, and glass display galleries",
+      "sheet": "backgrounds_4view/city_street_museum_london.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide city street view with classic red double-decker bus, Georgian limestone buildings, leafy plane trees, and stone crosswalk.",
+        "Panel 2 (Top-Right): Eye-level view of a grand stone museum entrance with wide steps, arched wooden doors, and classical columns.",
+        "Panel 3 (Bottom-Left): Bright museum gallery interior with wooden parquet floors, glass artifact cases, and soaring arched ceiling.",
+        "Panel 4 (Bottom-Right): Atmospheric overcast late-afternoon city lights reflecting gently on damp stone pavement."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary historic city center and natural history museum, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide city street view with classic red double-decker bus, Georgian limestone buildings, leafy plane trees, and stone crosswalk.\nPanel 2 (Top-Right): Eye-level view of a grand stone museum entrance with wide steps, arched wooden doors, and classical columns.\nPanel 3 (Bottom-Left): Bright museum gallery interior with wooden parquet floors, glass artifact cases, and soaring arched ceiling.\nPanel 4 (Bottom-Right): Atmospheric overcast late-afternoon city lights reflecting gently on damp stone pavement.",
+      "book_count": 9,
+      "sample_books": [
+        "ORT032:The Journey",
+        "ORT046:The Big Red Bus",
+        "ORT091:Got a Job",
+        "ORT142:The Wedding",
+        "ORT156:An Important Case",
+        "ORT197:Bush Fire",
+        "ORT207:The Outing",
+        "ORT229:The Motorway",
+        "ORT245:A Day in London"
+      ]
+    },
+    {
+      "id": "woodland_stream_camp",
+      "name": "Woodland Trail, Babbling Stream & Campsite",
+      "name_ko": "숲속 오솔길 · 시냇물과 캠핑장",
+      "tier": "Tier 3: Nature & Seasons",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Lush green deciduous woodland with dappled sunlight, clear rocky stream, sturdy oak tree with rope swing, and canvas dome tent in a meadow clearing",
+      "sheet": "backgrounds_4view/woodland_stream_camp.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide sunlit forest clearing beside a clear shallow pebble stream with mossy stones and overhanging oak branches.",
+        "Panel 2 (Top-Right): Eye-level woodland trail winding through ferns, tall beech trees, and a thick rope swing hanging from a sturdy branch.",
+        "Panel 3 (Bottom-Left): Cozy family campsite with a pitched green canvas tent, folded sleeping mats, wooden picnic log, and unlit stone fire ring.",
+        "Panel 4 (Bottom-Right): Magical twilight in the forest clearing with warm lantern glow inside the tent under a deep-blue dusk sky."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, contemporary natural woodland, stream, and family campsite, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide sunlit forest clearing beside a clear shallow pebble stream with mossy stones and overhanging oak branches.\nPanel 2 (Top-Right): Eye-level woodland trail winding through ferns, tall beech trees, and a thick rope swing hanging from a sturdy branch.\nPanel 3 (Bottom-Left): Cozy family campsite with a pitched green canvas tent, folded sleeping mats, wooden picnic log, and unlit stone fire ring.\nPanel 4 (Bottom-Right): Magical twilight in the forest clearing with warm lantern glow inside the tent under a deep-blue dusk sky.",
+      "book_count": 11,
+      "sample_books": [
+        "ORT043:In the Tent",
+        "ORT081:New Trees",
+        "ORT099:Pond Dipping",
+        "ORT107:The Rope Swing",
+        "ORT108:By the Stream",
+        "ORT130:A Walk in the Sun",
+        "ORT152:Stuck in the Mud",
+        "ORT153:The Den",
+        "ORT182:Camping Adventure",
+        "ORT204:The Frog s Tale",
+        "ORT205:In the Garden"
+      ]
+    },
+    {
+      "id": "snowy_village_ice_rink",
+      "name": "Snowy Winter Village & Outdoor Ice Rink",
+      "name_ko": "눈 내리는 겨울 마을과 아이스링크",
+      "tier": "Tier 3: Nature & Seasons",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Crisp winter village covered in fresh white snow with timber-framed cottages, pine trees, wooden sleds on a gentle hill, and gleaming frozen ice rink",
+      "sheet": "backgrounds_4view/snowy_village_ice_rink.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide winter panorama of a snow-blanketed village with stone cottages, snow-laden evergreens, and a gentle sledding slope.",
+        "Panel 2 (Top-Right): Eye-level view of a clean outdoor ice skating rink with wooden perimeter boards and pine trees around the edge.",
+        "Panel 3 (Bottom-Left): Close-up detail of a cheerful freshly built snowman with carrot nose, pebble buttons, and knitted red scarf beside a wooden sled.",
+        "Panel 4 (Bottom-Right): Cozy blue-hour winter evening with warm amber cottage windows and soft snowfall."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, crisp sunlit winter village and ice skating rink, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide winter panorama of a snow-blanketed village with stone cottages, snow-laden evergreens, and a gentle sledding slope.\nPanel 2 (Top-Right): Eye-level view of a clean outdoor ice skating rink with wooden perimeter boards and pine trees around the edge.\nPanel 3 (Bottom-Left): Close-up detail of a cheerful freshly built snowman with carrot nose, pebble buttons, and knitted red scarf beside a wooden sled.\nPanel 4 (Bottom-Right): Cozy blue-hour winter evening with warm amber cottage windows and soft snowfall.",
+      "book_count": 6,
+      "sample_books": [
+        "ORT069:The Foggy Day",
+        "ORT100:The Ice Rink",
+        "ORT114:The Snowman",
+        "ORT120:The Cold Day",
+        "ORT174:Village in the Snow",
+        "ORT214:Christmas Adventure"
+      ]
+    },
+    {
+      "id": "storm_flood_mountain",
+      "name": "Mountain Peak, Stormy Skies & Flooded Valley",
+      "name_ko": "산 정상 · 폭풍우 하늘과 범람한 계곡",
+      "tier": "Tier 3: Nature & Seasons",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Dramatic highland mountain ridge with stone trail, sweeping valley below, dramatic storm clouds, and rain-swollen river beside a stone bridge",
+      "sheet": "backgrounds_4view/storm_flood_mountain.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide vista from a rocky mountain summit overlooking misty green valleys, winding rivers, and distant peaks.",
+        "Panel 2 (Top-Right): Eye-level stone mountain footpath bordered by heather, rugged boulders, and wooden trail marker.",
+        "Panel 3 (Bottom-Left): Rain-swollen countryside stream rushing under an arched stone bridge with rain ripples on the water.",
+        "Panel 4 (Bottom-Right): Dramatic clearing storm sky with golden sunbeams breaking through dark silver-gray clouds."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, dramatic natural mountain landscape and weather atmosphere, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide vista from a rocky mountain summit overlooking misty green valleys, winding rivers, and distant peaks.\nPanel 2 (Top-Right): Eye-level stone mountain footpath bordered by heather, rugged boulders, and wooden trail marker.\nPanel 3 (Bottom-Left): Rain-swollen countryside stream rushing under an arched stone bridge with rain ripples on the water.\nPanel 4 (Bottom-Right): Dramatic clearing storm sky with golden sunbeams breaking through dark silver-gray clouds.",
+      "book_count": 10,
+      "sample_books": [
+        "ORT075:It s the Weather",
+        "ORT087:Fire",
+        "ORT126:Helicopter Rescue",
+        "ORT138:The Storm",
+        "ORT139:Nobody Got Wet",
+        "ORT140:The Weather Vane",
+        "ORT150:Everyone Got Wet",
+        "ORT167:Top of the Mountain",
+        "ORT197:Bush Fire",
+        "ORT251:Flood"
+      ]
+    },
+    {
+      "id": "harbor_ocean_island",
+      "name": "Harbor Pier, Tall Sailing Ship & Coral Island",
+      "name_ko": "항구 부두 · 범선과 보물섬 바다",
+      "tier": "Tier 3: Nature & Seasons",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Picturesque coastal wooden harbor pier, classic wooden sailing ship with canvas sails, turquoise tropical cove, and sunlit underwater coral reef",
+      "sheet": "backgrounds_4view/harbor_ocean_island.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide coastal harbor with weathered wooden pier, bobbing wooden boats, white lighthouse on headland, and gulls overhead.",
+        "Panel 2 (Top-Right): Eye-level view aboard a classic wooden tall-ship deck with coiled hemp ropes, brass ship's wheel, and billowing cream sails.",
+        "Panel 3 (Bottom-Left): Sun-dappled turquoise shallow reef and sandy tropical island beach with palm trees and smooth driftwood.",
+        "Panel 4 (Bottom-Right): Warm golden sunset reflecting across calm ocean swells and the silhouette of a wooden sailing ship."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, natural maritime harbor, classic wooden ship, and tropical island, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide coastal harbor with weathered wooden pier, bobbing wooden boats, white lighthouse on headland, and gulls overhead.\nPanel 2 (Top-Right): Eye-level view aboard a classic wooden tall-ship deck with coiled hemp ropes, brass ship's wheel, and billowing cream sails.\nPanel 3 (Bottom-Left): Sun-dappled turquoise shallow reef and sandy tropical island beach with palm trees and smooth driftwood.\nPanel 4 (Bottom-Right): Warm golden sunset reflecting across calm ocean swells and the silhouette of a wooden sailing ship.",
+      "book_count": 7,
+      "sample_books": [
+        "ORT170:Pirate Adventure",
+        "ORT199:Queen of the Waves",
+        "ORT200:Crab Island",
+        "ORT210:The Treasure Chest",
+        "ORT220:Ship in Trouble",
+        "ORT228:Submarine Adventure",
+        "ORT239:A Sea Mystery"
+      ]
+    },
+    {
+      "id": "medieval_castle_forest",
+      "name": "Medieval Stone Castle & Sherwood Forest",
+      "name_ko": "중세 석조 성채와 깊은 숲",
+      "tier": "Tier 4: Stage 5–8 Adventure Worlds",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Authentic medieval limestone castle with crenellated battlements, wooden drawbridge, cobbled courtyard, arched great hall, and ancient mossy oak forest",
+      "sheet": "backgrounds_4view/medieval_castle_forest.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide exterior of a grand medieval limestone castle on a grassy hill with moat, timber drawbridge, and stone towers.",
+        "Panel 2 (Top-Right): Eye-level cobbled castle courtyard with wooden market stalls, arched stone gateways, and hanging cloth banners (no text).",
+        "Panel 3 (Bottom-Left): Sunlit medieval stone great hall interior with long oak banquet table, tapestries, and iron candelabra.",
+        "Panel 4 (Bottom-Right): Ancient mist-filled oak forest glade at dusk with shafts of golden light piercing dense canopy."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, authentic historical medieval European castle and ancient woodland, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide exterior of a grand medieval limestone castle on a grassy hill with moat, timber drawbridge, and stone towers.\nPanel 2 (Top-Right): Eye-level cobbled castle courtyard with wooden market stalls, arched stone gateways, and hanging cloth banners (no text).\nPanel 3 (Bottom-Left): Sunlit medieval stone great hall interior with long oak banquet table, tapestries, and iron candelabra.\nPanel 4 (Bottom-Right): Ancient mist-filled oak forest glade at dusk with shafts of golden light piercing dense canopy.",
+      "book_count": 12,
+      "sample_books": [
+        "ORT013:The Sandcastle",
+        "ORT123:Dragons",
+        "ORT127:King of the Castle",
+        "ORT171:The Dragon Tree",
+        "ORT173:Castle Adventure",
+        "ORT187:Sleeping Beauty",
+        "ORT189:Kipper and the Trolls",
+        "ORT206:Kipper and the Giant",
+        "ORT209:Robin Hood",
+        "ORT213:The Laughing Princess",
+        "ORT218:The Stolen Crown-Part 1",
+        "ORT219:The Stolen Crown-Part 2"
+      ]
+    },
+    {
+      "id": "ancient_egypt_rome_greece",
+      "name": "Ancient Mediterranean: Egypt, Rome & Greece",
+      "name_ko": "고대 이집트 · 로마 · 그리스 유적지",
+      "tier": "Tier 4: Stage 5–8 Adventure Worlds",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Authentic sunlit ancient Mediterranean stone architecture: golden limestone pyramids along the Nile, Roman marble colonnade forum, and Greek outdoor amphitheater",
+      "sheet": "backgrounds_4view/ancient_egypt_rome_greece.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide golden desert panorama with ancient smooth-cased limestone pyramids, palm-lined Nile riverbank, and clear azure sky.",
+        "Panel 2 (Top-Right): Eye-level ancient Roman paved stone street with warm terracotta roof tiles, marble columns, and clay amphorae.",
+        "Panel 3 (Bottom-Left): Sun-drenched ancient Greek stadium and marble colonnade surrounded by olive trees and cypress hills.",
+        "Panel 4 (Bottom-Right): Warm desert sunset casting long dramatic shadows across sandstone temple columns."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, authentic historical ancient Egypt, Rome, and Greece living architecture, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide golden desert panorama with ancient smooth-cased limestone pyramids, palm-lined Nile riverbank, and clear azure sky.\nPanel 2 (Top-Right): Eye-level ancient Roman paved stone street with warm terracotta roof tiles, marble columns, and clay amphorae.\nPanel 3 (Bottom-Left): Sun-drenched ancient Greek stadium and marble colonnade surrounded by olive trees and cypress hills.\nPanel 4 (Bottom-Right): Warm desert sunset casting long dramatic shadows across sandstone temple columns.",
+      "book_count": 5,
+      "sample_books": [
+        "ORT222:Olympic Adventure",
+        "ORT233:Roman Adventure",
+        "ORT237:The Riddle Stone-Part 1",
+        "ORT238:The Riddle Stone-Part 2",
+        "ORT252:Egyptian Adventure"
+      ]
+    },
+    {
+      "id": "ancient_china_willow_garden",
+      "name": "Traditional Chinese Courtyard & Willow Bridge",
+      "name_ko": "전통 중국 정원과 버드나무 다리",
+      "tier": "Tier 4: Stage 5–8 Adventure Worlds",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Serene traditional Chinese classical garden with curved red-lacquered wooden footbridge over koi pond, weeping willows, tiled pavilion roofs, and red silk lanterns",
+      "sheet": "backgrounds_4view/ancient_china_willow_garden.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide classical Chinese garden with curved wooden bridge arching over a tranquil lotus pond and weeping willow trees.",
+        "Panel 2 (Top-Right): Eye-level stone courtyard with curved gray-tiled eaves, carved wooden lattice doors, and potted bonsai.",
+        "Panel 3 (Bottom-Left): Close-up detail of red silk festive lanterns, blue-and-white porcelain vase, and mossy garden stepping stones.",
+        "Panel 4 (Bottom-Right): Warm evening twilight with glowing red lanterns reflecting softly on the still willow pond."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, authentic historical traditional Chinese garden and pavilion, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide classical Chinese garden with curved wooden bridge arching over a tranquil lotus pond and weeping willow trees.\nPanel 2 (Top-Right): Eye-level stone courtyard with curved gray-tiled eaves, carved wooden lattice doors, and potted bonsai.\nPanel 3 (Bottom-Left): Close-up detail of red silk festive lanterns, blue-and-white porcelain vase, and mossy garden stepping stones.\nPanel 4 (Bottom-Right): Warm evening twilight with glowing red lanterns reflecting softly on the still willow pond.",
+      "book_count": 3,
+      "sample_books": [
+        "ORT149:The Dragon Dance",
+        "ORT227:The Willow Pattern Plot",
+        "ORT232:Chinese Adventure"
+      ]
+    },
+    {
+      "id": "victorian_london_viking_village",
+      "name": "Victorian Cobble Street & Viking Fjord Village",
+      "name_ko": "빅토리아 시대 거리와 바이킹 피오르드 마을",
+      "tier": "Tier 4: Stage 5–8 Adventure Worlds",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Atmospheric historical European settings: 19th-century Victorian cobbled London lane with iron gas lamps, and Nordic coastal Viking timber longhouse beside a misty fjord",
+      "sheet": "backgrounds_4view/victorian_london_viking_village.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide 19th-century Victorian cobbled street with brick townhouses, iron railings, and classic black gas streetlamps.",
+        "Panel 2 (Top-Right): Eye-level Victorian kitchen and parlor interior with cast-iron hearth, brass kettle, and heavy draped curtains.",
+        "Panel 3 (Bottom-Left): Scenic Nordic coastal fjord with wooden Viking longhouse, turf roof, and carved wooden longship moored at the shore.",
+        "Panel 4 (Bottom-Right): Misty atmospheric dusk with warm amber gas-lamp glow along wet Victorian cobblestones."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, authentic historical Victorian London and Nordic Viking coastal village, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide 19th-century Victorian cobbled street with brick townhouses, iron railings, and classic black gas streetlamps.\nPanel 2 (Top-Right): Eye-level Victorian kitchen and parlor interior with cast-iron hearth, brass kettle, and heavy draped curtains.\nPanel 3 (Bottom-Left): Scenic Nordic coastal fjord with wooden Viking longhouse, turf roof, and carved wooden longship moored at the shore.\nPanel 4 (Bottom-Right): Misty atmospheric dusk with warm amber gas-lamp glow along wet Victorian cobblestones.",
+      "book_count": 4,
+      "sample_books": [
+        "ORT241:The Kidnappers",
+        "ORT242:Viking Adventure",
+        "ORT246:Victorian Adventure",
+        "ORT250:What Was It Like"
+      ]
+    },
+    {
+      "id": "jungle_dinosaur_outback",
+      "name": "Tropical Jungle, Prehistoric Valley & Outback",
+      "name_ko": "열대 정글 · 공룡 계곡과 호주 아웃백",
+      "tier": "Tier 4: Stage 5–8 Adventure Worlds",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Lush prehistoric fern-filled rainforest canopy, mist-shrouded volcanic valley, and sun-baked red-earth Australian Outback eucalyptus bushland",
+      "sheet": "backgrounds_4view/jungle_dinosaur_outback.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide prehistoric misty valley with giant tree ferns, winding river, and distant volcanic ridge under dramatic clouds.",
+        "Panel 2 (Top-Right): Eye-level dense tropical rainforest trail with hanging vines, broad emerald palm leaves, and wild orchids.",
+        "Panel 3 (Bottom-Left): Sunlit red-ochre Australian Outback track lined with eucalyptus gum trees and rugged sandstone boulders.",
+        "Panel 4 (Bottom-Right): Golden tropical sunbeams filtering through damp jungle mist at dawn."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, authentic cinematic natural wilderness: tropical jungle and red-earth outback, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide prehistoric misty valley with giant tree ferns, winding river, and distant volcanic ridge under dramatic clouds.\nPanel 2 (Top-Right): Eye-level dense tropical rainforest trail with hanging vines, broad emerald palm leaves, and wild orchids.\nPanel 3 (Bottom-Left): Sunlit red-ochre Australian Outback track lined with eucalyptus gum trees and rugged sandstone boulders.\nPanel 4 (Bottom-Right): Golden tropical sunbeams filtering through damp jungle mist at dawn.",
+      "book_count": 5,
+      "sample_books": [
+        "ORT184:Noah s Ark Adventure",
+        "ORT194:The Orchid Thief",
+        "ORT208:Land of the Dinosaurs",
+        "ORT224:Lost in the Jungle",
+        "ORT236:Australian Adventure"
+      ]
+    },
+    {
+      "id": "red_planet_inventor_lab",
+      "name": "Red Planet Mars & Sci-Fi Inventor Workshop",
+      "name_ko": "붉은 행성 화성과 발명가 연구실",
+      "tier": "Tier 4: Stage 5–8 Adventure Worlds",
+      "source_origin": "new_stage1p_to_8_expansion",
+      "asset_status": "prompt_ready",
+      "location_token": "Cinematic rocky rust-red Martian canyon landscape with silver exploration rover, paired with a warm brass-and-glass inventor workshop filled with prisms and gears",
+      "sheet": "backgrounds_4view/red_planet_inventor_lab.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide cinematic Mars red-rock desert landscape with layered rust-orange canyons, fine red dust, and pale dusty-pink sky.",
+        "Panel 2 (Top-Right): Eye-level view of a practical metallic space exploration habitat dome and wheeled rover resting on Martian gravel.",
+        "Panel 3 (Bottom-Left): Warm tactile inventor's workshop with oak workbenches, glass prisms casting rainbows, brass telescopes, and copper coils.",
+        "Panel 4 (Bottom-Right): Dramatic twilight on the Red Planet with glowing habitat portholes under a starry dusk horizon."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural cinematic lighting, cinematic live-action sci-fi planet surface and tactile practical inventor workshop, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide cinematic Mars red-rock desert landscape with layered rust-orange canyons, fine red dust, and pale dusty-pink sky.\nPanel 2 (Top-Right): Eye-level view of a practical metallic space exploration habitat dome and wheeled rover resting on Martian gravel.\nPanel 3 (Bottom-Left): Warm tactile inventor's workshop with oak workbenches, glass prisms casting rainbows, brass telescopes, and copper coils.\nPanel 4 (Bottom-Right): Dramatic twilight on the Red Planet with glowing habitat portholes under a starry dusk horizon.",
+      "book_count": 8,
+      "sample_books": [
+        "ORT157:The Stars",
+        "ORT168:Kid Rocket",
+        "ORT175:The Whatsit",
+        "ORT177:Vanishing Cream",
+        "ORT223:Red Planet",
+        "ORT243:The Rainbow Machine",
+        "ORT244:The Flying Carpet",
+        "ORT248:The Evil Genie"
+      ]
+    }
+  ]
+}

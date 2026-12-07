@@ -1,0 +1,275 @@
+{
+  "project": "Early Reading Foundation (ORT × LF_G1) — Photorealistic Character & Background Consistency Bible",
+  "meta_standards": {
+    "character_consistency_meta": "https://kingspledu.github.io/character-consistency-meta/",
+    "illustration_pipeline_meta": "https://kingspledu.github.io/reading-illustration-pipeline-meta/"
+  },
+  "era": "Contemporary American suburban home, elementary school, and everyday life (2020s)",
+  "style_core": "Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).",
+  "heightSheets": [
+    {
+      "id": "cast_lineup_all_10",
+      "title": "통합 10인 실사 키 비교 라인업 (179cm → 32cm)",
+      "path": "height_sheets/cast_lineup_all_10.png",
+      "lineup": [
+        "dad_daniel",
+        "ms_carter",
+        "mom_hannah",
+        "grandma_rose",
+        "noah",
+        "leo",
+        "maya",
+        "chloe",
+        "sam",
+        "pip"
+      ],
+      "prompt": "Photorealistic 35mm Kodak film photography full-body height-comparison lineup chart in a wide horizontal 16:9 composition on a plain neutral mid-gray studio background (#C8C8C8) with very faint subtle horizontal light-gray height reference lines across the backdrop (strictly NO numbers, NO text). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). All 10 characters stand side-by-side in a single straight horizontal row on the exact same flat studio floor line, facing directly forward toward the camera, full-body head to toe completely visible with shoes/paws resting on the floor, strictly scaled to accurate relative heights in strict descending order from tallest on the far left (179cm) to shortest on the far right (32cm puppy). STRICTLY NO text, NO numbers, NO letters, NO labels, NO watermark.\n\n10 characters standing side-by-side from left to right (tallest to shortest):\n1 (179cm): Dad (Daniel) — 38-year-old warm American father, fair-warm skin, short neatly trimmed light brown hair, gentle friendly smile, medium athletic build. Wearing a navy-blue cotton collared polo shirt, khaki-beige chino trousers, a brown leather belt, and clean white-and-navy lace-up casual sneakers.\n2 (167cm): Ms. Carter — 32-year-old kind American female elementary teacher, warm natural complexion, shoulder-length wavy chestnut hair, warm encouraging smile, wearing thin gold-rimmed round eyeglasses. Wearing a soft sage-green knit cardigan over a crisp white cotton blouse, knee-length navy pleated skirt, and tan leather flat shoes.\n3 (165cm): Mom (Hannah) — 36-year-old warm American mother, fair natural skin, medium-long chestnut-brown hair tied in a relaxed low ponytail, gentle warm eyes, cheerful smile. Wearing a soft light-blue chambray button-up overshirt with rolled-up sleeves over a plain white crew-neck t-shirt, medium-wash straight jeans, and clean white canvas sneakers.\n4 (158cm): Grandma Rose — 66-year-old lively warm American grandmother, short soft curly silver-white hair, twinkling eyes, gentle laugh lines, warm smile. Wearing a cozy cream-and-burgundy patterned knit crewneck sweater over a white collared shirt, relaxed charcoal slacks, and dark brown leather loafers.\n5 (129cm): Noah — 8-year-old cheerful Black American boy, rich warm brown skin, short neat fade haircut, bright expressive eyes, energetic wide smile. Wearing a charcoal-gray zip-up hoodie open over a white cotton t-shirt, classic blue denim jeans, and clean black-and-white athletic sneakers.\n6 (124cm): Leo — 7-year-old curious fair-skinned American boy with the exact same pale light skin tone as his twin sister Maya, soft fluffy light golden-brown wavy-curly hair, warm expressive eyes, playful friendly grin. Wearing a classic green-and-white wide-striped collared polo shirt, dark blue jeans, and gray-and-white lace-up canvas sneakers.\n7 (122cm): Maya — 7-year-old bright fair-skinned American girl, neat chin-length straight brown bob haircut with soft bangs, warm expressive dark eyes, cheerful smile. Wearing a red-and-white horizontal-striped cotton t-shirt under classic blue denim overalls, white socks, and clean white canvas sneakers.\n8 (120cm): Chloe — 7-year-old cheerful East Asian-American girl, warm light skin, straight dark brown-black hair tied in two neat low pigtails, bright friendly smile. Wearing a soft butter-yellow collared cotton day dress, white ankle socks, and navy canvas sneakers.\n9 (108cm): Sam — 5-year-old energetic fair-skinned American little boy with rounder toddler cheeks, big bright curious eyes, cheerful grin, straight short light-brown hair peeking out under a classic navy-and-red baseball cap. Wearing a cozy sky-blue pullover hoodie with a front kangaroo pocket, knee-length khaki cargo shorts, tall white-and-navy striped crew socks, and chunky velcro sneakers.\n10 (32cm): Pip — Small cheerful scruffy white-and-tan spotted terrier puppy (32cm tall at shoulder), floppy tan-patched ears, bright dark eyes, black button nose, wagging tail, wearing a simple red leather collar with a small brass round tag."
+    }
+  ],
+  "heightsCm": {
+    "dad_daniel": 179,
+    "ms_carter": 167,
+    "mom_hannah": 165,
+    "grandma_rose": 158,
+    "noah": 129,
+    "leo": 124,
+    "maya": 122,
+    "chloe": 120,
+    "sam": 108,
+    "pip": 32
+  },
+  "characters": [
+    {
+      "id": "dad_daniel",
+      "name": "Dad (Daniel)",
+      "name_ko": "아빠 (다니엘)",
+      "role": "Father · 아빠",
+      "ort_map": "Dad",
+      "group": "family",
+      "groupLabel": "가족 (Family)",
+      "height_cm": 179,
+      "summary_ko": "38세 다정한 미국인 아빠 · 짧은 단정 헤어 · 네이비 폴로셔츠 · 베이지 치노팬츠 · 스니커즈",
+      "visual": "38-year-old warm American father, fair-warm skin, short neatly trimmed light brown hair, gentle friendly smile, medium athletic build. Wearing a navy-blue cotton collared polo shirt, khaki-beige chino trousers, a brown leather belt, and clean white-and-navy lace-up casual sneakers.",
+      "prompt_token": "Daniel (38yo American father, 179cm, short neatly trimmed light brown hair, warm smile, navy-blue cotton polo shirt, khaki chino pants, casual sneakers)",
+      "evidence": "Early Reading Foundation Vol.1–4 전권 가족 대표 등장 (House for Sale, Big Feet 등)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Dad (Daniel), 38-year-old warm American father, fair-warm skin, short neatly trimmed light brown hair, gentle friendly smile, medium athletic build. Wearing a navy-blue cotton collared polo shirt, khaki-beige chino trousers, a brown leather belt, and clean white-and-navy lace-up casual sneakers.",
+      "sheet": "sheets_individual/dad_daniel.png"
+    },
+    {
+      "id": "ms_carter",
+      "name": "Ms. Carter",
+      "name_ko": "카터 선생님",
+      "role": "Grade 1 Teacher · 1학년 담임",
+      "ort_map": "Mrs May",
+      "group": "school",
+      "groupLabel": "학교 (School)",
+      "height_cm": 167,
+      "summary_ko": "32세 친절한 초등 여교사 · 어깨 길이 웨이브 헤어 · 얇은 둥근 안경 · 세이지 니트 가디건 · 플리츠 스커트",
+      "visual": "32-year-old kind American female elementary teacher, warm natural complexion, shoulder-length wavy chestnut hair, warm encouraging smile, wearing thin gold-rimmed round eyeglasses. Wearing a soft sage-green knit cardigan over a crisp white cotton blouse, knee-length navy pleated skirt, and tan leather flat shoes.",
+      "prompt_token": "Ms. Carter (32yo female Grade 1 teacher, 167cm, shoulder-length wavy chestnut hair, thin round glasses, sage-green knit cardigan over white blouse, navy skirt, flats)",
+      "evidence": "학교·교실 에피소드 전권 담임 교사 (Class Play, School Trip 등)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Ms. Carter, 32-year-old kind American female elementary teacher, warm natural complexion, shoulder-length wavy chestnut hair, warm encouraging smile, wearing thin gold-rimmed round eyeglasses. Wearing a soft sage-green knit cardigan over a crisp white cotton blouse, knee-length navy pleated skirt, and tan leather flat shoes.",
+      "sheet": "sheets_individual/ms_carter.png"
+    },
+    {
+      "id": "mom_hannah",
+      "name": "Mom (Hannah)",
+      "name_ko": "엄마 (한나)",
+      "role": "Mother · 엄마",
+      "ort_map": "Mum",
+      "group": "family",
+      "groupLabel": "가족 (Family)",
+      "height_cm": 165,
+      "summary_ko": "36세 따뜻한 미국인 엄마 · 로우 포니테일 · 소매 걷은 데님/샴브레이 셔츠 + 흰 티 · 스트레이트 팬츠",
+      "visual": "36-year-old warm American mother, fair natural skin, medium-long chestnut-brown hair tied in a relaxed low ponytail, gentle warm eyes, cheerful smile. Wearing a soft light-blue chambray button-up overshirt with rolled-up sleeves over a plain white crew-neck t-shirt, medium-wash straight jeans, and clean white canvas sneakers.",
+      "prompt_token": "Hannah (36yo American mother, 165cm, chestnut low ponytail, rolled-sleeve light-blue chambray overshirt over white tee, straight jeans, white canvas sneakers)",
+      "evidence": "Early Reading Foundation Vol.1–4 전권 가족 대표 등장 (Mom's New Hat, House for Sale 등)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Mom (Hannah), 36-year-old warm American mother, fair natural skin, medium-long chestnut-brown hair tied in a relaxed low ponytail, gentle warm eyes, cheerful smile. Wearing a soft light-blue chambray button-up overshirt with rolled-up sleeves over a plain white crew-neck t-shirt, medium-wash straight jeans, and clean white canvas sneakers.",
+      "sheet": "sheets_individual/mom_hannah.png"
+    },
+    {
+      "id": "grandma_rose",
+      "name": "Grandma Rose",
+      "name_ko": "로즈 할머니",
+      "role": "Grandmother · 할머니",
+      "ort_map": "Gran",
+      "group": "family",
+      "groupLabel": "가족 (Family)",
+      "height_cm": 158,
+      "summary_ko": "66세 활기찬 할머니 · 짧은 은발 웨이브 · 포근한 버건디/크림 니트 스웨터 · 슬랙스 · 로퍼",
+      "visual": "66-year-old lively warm American grandmother, short soft curly silver-white hair, twinkling eyes, gentle laugh lines, warm smile. Wearing a cozy cream-and-burgundy patterned knit crewneck sweater over a white collared shirt, relaxed charcoal slacks, and dark brown leather loafers.",
+      "prompt_token": "Grandma Rose (66yo lively grandmother, 158cm, short soft curly silver hair, cream-and-burgundy knit sweater over collared shirt, charcoal slacks, brown loafers)",
+      "evidence": "가족 나들이·방문 에피소드 핵심 인물 (Grandma Visits 등)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Grandma Rose, 66-year-old lively warm American grandmother, short soft curly silver-white hair, twinkling eyes, gentle laugh lines, warm smile. Wearing a cozy cream-and-burgundy patterned knit crewneck sweater over a white collared shirt, relaxed charcoal slacks, and dark brown leather loafers.",
+      "sheet": "sheets_individual/grandma_rose.png"
+    },
+    {
+      "id": "noah",
+      "name": "Noah",
+      "name_ko": "노아",
+      "role": "Neighbor Friend · 이웃 친구",
+      "ort_map": "Wilf / Nadim / Lee",
+      "group": "friends",
+      "groupLabel": "친구 (Friends)",
+      "height_cm": 129,
+      "summary_ko": "8세 쾌활한 흑인 미국인 소년 · 짧은 페이드 컷 · 차콜 집업 후드 + 흰 티 · 청바지 · 운동화",
+      "visual": "8-year-old cheerful Black American boy, rich warm brown skin, short neat fade haircut, bright expressive eyes, energetic wide smile. Wearing a charcoal-gray zip-up hoodie open over a white cotton t-shirt, classic blue denim jeans, and clean black-and-white athletic sneakers.",
+      "prompt_token": "Noah (8yo Black American boy, 129cm, short neat fade haircut, charcoal zip hoodie over white tee, blue jeans, athletic sneakers)",
+      "evidence": "이웃·학교 모험 에피소드 단짝 친구 (Noah's New Bike, The Go-kart 등)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Noah, 8-year-old cheerful Black American boy, rich warm brown skin, short neat fade haircut, bright expressive eyes, energetic wide smile. Wearing a charcoal-gray zip-up hoodie open over a white cotton t-shirt, classic blue denim jeans, and clean black-and-white athletic sneakers.",
+      "sheet": "sheets_individual/noah.png"
+    },
+    {
+      "id": "leo",
+      "name": "Leo",
+      "name_ko": "레오",
+      "role": "Main Boy (Twin Brother) · 쌍둥이 오빠",
+      "ort_map": "Chip",
+      "group": "family",
+      "groupLabel": "가족 (Family)",
+      "height_cm": 124,
+      "summary_ko": "7세 호기심 많은 미국인 소년 · 마야와 동일한 밝은 피부 · 부드러운 금갈색 웨이브 곱슬 · 초록 줄무늬 폴로 · 청바지",
+      "visual": "7-year-old curious fair-skinned American boy with the exact same pale light skin tone as his twin sister Maya, soft fluffy light golden-brown wavy-curly hair, warm expressive eyes, playful friendly grin. Wearing a classic green-and-white wide-striped collared polo shirt, dark blue jeans, and gray-and-white lace-up canvas sneakers.",
+      "prompt_token": "Leo (7yo fair-skinned American boy, 124cm, fluffy light golden-brown wavy-curly hair, green-and-white wide-striped polo shirt, dark blue jeans, canvas sneakers)",
+      "evidence": "전권 핵심 주인공 — 마야의 쌍둥이 형제 (ORT Chip 1:1 매핑)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Leo, 7-year-old curious fair-skinned American boy with the exact same pale light skin tone as his twin sister Maya, soft fluffy light golden-brown wavy-curly hair, warm expressive eyes, playful friendly grin. Wearing a classic green-and-white wide-striped collared polo shirt, dark blue jeans, and gray-and-white lace-up canvas sneakers.",
+      "sheet": "sheets_individual/leo.png"
+    },
+    {
+      "id": "maya",
+      "name": "Maya",
+      "name_ko": "마야",
+      "role": "Main Girl (Twin Sister) · 쌍둥이 주인공",
+      "ort_map": "Biff",
+      "group": "family",
+      "groupLabel": "가족 (Family)",
+      "height_cm": 122,
+      "summary_ko": "7세 밝은 미국인 소녀 · 턱선 단발 보브 + 앞머리 · 빨간 줄무늬 티 + 데님 멜빵바지 · 흰 스니커즈",
+      "visual": "7-year-old bright fair-skinned American girl, neat chin-length straight brown bob haircut with soft bangs, warm expressive dark eyes, cheerful smile. Wearing a red-and-white horizontal-striped cotton t-shirt under classic blue denim overalls, white socks, and clean white canvas sneakers.",
+      "prompt_token": "Maya (7yo fair-skinned American girl, 122cm, chin-length brown bob hair with bangs, red-and-white striped tee under blue denim overalls, white sneakers)",
+      "evidence": "전권 핵심 주인공 — 레오의 쌍둥이 여동생 (ORT Biff 1:1 매핑)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Maya, 7-year-old bright fair-skinned American girl, neat chin-length straight brown bob haircut with soft bangs, warm expressive dark eyes, cheerful smile. Wearing a red-and-white horizontal-striped cotton t-shirt under classic blue denim overalls, white socks, and clean white canvas sneakers.",
+      "sheet": "sheets_individual/maya.png"
+    },
+    {
+      "id": "chloe",
+      "name": "Chloe",
+      "name_ko": "클로이",
+      "role": "Best Friend · 단짝 친구",
+      "ort_map": "Wilma / Anneena / Kate",
+      "group": "friends",
+      "groupLabel": "친구 (Friends)",
+      "height_cm": 120,
+      "summary_ko": "7세 동아시아계 미국인 소녀 · 양갈래 낮은 포니테일 · 머스타드/라이트 칼라 원피스 · 흰 양말 · 캔버스화",
+      "visual": "7-year-old cheerful East Asian-American girl, warm light skin, straight dark brown-black hair tied in two neat low pigtails, bright friendly smile. Wearing a soft butter-yellow collared cotton day dress, white ankle socks, and navy canvas sneakers.",
+      "prompt_token": "Chloe (7yo East Asian-American girl, 120cm, straight dark hair in two neat low pigtails, butter-yellow collared cotton dress, white ankle socks, navy canvas sneakers)",
+      "evidence": "학교·동네 놀이 에피소드 단짝 친구 (ORT Wilma/Anneena 1:1 매핑)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Chloe, 7-year-old cheerful East Asian-American girl, warm light skin, straight dark brown-black hair tied in two neat low pigtails, bright friendly smile. Wearing a soft butter-yellow collared cotton day dress, white ankle socks, and navy canvas sneakers.",
+      "sheet": "sheets_individual/chloe.png"
+    },
+    {
+      "id": "sam",
+      "name": "Sam",
+      "name_ko": "샘",
+      "role": "Younger Brother · 막내 남동생",
+      "ort_map": "Kipper",
+      "group": "family",
+      "groupLabel": "가족 (Family)",
+      "height_cm": 108,
+      "summary_ko": "5세 통통한 볼의 막내 소년 · 직모 앞머리 + 야구모자 · 스카이블루 후드티 · 반바지 · 줄무늬 긴 양말 · 벨크로 운동화",
+      "visual": "5-year-old energetic fair-skinned American little boy with rounder toddler cheeks, big bright curious eyes, cheerful grin, straight short light-brown hair peeking out under a classic navy-and-red baseball cap. Wearing a cozy sky-blue pullover hoodie with a front kangaroo pocket, knee-length khaki cargo shorts, tall white-and-navy striped crew socks, and chunky velcro sneakers.",
+      "prompt_token": "Sam (5yo American little boy, 108cm, round cheeks, straight bangs under navy baseball cap, sky-blue pocket hoodie, khaki shorts, tall striped socks, velcro sneakers)",
+      "evidence": "전권 핵심 막내 주인공 — 호기심 많은 개구쟁이 (ORT Kipper 1:1 매핑)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Sam, 5-year-old energetic fair-skinned American little boy with rounder toddler cheeks, big bright curious eyes, cheerful grin, straight short light-brown hair peeking out under a classic navy-and-red baseball cap. Wearing a cozy sky-blue pullover hoodie with a front kangaroo pocket, knee-length khaki cargo shorts, tall white-and-navy striped crew socks, and chunky velcro sneakers.",
+      "sheet": "sheets_individual/sam.png"
+    },
+    {
+      "id": "pip",
+      "name": "Pip",
+      "name_ko": "핍",
+      "role": "Family Puppy · 가족 반려견",
+      "ort_map": "Floppy",
+      "group": "family",
+      "groupLabel": "가족 (Family)",
+      "height_cm": 32,
+      "summary_ko": "체고 32cm 복슬복슬한 얼룩 테리어 강아지 · 처진 갈색 점박이 귀 · 빨간 목걸이",
+      "visual": "Small cheerful scruffy white-and-tan spotted terrier puppy (32cm tall at shoulder), floppy tan-patched ears, bright dark eyes, black button nose, wagging tail, wearing a simple red leather collar with a small brass round tag.",
+      "prompt_token": "Pip (small scruffy white-and-tan spotted terrier puppy, 32cm shoulder height, floppy patched ears, red collar with brass tag)",
+      "evidence": "전권 마스코트 가족 반려견 (ORT Floppy 1:1 매핑)",
+      "turnaround_prompt": "Photorealistic 35mm Kodak film photography character turnaround reference sheet in a wide horizontal 16:9 editorial layout on a completely plain neutral mid-gray studio backdrop (#C8C8C8) with soft, even, shadowless studio lighting. Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin).\nEXACT PANEL COMPOSITION:\n- Left (40% width): 1 large, razor-sharp, detailed chest-up front-facing portrait.\n- Center-left: 1 smaller clean 90-degree side-profile head-and-shoulders bust portrait.\n- Center-right: 1 full-body front-view standing pose from head to toe with shoes fully visible on the studio floor.\n- Far right: 1 full-body back-view standing pose from head to toe with shoes fully visible on the studio floor.\nSTRICT CONSISTENCY & CLEANLINESS: Exact same real person, identical face, hairstyle, body proportions, outfit, and footwear across all 4 views. Plain neutral gray studio background only. STRICTLY NO text, NO names, NO labels, NO titles, NO numbers, NO expression grids, NO color swatches, NO props display, NO borders, NO decorative frames, NO logos, NO complex background, NO watermark.\n\nCHARACTER: Pip, Small cheerful scruffy white-and-tan spotted terrier puppy (32cm tall at shoulder), floppy tan-patched ears, bright dark eyes, black button nose, wagging tail, wearing a simple red leather collar with a small brass round tag.",
+      "sheet": "sheets_individual/pip.png"
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "home_backyard",
+      "name": "Family Home & Backyard",
+      "name_ko": "가족의 집과 뒷마당",
+      "location_token": "Sunny 2020s American suburban two-story clapboard family home and green backyard with wooden fence, patio table, and leafy oak tree with a wooden tree house",
+      "sheet": "backgrounds_4view/home_backyard.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide exterior front view of a cozy cream two-story American suburban house with front porch and sunny green lawn.",
+        "Panel 2 (Top-Right): Sunny backyard view with green grass, wooden privacy fence, red patio table, and a tall oak tree with a wooden tree house.",
+        "Panel 3 (Bottom-Left): Bright warm family living room interior with soft sofa, sunlit window, bookshelves, and hardwood floor.",
+        "Panel 4 (Bottom-Right): Cozy sunny kids' bedroom with twin wooden beds, window overlooking green trees, and neatly shelved picture books."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide exterior front view of a cozy cream two-story American suburban house with front porch and sunny green lawn.\nPanel 2 (Top-Right): Sunny backyard view with green grass, wooden privacy fence, red patio table, and a tall oak tree with a wooden tree house.\nPanel 3 (Bottom-Left): Bright warm family living room interior with soft sofa, sunlit window, bookshelves, and hardwood floor.\nPanel 4 (Bottom-Right): Cozy sunny kids' bedroom with twin wooden beds, window overlooking green trees, and neatly shelved picture books."
+    },
+    {
+      "id": "grade1_classroom",
+      "name": "Grade 1 Classroom & Schoolyard",
+      "name_ko": "1학년 교실과 학교 운동장",
+      "location_token": "Bright contemporary American elementary Grade 1 classroom with wooden student desks, colorful wall displays (no readable text), sunny windows, and schoolyard",
+      "sheet": "backgrounds_4view/grade1_classroom.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide shot of a bright American Grade 1 elementary classroom with small wooden desks, reading rug, and large sunny windows.",
+        "Panel 2 (Top-Right): Cozy classroom reading corner with low wooden bookcases, colorful floor cushions, and soft morning sunlight.",
+        "Panel 3 (Bottom-Left): Clean elementary school brick hallway with small student cubbies and sunlight streaming through glass doors.",
+        "Panel 4 (Bottom-Right): Sunny elementary schoolyard with red-brick school building, asphalt hopscotch court, and green lawn."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide shot of a bright American Grade 1 elementary classroom with small wooden desks, reading rug, and large sunny windows.\nPanel 2 (Top-Right): Cozy classroom reading corner with low wooden bookcases, colorful floor cushions, and soft morning sunlight.\nPanel 3 (Bottom-Left): Clean elementary school brick hallway with small student cubbies and sunlight streaming through glass doors.\nPanel 4 (Bottom-Right): Sunny elementary schoolyard with red-brick school building, asphalt hopscotch court, and green lawn."
+    },
+    {
+      "id": "oak_park",
+      "name": "Oak Park & Playground",
+      "name_ko": "오크 공원과 놀이터",
+      "location_token": "Warm sunlit neighborhood park with wooden playground swings, sandbox, paved walking path, leafy oak trees, and calm duck pond",
+      "sheet": "backgrounds_4view/oak_park.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide sunlit neighborhood park lawn framed by mature oak trees and a gently curving paved walking path.",
+        "Panel 2 (Top-Right): Wooden neighborhood playground with swing set, slide, and timber-framed sandbox in golden afternoon light.",
+        "Panel 3 (Bottom-Left): Peaceful park duck pond with grassy banks, wooden footbridge, and dappled sunlight on the water.",
+        "Panel 4 (Bottom-Right): Shaded wooden picnic bench under a large oak tree overlooking open green park fields."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide sunlit neighborhood park lawn framed by mature oak trees and a gently curving paved walking path.\nPanel 2 (Top-Right): Wooden neighborhood playground with swing set, slide, and timber-framed sandbox in golden afternoon light.\nPanel 3 (Bottom-Left): Peaceful park duck pond with grassy banks, wooden footbridge, and dappled sunlight on the water.\nPanel 4 (Bottom-Right): Shaded wooden picnic bench under a large oak tree overlooking open green park fields."
+    },
+    {
+      "id": "pet_shop_street",
+      "name": "Neighborhood Main Street & Pet Shop",
+      "name_ko": "동네 메인 스트리트와 펫샵",
+      "location_token": "Friendly small-town American sidewalk with red-brick storefronts, bright pet shop display window, striped awning, and parked red neighborhood bus",
+      "sheet": "backgrounds_4view/pet_shop_street.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide view of a friendly small-town American main street with red-brick shops, green trees, and sunny sidewalk.",
+        "Panel 2 (Top-Right): Cozy red-brick pet shop storefront with a striped canvas awning and bright clean glass display window (no readable text).",
+        "Panel 3 (Bottom-Left): Sunny sidewalk crosswalk with a cheerful red local bus parked at a quiet neighborhood stop.",
+        "Panel 4 (Bottom-Right): Warm neighborhood bakery and bookshop corner with flower boxes and dappled afternoon sunlight."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide view of a friendly small-town American main street with red-brick shops, green trees, and sunny sidewalk.\nPanel 2 (Top-Right): Cozy red-brick pet shop storefront with a striped canvas awning and bright clean glass display window (no readable text).\nPanel 3 (Bottom-Left): Sunny sidewalk crosswalk with a cheerful red local bus parked at a quiet neighborhood stop.\nPanel 4 (Bottom-Right): Warm neighborhood bakery and bookshop corner with flower boxes and dappled afternoon sunlight."
+    },
+    {
+      "id": "beach_shore",
+      "name": "Sunny Beach & Sandcastle Shore",
+      "name_ko": "햇살 가득한 해변과 모래사장",
+      "location_token": "Bright sunny sandy family beach with gentle blue ocean waves, wooden boardwalk, coastal dunes, and clear blue sky",
+      "sheet": "backgrounds_4view/beach_shore.png",
+      "views": [
+        "Panel 1 (Top-Left): Wide sunlit golden sandy beach with gentle foamy turquoise ocean waves and clear blue sky.",
+        "Panel 2 (Top-Right): Close view of damp smooth shoreline sand with colorful plastic beach buckets and a sandcastle (no people).",
+        "Panel 3 (Bottom-Left): Weathered wooden beach boardwalk winding through grassy sand dunes toward the sparkling ocean.",
+        "Panel 4 (Bottom-Right): Quiet sunny coastal pier and calm shallow tide pools reflecting soft afternoon clouds."
+      ],
+      "prompt_4view": "Photorealistic 35mm Kodak film photography 2x2 four-panel architectural & environment reference sheet on a 16:9 horizontal canvas. CRITICAL LAYOUT RULE: Place the 2x2 grid of 4 clean borderless panels (separated by thin crisp pure-white #FFFFFF gutters) strictly within the LEFT 86% of the canvas width ONLY. Leave the RIGHT 14% of the canvas width as a completely blank, solid pure-white (#FFFFFF) empty margin with ZERO artwork inside it (watermark isolation margin). Photorealistic 35mm Kodak film photography, natural authentic skin texture, real fabric weaves, lifelike hair strands, crisp studio portrait lens (50mm f/4). Strictly live-action real-life photograph ONLY (NO illustration, NO cartoon, NO watercolor, NO anime, NO 3D CGI render, NO plastic skin). Natural warm daylight, authentic contemporary 2020s American suburban setting, ZERO people/characters in frame, STRICTLY NO text, NO signs with readable letters, NO labels, NO watermark inside the left 86% artwork.\nPanel 1 (Top-Left): Wide sunlit golden sandy beach with gentle foamy turquoise ocean waves and clear blue sky.\nPanel 2 (Top-Right): Close view of damp smooth shoreline sand with colorful plastic beach buckets and a sandcastle (no people).\nPanel 3 (Bottom-Left): Weathered wooden beach boardwalk winding through grassy sand dunes toward the sparkling ocean.\nPanel 4 (Bottom-Right): Quiet sunny coastal pier and calm shallow tide pools reflecting soft afternoon clouds."
+    }
+  ]
+}

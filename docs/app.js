@@ -16,21 +16,24 @@ document.querySelectorAll('.tab-btn').forEach(btn => {
 });
 
 async function init() {
-  const [series, stages, templates, tokens, components, rules] = await Promise.all([
+  const [series, stages, templates, tokens, components, rules, charsExp, bgsExp] = await Promise.all([
     loadJson('data/series_master.json'),
     loadJson('data/stage_profiles.json'),
     loadJson('data/page_templates.json'),
     loadJson('data/design_tokens.json'),
     loadJson('data/components.json'),
     loadJson('data/content_rules.json'),
+    loadJson('data/characters_expanded.json'),
+    loadJson('data/backgrounds_expanded.json'),
   ]);
-  Object.assign(state, { series, stages, templates, tokens, components, rules });
+  Object.assign(state, { series, stages, templates, tokens, components, rules, charsExp, bgsExp });
 
   renderOverview();
   initBlueprint();
   renderStages();
   renderComponents();
   initPilots();
+  renderConsistency();
   renderDownloads();
 }
 
@@ -260,6 +263,85 @@ function initPilots() {
   };
   sel.addEventListener('change', draw);
   draw();
+}
+
+function copyPrompt(text, btn) {
+  navigator.clipboard.writeText(text).then(() => {
+    const old = btn.textContent;
+    btn.textContent = '복사됨 ✓';
+    setTimeout(() => { btn.textContent = old; }, 1400);
+  });
+}
+
+function renderConsistency() {
+  const cs = state.charsExp;
+  const bs = state.bgsExp;
+  document.getElementById('cons-summary').innerHTML = [
+    { label: '총 캐릭터 (실사 고정)', val: `${cs.summary.total_characters}명`, sub: `기존 ${cs.summary.existing_characters}명 + 신규 ${cs.summary.new_characters_added}명` },
+    { label: '키 비교 라인업', val: `${cs.summary.total_height_lineups}장`, sub: '그룹당 6~10명 (181cm → 26cm)' },
+    { label: '총 배경 4뷰 (2×2+14%)', val: `${bs.summary.total_backgrounds}곳`, sub: `기존 ${bs.summary.existing_backgrounds}곳 + 신규 ${bs.summary.new_backgrounds_added}곳` },
+    { label: '전수 매핑 도서', val: `${cs.summary.storybooks_covered}권`, sub: 'Stage 1+–8 전체 이야기책 100%' },
+  ].map(s => `
+    <div class="card">
+      <div class="stat-label">${s.label}</div>
+      <div class="stat-val">${s.val}</div>
+      <div class="stat-sub">${s.sub}</div>
+    </div>
+  `).join('');
+
+  document.getElementById('cons-chars-table').innerHTML = `
+    <table>
+      <thead><tr><th>ID / 이름</th><th>키</th><th>그룹</th><th>상태</th><th>등장 권수</th><th>요약</th><th>프롬프트</th></tr></thead>
+      <tbody>
+        ${cs.characters.map((c, idx) => `
+          <tr>
+            <td><strong>${c.name}</strong><br><code>${c.id}</code></td>
+            <td>${c.height_cm}cm</td>
+            <td>${c.group}</td>
+            <td><span class="badge ${c.asset_status === 'generated' ? 'b-ok' : 'b-warn'}">${c.asset_status}</span></td>
+            <td>${c.book_appearance_count}권</td>
+            <td style="font-size:12px;">${c.summary_ko || ''}</td>
+            <td><button class="btn" style="cursor:pointer;" onclick="copyPrompt(state.charsExp.characters[${idx}].turnaround_prompt, this)">4뷰 복사</button></td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
+  `;
+
+  document.getElementById('cons-heights-table').innerHTML = `
+    <table>
+      <thead><tr><th>라인업 ID</th><th>제목</th><th>인원 수</th><th>상태</th><th>프롬프트</th></tr></thead>
+      <tbody>
+        ${cs.heightSheets.map((h, idx) => `
+          <tr>
+            <td><code>${h.id}</code></td>
+            <td>${h.title}</td>
+            <td>${h.lineup.length}명</td>
+            <td><span class="badge ${h.asset_status === 'generated' ? 'b-ok' : 'b-warn'}">${h.asset_status || 'generated'}</span></td>
+            <td><button class="btn" style="cursor:pointer;" onclick="copyPrompt(state.charsExp.heightSheets[${idx}].prompt, this)">라인업 복사</button></td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
+  `;
+
+  document.getElementById('cons-bgs-table').innerHTML = `
+    <table>
+      <thead><tr><th>ID / 배경명</th><th>티어</th><th>상태</th><th>매핑 권수</th><th>고정 위치 토큰</th><th>프롬프트</th></tr></thead>
+      <tbody>
+        ${bs.backgrounds.map((b, idx) => `
+          <tr>
+            <td><strong>${b.name_ko || b.name}</strong><br><code>${b.id}</code></td>
+            <td style="font-size:12px;">${b.tier || ''}</td>
+            <td><span class="badge ${b.asset_status === 'generated' ? 'b-ok' : 'b-warn'}">${b.asset_status}</span></td>
+            <td>${b.book_count}권</td>
+            <td style="font-size:11.5px;color:var(--muted);">${b.location_token}</td>
+            <td><button class="btn" style="cursor:pointer;" onclick="copyPrompt(state.bgsExp.backgrounds[${idx}].prompt_4view, this)">4뷰 복사</button></td>
+          </tr>
+        `).join('')}
+      </tbody>
+    </table>
+  `;
 }
 
 function renderDownloads() {
