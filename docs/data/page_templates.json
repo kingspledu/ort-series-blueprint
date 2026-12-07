@@ -315,7 +315,7 @@
           "style_id": "STYLE_COVER_TITLE",
           "max_words": 8,
           "max_chars": 42,
-          "max_lines": 2,
+          "max_lines": 3,
           "align": "left",
           "allow_overflow": false
         },

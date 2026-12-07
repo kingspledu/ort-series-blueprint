@@ -31,14 +31,18 @@ TOKENS_PATH = PROJECT_DIR / "data/design/design_tokens.json"
 LOGO_COLOR_PATH = PROJECT_DIR / "assets/icons/dugongbooks_emblem.png"
 LOGO_MONO_PATH = PROJECT_DIR / "assets/icons/dugongbooks_emblem_mono.png"
 WIN_FONTS_DIR = Path(r"C:\Windows\Fonts")
+LOCAL_FONTS_DIR = PROJECT_DIR / "assets/fonts"
 
 FONT_MAP = {
-    "ComicSansMS-Bold": "comicbd.ttf",
-    "ComicSansMS": "comic.ttf",
-    "Georgia": "georgia.ttf",
-    "Georgia-Bold": "georgiab.ttf",
-    "TrebuchetMS": "trebuc.ttf",
-    "TrebuchetMS-Bold": "trebucbd.ttf",
+    "Slackey": LOCAL_FONTS_DIR / "Slackey-Regular.ttf",
+    "FreckleFace": LOCAL_FONTS_DIR / "FreckleFace-Regular.ttf",
+    "LondrinaSolid": LOCAL_FONTS_DIR / "LondrinaSolid-Black.ttf",
+    "ComicSansMS-Bold": WIN_FONTS_DIR / "comicbd.ttf",
+    "ComicSansMS": WIN_FONTS_DIR / "comic.ttf",
+    "Georgia": WIN_FONTS_DIR / "georgia.ttf",
+    "Georgia-Bold": WIN_FONTS_DIR / "georgiab.ttf",
+    "TrebuchetMS": WIN_FONTS_DIR / "trebuc.ttf",
+    "TrebuchetMS-Bold": WIN_FONTS_DIR / "trebucbd.ttf",
 }
 _FONTS_REGISTERED = False
 
@@ -51,8 +55,7 @@ def register_fonts():
     global _FONTS_REGISTERED
     if _FONTS_REGISTERED:
         return
-    for font_name, ttf_name in FONT_MAP.items():
-        ttf_path = WIN_FONTS_DIR / ttf_name
+    for font_name, ttf_path in FONT_MAP.items():
         if ttf_path.exists():
             pdfmetrics.registerFont(TTFont(font_name, str(ttf_path)))
     _FONTS_REGISTERED = True
@@ -474,8 +477,8 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
             bt_spec = tpl["slots"]["book_title"]
             bt_st = styles[bt_spec["style_id"]]
             tx, ty, tw, th = norm_to_rl_rect(bt_spec["bbox_normalized"], page_w, page_h)
-            # Slightly tighter 32pt on back cover left column
-            bt_st_back = dict(bt_st, size_pt=30, line_height_pt=34)
+            # Slightly tighter 25pt on back cover left column for wide quirky display font
+            bt_st_back = dict(bt_st, size_pt=25, line_height_pt=31)
             lines, errs = check_and_wrap(bt_spec, slots_data.get("book_title"), bt_st_back, tw, th, pdf_idx)
             all_errors.extend(errs)
             if not errs:
