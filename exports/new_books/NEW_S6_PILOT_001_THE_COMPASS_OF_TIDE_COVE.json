@@ -6,9 +6,9 @@
   "reference_template_profile": "STAGE_6_UPPER_SERIF_CALIBRATED",
   "title": "The Compass of Tide Cove",
   "subtitle": null,
-  "brand_series_name": "Sunbeam Readers",
+  "brand_series_name": "Dugongbooks Readers",
   "author": "Hana Park",
-  "illustrator": "Studio Sunbeam",
+  "illustrator": "Dugongbooks Studio",
   "learning_objectives": [
     "Multi-sentence literary paragraphs",
     "Inference from descriptive clues",
@@ -54,10 +54,10 @@
       "illustration_prompt": "Full-bleed coastal harbor cover: Nora and Owen holding a brass compass with a white lighthouse across the misty bay.",
       "illustration_asset_path": null,
       "slots": {
-        "series_brand": "Sunbeam Readers",
+        "series_brand": "Dugongbooks Readers",
         "stage_badge": "Stage 6",
         "book_title": "The Compass of Tide Cove",
-        "author_credit": "Series created by Hana Park and Studio Sunbeam"
+        "author_credit": "Series created by Hana Park and Dugongbooks Studio"
       }
     },
     {
@@ -68,7 +68,7 @@
       "illustration_prompt": null,
       "illustration_asset_path": null,
       "slots": {
-        "guide_title": "Written by Hana Park\nIllustrated by Studio Sunbeam",
+        "guide_title": "Written by Hana Park\nIllustrated by Dugongbooks Studio",
         "before_reading": "BEFORE READING\nTalk together\n• Look at the cover and ask: How does a compass help sailors navigate?\n• Discuss what clues an old object might reveal about its owner.",
         "about_the_words": "About the words in this book\n• Rich vocabulary:\n  harbor   compass   engraved   lighthouse   weathered   gale\n• Literary format:\n  Book Serif typography with paragraph indents",
         "during_reading": "DURING READING\nEncourage independent reading:\n• Notice how multi-sentence paragraphs build setting and suspense.\n• Pause on page 4 and infer who might own the compass."
@@ -149,7 +149,7 @@
       "illustration_asset_path": null,
       "slots": {
         "comprehension_questions": "AFTER READING\n• What clue on the compass helped Nora think of Harbor Point? (Page 4.)\n• How had the compass been lost sixty years earlier? (Page 6.)\n• Why do you think Captain Cho felt so grateful?",
-        "copyright_notice": "Text © Hana Park 2026\nIllustrations © Studio Sunbeam 2026\nIndependent Blueprint Pilot Edition (Upper-Stage Format Demo)\n\nAll rights reserved.",
+        "copyright_notice": "Text © Hana Park 2026\nIllustrations © Dugongbooks Studio 2026\nIndependent Blueprint Pilot Edition (Upper-Stage Format Demo)\n\nAll rights reserved.",
         "followup_activity": "TEACHERS & PARENTS:\nWrite a short paragraph from Captain Cho's grandfather's diary about the winter gale."
       }
     },
@@ -161,13 +161,13 @@
       "illustration_prompt": null,
       "illustration_asset_path": null,
       "slots": {
-        "series_brand": "Sunbeam Readers",
+        "series_brand": "Dugongbooks Readers",
         "stage_badge": "Stage 6",
         "book_band": "Book Band 6 Orange",
         "book_title": "The Compass of Tide Cove",
         "book_summary": "A salt-stained brass compass leads Nora and Owen to a sixty-year-old harbor mystery.",
-        "vocabulary_list": "Sunbeam Stage 6\nUpper Readers\n\nThe Compass of Tide Cove\nSignals from the Ridge\nThe Clocktower Map\nLanterns on the River",
-        "publisher_mark": "SUNBEAM LEARNING PRESS\nIndependent Format Reproduction Pilot · Stage 6–8 Format (464.4 × 611.5 pt)"
+        "vocabulary_list": "Dugongbooks Stage 6\nUpper Readers\n\nThe Compass of Tide Cove\nSignals from the Ridge\nThe Clocktower Map\nLanterns on the River",
+        "publisher_mark": "DUGONGBOOKS PRESS\nIndependent Format Reproduction Pilot · Stage 6–8 Format (464.4 × 611.5 pt)"
       }
     }
   ]

@@ -33,10 +33,10 @@ def build_stage1p_pilot():
             "illustration_prompt": "Full-bleed sunny hillside scene: Mina and Leo laughing while a bright red diamond kite flies in the blue sky.",
             "illustration_asset_path": None,
             "slots": {
-                "series_brand": "Sunbeam Readers",
+                "series_brand": "Dugongbooks Readers",
                 "stage_badge": "Stage 1+",
                 "book_title": "Mina and the Red Kite",
-                "author_credit": "Series created by Hana Park and Studio Sunbeam",
+                "author_credit": "Series created by Hana Park and Dugongbooks Studio",
             },
         },
         {
@@ -44,7 +44,7 @@ def build_stage1p_pilot():
             "layout_template_id": "READING_GUIDE_STANDARD",
             "illustration_prompt": None, "illustration_asset_path": None,
             "slots": {
-                "guide_title": "Written by Hana Park\nIllustrated by Studio Sunbeam",
+                "guide_title": "Written by Hana Park\nIllustrated by Dugongbooks Studio",
                 "before_reading": "BEFORE READING\nTalk together\n• Look at the cover and read the title together.\n• Ask: Have you ever flown a kite on a windy day?\n• Look through the pictures and talk about what happens.",
                 "about_the_words": "About the words in this book\n• Sound out and blend:\n  red   run   up   can   dad\n• High-frequency words:\n  the   a   is   in   it   has   look   no",
                 "during_reading": "DURING READING\nEnjoy the story together. If your child needs support:\n• Point from left to right under each word.\n• Model sounding out new words.\n• Use the pictures to talk about the story.",
@@ -64,7 +64,7 @@ def build_stage1p_pilot():
         "illustration_prompt": None, "illustration_asset_path": None,
         "slots": {
             "comprehension_questions": "AFTER READING\n• Look back at the pictures and retell what happened first, next, and last.\n• Ask: Where did the red kite get stuck?\n• Ask: How did Dad help Mina?",
-            "copyright_notice": "Text © Hana Park 2026\nIllustrations © Studio Sunbeam 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
+            "copyright_notice": "Text © Hana Park 2026\nIllustrations © Dugongbooks Studio 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
             "followup_activity": "TEACHERS & PARENTS:\nDraw your own kite and write two words to describe it (e.g. 'big blue kite').",
         },
     })
@@ -73,13 +73,13 @@ def build_stage1p_pilot():
         "layout_template_id": "END_MATTER_STANDARD",
         "illustration_prompt": None, "illustration_asset_path": None,
         "slots": {
-            "series_brand": "Sunbeam Readers",
+            "series_brand": "Dugongbooks Readers",
             "stage_badge": "Stage 1+",
             "book_band": "Book Band 1 Pink",
             "book_title": "Mina and the Red Kite",
             "book_summary": "The wind carries Mina's red kite into a tall tree.",
-            "vocabulary_list": "Sunbeam Stage 1+\nFirst Sentences\n\nMina and the Red Kite\nLeo's Blue Ball\nThe Sunny Park\nRainy Day Boots\nPicnic on the Hill",
-            "publisher_mark": "SUNBEAM LEARNING PRESS\nIndependent Format Reproduction Pilot · Stage 1+ (475.7 × 543.6 pt)",
+            "vocabulary_list": "Dugongbooks Stage 1+\nFirst Sentences\n\nMina and the Red Kite\nLeo's Blue Ball\nThe Sunny Park\nRainy Day Boots\nPicnic on the Hill",
+            "publisher_mark": "DUGONGBOOKS PRESS\nIndependent Format Reproduction Pilot · Stage 1+ (475.7 × 543.6 pt)",
         },
     })
     return {
@@ -87,7 +87,7 @@ def build_stage1p_pilot():
         "book_id": "NEW_S1P_PILOT_001_MINA_AND_THE_RED_KITE",
         "target_stage_id": "STAGE_1_PLUS", "reference_template_profile": "STAGE_1_PLUS_12P_CALIBRATED",
         "title": "Mina and the Red Kite", "subtitle": None,
-        "brand_series_name": "Sunbeam Readers", "author": "Hana Park", "illustrator": "Studio Sunbeam",
+        "brand_series_name": "Dugongbooks Readers", "author": "Hana Park", "illustrator": "Dugongbooks Studio",
         "learning_objectives": ["High-frequency sight words", "Picture-caption matching", "Simple story sequence"],
         "page_count": 12, "geometry": {"width_pt": 475.7, "height_pt": 543.6},
         "characters": [
@@ -125,10 +125,10 @@ def build_stage4_pilot():
             "illustration_prompt": "Full-bleed cozy attic illustration: Sora and Jun discovering a stained-glass brass lantern and a garden map.",
             "illustration_asset_path": None,
             "slots": {
-                "series_brand": "Sunbeam Readers",
+                "series_brand": "Dugongbooks Readers",
                 "stage_badge": "Stage 4",
                 "book_title": "The Lantern in the Attic",
-                "author_credit": "Series created by Hana Park and Studio Sunbeam",
+                "author_credit": "Series created by Hana Park and Dugongbooks Studio",
             },
         },
         {
@@ -136,7 +136,7 @@ def build_stage4_pilot():
             "layout_template_id": "READING_GUIDE_STANDARD",
             "illustration_prompt": None, "illustration_asset_path": None,
             "slots": {
-                "guide_title": "Written by Hana Park\nIllustrated by Studio Sunbeam",
+                "guide_title": "Written by Hana Park\nIllustrated by Dugongbooks Studio",
                 "before_reading": "BEFORE READING\nTalk together\n• Read the title and ask: What treasures might people keep in an attic?\n• Explain what a 'time capsule' is.",
                 "about_the_words": "About the words in this book\n• Story words:\n  attic   lantern   brass   maple   capsule\n• Focus grammar:\n  past tense verbs, quotation marks",
                 "during_reading": "DURING READING\nEnjoy the story together:\n• Use expressive voices for dialogue.\n• Pause on page 8 and predict who drew the map.\n• Notice time words like 'just then'.",
@@ -156,7 +156,7 @@ def build_stage4_pilot():
         "illustration_prompt": None, "illustration_asset_path": None,
         "slots": {
             "comprehension_questions": "AFTER READING\n• Why did Sora and Jun go up to the attic? (Pages 1–2.)\n• What clue was hidden inside the brass lantern? (Pages 6–8.)\n• What did they decide to leave for the future? (Page 16.)",
-            "copyright_notice": "Text © Hana Park 2026\nIllustrations © Studio Sunbeam 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
+            "copyright_notice": "Text © Hana Park 2026\nIllustrations © Dugongbooks Studio 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
             "followup_activity": "TEACHERS & PARENTS:\nDraw a map of your room or park and mark a secret spot for your own time capsule.",
         },
     })
@@ -165,13 +165,13 @@ def build_stage4_pilot():
         "layout_template_id": "END_MATTER_STANDARD",
         "illustration_prompt": None, "illustration_asset_path": None,
         "slots": {
-            "series_brand": "Sunbeam Readers",
+            "series_brand": "Dugongbooks Readers",
             "stage_badge": "Stage 4",
             "book_band": "Book Band 4 Blue",
             "book_title": "The Lantern in the Attic",
             "book_summary": "A rainy afternoon turns into a garden treasure hunt.",
-            "vocabulary_list": "Sunbeam Stage 4\nStorybooks\n\nThe Lantern in the Attic\nBridge Over Willow Creek\nThe Clockmaker's Cat\nStorm at Cedar Camp",
-            "publisher_mark": "SUNBEAM LEARNING PRESS\nIndependent Format Reproduction Pilot · Stage 4 (472.8 × 543.6 pt)",
+            "vocabulary_list": "Dugongbooks Stage 4\nStorybooks\n\nThe Lantern in the Attic\nBridge Over Willow Creek\nThe Clockmaker's Cat\nStorm at Cedar Camp",
+            "publisher_mark": "DUGONGBOOKS PRESS\nIndependent Format Reproduction Pilot · Stage 4 (472.8 × 543.6 pt)",
         },
     })
     return {
@@ -179,7 +179,7 @@ def build_stage4_pilot():
         "book_id": "NEW_S4_PILOT_001_THE_LANTERN_IN_THE_ATTIC",
         "target_stage_id": "STAGE_4", "reference_template_profile": "STAGE_4_20P_CALIBRATED",
         "title": "The Lantern in the Attic", "subtitle": None,
-        "brand_series_name": "Sunbeam Readers", "author": "Hana Park", "illustrator": "Studio Sunbeam",
+        "brand_series_name": "Dugongbooks Readers", "author": "Hana Park", "illustrator": "Dugongbooks Studio",
         "learning_objectives": ["Expressive dialogue reading", "Cause-and-effect sequence", "Text-evidence comprehension"],
         "page_count": 20, "geometry": {"width_pt": 472.8, "height_pt": 543.6},
         "characters": [
@@ -207,10 +207,10 @@ def build_stage6_pilot():
             "illustration_prompt": "Full-bleed coastal harbor cover: Nora and Owen holding a brass compass with a white lighthouse across the misty bay.",
             "illustration_asset_path": None,
             "slots": {
-                "series_brand": "Sunbeam Readers",
+                "series_brand": "Dugongbooks Readers",
                 "stage_badge": "Stage 6",
                 "book_title": "The Compass of Tide Cove",
-                "author_credit": "Series created by Hana Park and Studio Sunbeam",
+                "author_credit": "Series created by Hana Park and Dugongbooks Studio",
             },
         },
         {
@@ -218,7 +218,7 @@ def build_stage6_pilot():
             "layout_template_id": "READING_GUIDE_STANDARD",
             "illustration_prompt": None, "illustration_asset_path": None,
             "slots": {
-                "guide_title": "Written by Hana Park\nIllustrated by Studio Sunbeam",
+                "guide_title": "Written by Hana Park\nIllustrated by Dugongbooks Studio",
                 "before_reading": "BEFORE READING\nTalk together\n• Look at the cover and ask: How does a compass help sailors navigate?\n• Discuss what clues an old object might reveal about its owner.",
                 "about_the_words": "About the words in this book\n• Rich vocabulary:\n  harbor   compass   engraved   lighthouse   weathered   gale\n• Literary format:\n  Book Serif typography with paragraph indents",
                 "during_reading": "DURING READING\nEncourage independent reading:\n• Notice how multi-sentence paragraphs build setting and suspense.\n• Pause on page 4 and infer who might own the compass.",
@@ -238,7 +238,7 @@ def build_stage6_pilot():
         "illustration_prompt": None, "illustration_asset_path": None,
         "slots": {
             "comprehension_questions": "AFTER READING\n• What clue on the compass helped Nora think of Harbor Point? (Page 4.)\n• How had the compass been lost sixty years earlier? (Page 6.)\n• Why do you think Captain Cho felt so grateful?",
-            "copyright_notice": "Text © Hana Park 2026\nIllustrations © Studio Sunbeam 2026\nIndependent Blueprint Pilot Edition (Upper-Stage Format Demo)\n\nAll rights reserved.",
+            "copyright_notice": "Text © Hana Park 2026\nIllustrations © Dugongbooks Studio 2026\nIndependent Blueprint Pilot Edition (Upper-Stage Format Demo)\n\nAll rights reserved.",
             "followup_activity": "TEACHERS & PARENTS:\nWrite a short paragraph from Captain Cho's grandfather's diary about the winter gale.",
         },
     })
@@ -247,13 +247,13 @@ def build_stage6_pilot():
         "layout_template_id": "END_MATTER_STANDARD",
         "illustration_prompt": None, "illustration_asset_path": None,
         "slots": {
-            "series_brand": "Sunbeam Readers",
+            "series_brand": "Dugongbooks Readers",
             "stage_badge": "Stage 6",
             "book_band": "Book Band 6 Orange",
             "book_title": "The Compass of Tide Cove",
             "book_summary": "A salt-stained brass compass leads Nora and Owen to a sixty-year-old harbor mystery.",
-            "vocabulary_list": "Sunbeam Stage 6\nUpper Readers\n\nThe Compass of Tide Cove\nSignals from the Ridge\nThe Clocktower Map\nLanterns on the River",
-            "publisher_mark": "SUNBEAM LEARNING PRESS\nIndependent Format Reproduction Pilot · Stage 6–8 Format (464.4 × 611.5 pt)",
+            "vocabulary_list": "Dugongbooks Stage 6\nUpper Readers\n\nThe Compass of Tide Cove\nSignals from the Ridge\nThe Clocktower Map\nLanterns on the River",
+            "publisher_mark": "DUGONGBOOKS PRESS\nIndependent Format Reproduction Pilot · Stage 6–8 Format (464.4 × 611.5 pt)",
         },
     })
     return {
@@ -261,7 +261,7 @@ def build_stage6_pilot():
         "book_id": "NEW_S6_PILOT_001_THE_COMPASS_OF_TIDE_COVE",
         "target_stage_id": "STAGE_6", "reference_template_profile": "STAGE_6_UPPER_SERIF_CALIBRATED",
         "title": "The Compass of Tide Cove", "subtitle": None,
-        "brand_series_name": "Sunbeam Readers", "author": "Hana Park", "illustrator": "Studio Sunbeam",
+        "brand_series_name": "Dugongbooks Readers", "author": "Hana Park", "illustrator": "Dugongbooks Studio",
         "learning_objectives": ["Multi-sentence literary paragraphs", "Inference from descriptive clues", "Upper-stage serif reading fluency"],
         "page_count": 10, "geometry": {"width_pt": 464.4, "height_pt": 611.5},
         "characters": [

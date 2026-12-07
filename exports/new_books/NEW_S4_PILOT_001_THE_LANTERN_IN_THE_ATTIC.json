@@ -6,9 +6,9 @@
   "reference_template_profile": "STAGE_4_20P_CALIBRATED",
   "title": "The Lantern in the Attic",
   "subtitle": null,
-  "brand_series_name": "Sunbeam Readers",
+  "brand_series_name": "Dugongbooks Readers",
   "author": "Hana Park",
-  "illustrator": "Studio Sunbeam",
+  "illustrator": "Dugongbooks Studio",
   "learning_objectives": [
     "Expressive dialogue reading",
     "Cause-and-effect sequence",
@@ -54,10 +54,10 @@
       "illustration_prompt": "Full-bleed cozy attic illustration: Sora and Jun discovering a stained-glass brass lantern and a garden map.",
       "illustration_asset_path": null,
       "slots": {
-        "series_brand": "Sunbeam Readers",
+        "series_brand": "Dugongbooks Readers",
         "stage_badge": "Stage 4",
         "book_title": "The Lantern in the Attic",
-        "author_credit": "Series created by Hana Park and Studio Sunbeam"
+        "author_credit": "Series created by Hana Park and Dugongbooks Studio"
       }
     },
     {
@@ -68,7 +68,7 @@
       "illustration_prompt": null,
       "illustration_asset_path": null,
       "slots": {
-        "guide_title": "Written by Hana Park\nIllustrated by Studio Sunbeam",
+        "guide_title": "Written by Hana Park\nIllustrated by Dugongbooks Studio",
         "before_reading": "BEFORE READING\nTalk together\n• Read the title and ask: What treasures might people keep in an attic?\n• Explain what a 'time capsule' is.",
         "about_the_words": "About the words in this book\n• Story words:\n  attic   lantern   brass   maple   capsule\n• Focus grammar:\n  past tense verbs, quotation marks",
         "during_reading": "DURING READING\nEnjoy the story together:\n• Use expressive voices for dialogue.\n• Pause on page 8 and predict who drew the map.\n• Notice time words like 'just then'."
@@ -259,7 +259,7 @@
       "illustration_asset_path": null,
       "slots": {
         "comprehension_questions": "AFTER READING\n• Why did Sora and Jun go up to the attic? (Pages 1–2.)\n• What clue was hidden inside the brass lantern? (Pages 6–8.)\n• What did they decide to leave for the future? (Page 16.)",
-        "copyright_notice": "Text © Hana Park 2026\nIllustrations © Studio Sunbeam 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
+        "copyright_notice": "Text © Hana Park 2026\nIllustrations © Dugongbooks Studio 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
         "followup_activity": "TEACHERS & PARENTS:\nDraw a map of your room or park and mark a secret spot for your own time capsule."
       }
     },
@@ -271,13 +271,13 @@
       "illustration_prompt": null,
       "illustration_asset_path": null,
       "slots": {
-        "series_brand": "Sunbeam Readers",
+        "series_brand": "Dugongbooks Readers",
         "stage_badge": "Stage 4",
         "book_band": "Book Band 4 Blue",
         "book_title": "The Lantern in the Attic",
         "book_summary": "A rainy afternoon turns into a garden treasure hunt.",
-        "vocabulary_list": "Sunbeam Stage 4\nStorybooks\n\nThe Lantern in the Attic\nBridge Over Willow Creek\nThe Clockmaker's Cat\nStorm at Cedar Camp",
-        "publisher_mark": "SUNBEAM LEARNING PRESS\nIndependent Format Reproduction Pilot · Stage 4 (472.8 × 543.6 pt)"
+        "vocabulary_list": "Dugongbooks Stage 4\nStorybooks\n\nThe Lantern in the Attic\nBridge Over Willow Creek\nThe Clockmaker's Cat\nStorm at Cedar Camp",
+        "publisher_mark": "DUGONGBOOKS PRESS\nIndependent Format Reproduction Pilot · Stage 4 (472.8 × 543.6 pt)"
       }
     }
   ]

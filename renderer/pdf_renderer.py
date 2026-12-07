@@ -28,6 +28,8 @@ from reportlab.pdfgen import canvas
 PROJECT_DIR = Path(r"C:\Users\고보민\.gemini\antigravity\scratch\ort-series-blueprint")
 TEMPLATES_PATH = PROJECT_DIR / "data/page_templates.json"
 TOKENS_PATH = PROJECT_DIR / "data/design/design_tokens.json"
+LOGO_COLOR_PATH = PROJECT_DIR / "assets/icons/dugongbooks_emblem.png"
+LOGO_MONO_PATH = PROJECT_DIR / "assets/icons/dugongbooks_emblem_mono.png"
 WIN_FONTS_DIR = Path(r"C:\Windows\Fonts")
 
 FONT_MAP = {
@@ -250,18 +252,22 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
             c.roundRect(tx - 8, ty, tw + 8, th + 8, 12, stroke=0, fill=1)
             c.setFillColor(accent_color)
             c.roundRect(tx - 8, ty, tw + 8, th * 0.28, 10, stroke=0, fill=1)
-            # Small sun/emblem circle
-            c.setFillColor(hex_c("#F59E0B"))
-            c.circle(tx + tw * 0.5, ty + th * 0.78, tw * 0.22, stroke=0, fill=1)
+            # Dugongbooks Readers oval emblem (transparent PNG)
+            if LOGO_COLOR_PATH.exists():
+                ew, eh = tw * 0.52, th * 0.42
+                c.drawImage(str(LOGO_COLOR_PATH), tx + (tw - ew) / 2.0, ty + th * 0.54, width=ew, height=eh, preserveAspectRatio=True, anchor="c", mask="auto")
+            else:
+                c.setFillColor(hex_c("#004C97"))
+                c.circle(tx + tw * 0.5, ty + th * 0.78, tw * 0.22, stroke=0, fill=1)
             # Brand text
             fn_b = resolve_font("TrebuchetMS-Bold")
-            c.setFillColor(hex_c("#0369A1"))
-            c.setFont(fn_b, 8.5)
-            brand_words = str(slots_data.get("series_brand", "Sunbeam Readers")).split()
-            by = ty + th * 0.48
+            c.setFillColor(hex_c("#004C97"))
+            c.setFont(fn_b, 8.0)
+            brand_words = str(slots_data.get("series_brand", "Dugongbooks Readers")).split()
+            by = ty + th * 0.43
             for bw in brand_words[:2]:
                 c.drawCentredString(tx + tw * 0.5, by, bw)
-                by -= 10
+                by -= 9.5
             # Stage label in bottom band
             c.setFillColor(colors.white)
             c.setFont(fn_b, 8.5)
@@ -297,18 +303,21 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
             c.restoreState()
 
         elif role == "reading_guide":
-            # Top-left author/illustrator credit + monochrome emblem
+            # Top-left author/illustrator credit + monochrome Dugongbooks emblem
             hdr_spec = tpl["slots"]["guide_title"]
             hx, hy, hw, hh = norm_to_rl_rect(hdr_spec["bbox_normalized"], page_w, page_h)
             c.saveState()
-            c.setFillColor(hex_c("#D1D5DB"))
-            c.circle(hx + 22, hy + hh * 0.55, 20, stroke=0, fill=1)
+            if LOGO_MONO_PATH.exists():
+                c.drawImage(str(LOGO_MONO_PATH), hx + 2, hy + hh * 0.12, width=38, height=50, preserveAspectRatio=True, anchor="c", mask="auto")
+            else:
+                c.setFillColor(hex_c("#D1D5DB"))
+                c.circle(hx + 22, hy + hh * 0.55, 20, stroke=0, fill=1)
             c.setFillColor(hex_c("#4B5563"))
             c.setFont(resolve_font("Georgia"), 9.5)
             hdr_lines = str(slots_data.get("guide_title", "")).split("\n")
             hy_cur = hy + hh * 0.72
             for hl in hdr_lines[:3]:
-                c.drawString(hx + 52, hy_cur, hl)
+                c.drawString(hx + 50, hy_cur, hl)
                 hy_cur -= 13
             c.restoreState()
 
@@ -423,15 +432,18 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
                 )
 
         elif role == "end_matter":
-            # 1. Top-left series header
+            # 1. Top-left series header with Dugongbooks Readers oval emblem
             s_spec = tpl["slots"]["series_brand"]
             sx, sy, sw, sh = norm_to_rl_rect(s_spec["bbox_normalized"], page_w, page_h)
             c.saveState()
-            c.setFillColor(hex_c("#F59E0B"))
-            c.circle(sx + 18, sy + sh * 0.5, 16, stroke=0, fill=1)
-            c.setFillColor(hex_c("#5C4B2A"))
+            if LOGO_COLOR_PATH.exists():
+                c.drawImage(str(LOGO_COLOR_PATH), sx + 2, sy + 2, width=36, height=48, preserveAspectRatio=True, anchor="c", mask="auto")
+            else:
+                c.setFillColor(hex_c("#004C97"))
+                c.circle(sx + 18, sy + sh * 0.5, 16, stroke=0, fill=1)
+            c.setFillColor(hex_c("#004C97"))
             c.setFont(resolve_font("Georgia-Bold"), 13.5)
-            c.drawString(sx + 42, sy + sh * 0.40, str(slots_data.get("series_brand", "Sunbeam Readers")))
+            c.drawString(sx + 44, sy + sh * 0.42, str(slots_data.get("series_brand", "Dugongbooks Readers")))
             c.restoreState()
 
             # 2. Right sidebar: Stage color block (top-right rounded bottom-left)

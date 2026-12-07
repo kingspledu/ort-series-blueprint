@@ -6,9 +6,9 @@
   "reference_template_profile": "STAGE_1_PLUS_12P_CALIBRATED",
   "title": "Mina and the Red Kite",
   "subtitle": null,
-  "brand_series_name": "Sunbeam Readers",
+  "brand_series_name": "Dugongbooks Readers",
   "author": "Hana Park",
-  "illustrator": "Studio Sunbeam",
+  "illustrator": "Dugongbooks Studio",
   "learning_objectives": [
     "High-frequency sight words",
     "Picture-caption matching",
@@ -54,10 +54,10 @@
       "illustration_prompt": "Full-bleed sunny hillside scene: Mina and Leo laughing while a bright red diamond kite flies in the blue sky.",
       "illustration_asset_path": null,
       "slots": {
-        "series_brand": "Sunbeam Readers",
+        "series_brand": "Dugongbooks Readers",
         "stage_badge": "Stage 1+",
         "book_title": "Mina and the Red Kite",
-        "author_credit": "Series created by Hana Park and Studio Sunbeam"
+        "author_credit": "Series created by Hana Park and Dugongbooks Studio"
       }
     },
     {
@@ -68,7 +68,7 @@
       "illustration_prompt": null,
       "illustration_asset_path": null,
       "slots": {
-        "guide_title": "Written by Hana Park\nIllustrated by Studio Sunbeam",
+        "guide_title": "Written by Hana Park\nIllustrated by Dugongbooks Studio",
         "before_reading": "BEFORE READING\nTalk together\n• Look at the cover and read the title together.\n• Ask: Have you ever flown a kite on a windy day?\n• Look through the pictures and talk about what happens.",
         "about_the_words": "About the words in this book\n• Sound out and blend:\n  red   run   up   can   dad\n• High-frequency words:\n  the   a   is   in   it   has   look   no",
         "during_reading": "DURING READING\nEnjoy the story together. If your child needs support:\n• Point from left to right under each word.\n• Model sounding out new words.\n• Use the pictures to talk about the story."
@@ -171,7 +171,7 @@
       "illustration_asset_path": null,
       "slots": {
         "comprehension_questions": "AFTER READING\n• Look back at the pictures and retell what happened first, next, and last.\n• Ask: Where did the red kite get stuck?\n• Ask: How did Dad help Mina?",
-        "copyright_notice": "Text © Hana Park 2026\nIllustrations © Studio Sunbeam 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
+        "copyright_notice": "Text © Hana Park 2026\nIllustrations © Dugongbooks Studio 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
         "followup_activity": "TEACHERS & PARENTS:\nDraw your own kite and write two words to describe it (e.g. 'big blue kite')."
       }
     },
@@ -183,13 +183,13 @@
       "illustration_prompt": null,
       "illustration_asset_path": null,
       "slots": {
-        "series_brand": "Sunbeam Readers",
+        "series_brand": "Dugongbooks Readers",
         "stage_badge": "Stage 1+",
         "book_band": "Book Band 1 Pink",
         "book_title": "Mina and the Red Kite",
         "book_summary": "The wind carries Mina's red kite into a tall tree.",
-        "vocabulary_list": "Sunbeam Stage 1+\nFirst Sentences\n\nMina and the Red Kite\nLeo's Blue Ball\nThe Sunny Park\nRainy Day Boots\nPicnic on the Hill",
-        "publisher_mark": "SUNBEAM LEARNING PRESS\nIndependent Format Reproduction Pilot · Stage 1+ (475.7 × 543.6 pt)"
+        "vocabulary_list": "Dugongbooks Stage 1+\nFirst Sentences\n\nMina and the Red Kite\nLeo's Blue Ball\nThe Sunny Park\nRainy Day Boots\nPicnic on the Hill",
+        "publisher_mark": "DUGONGBOOKS PRESS\nIndependent Format Reproduction Pilot · Stage 1+ (475.7 × 543.6 pt)"
       }
     }
   ]
