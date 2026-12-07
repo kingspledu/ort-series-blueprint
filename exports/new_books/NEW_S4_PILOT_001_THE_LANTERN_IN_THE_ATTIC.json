@@ -3,16 +3,16 @@
   "creation_mode": "new_original_creation",
   "book_id": "NEW_S4_PILOT_001_THE_LANTERN_IN_THE_ATTIC",
   "target_stage_id": "STAGE_4",
-  "reference_template_profile": "STAGE_4_20P_STANDARD",
+  "reference_template_profile": "STAGE_4_20P_CALIBRATED",
   "title": "The Lantern in the Attic",
   "subtitle": null,
   "brand_series_name": "Sunbeam Readers",
   "author": "Hana Park",
   "illustrator": "Studio Sunbeam",
   "learning_objectives": [
-    "Read dialogue fluently using quotation marks and speaker tags.",
-    "Follow a multi-step cause-and-effect mystery narrative.",
-    "Use story evidence to answer comprehension questions."
+    "Expressive dialogue reading",
+    "Cause-and-effect sequence",
+    "Text-evidence comprehension"
   ],
   "page_count": 20,
   "geometry": {
@@ -22,7 +22,7 @@
   "characters": [
     {
       "name": "Sora",
-      "appearance": "8-year-old girl with short dark hair and a red cardigan",
+      "appearance": "8-year-old girl in red cardigan",
       "role": "protagonist",
       "signature_props": [
         "brass lantern"
@@ -30,7 +30,7 @@
     },
     {
       "name": "Jun",
-      "appearance": "7-year-old boy in overalls and yellow sneakers",
+      "appearance": "7-year-old boy in overalls",
       "role": "brother",
       "signature_props": [
         "yellow flashlight"
@@ -38,7 +38,7 @@
     },
     {
       "name": "Aunt Mei",
-      "appearance": "Warm aunt in an olive sweater with curly hair",
+      "appearance": "Warm aunt in olive sweater",
       "role": "mentor",
       "signature_props": [
         "garden map"
@@ -51,13 +51,13 @@
       "printed_page_number": null,
       "page_role": "cover",
       "layout_template_id": "COVER_STANDARD",
-      "illustration_prompt": "Cover illustration: Sora and Jun in a warm cozy attic holding a glowing brass lantern with stained-glass panels and a hand-drawn garden map.",
+      "illustration_prompt": "Full-bleed cozy attic illustration: Sora and Jun discovering a stained-glass brass lantern and a garden map.",
       "illustration_asset_path": null,
       "slots": {
         "series_brand": "Sunbeam Readers",
         "stage_badge": "Stage 4",
         "book_title": "The Lantern in the Attic",
-        "author_credit": "Written by Hana Park  |  Illustrated by Studio Sunbeam"
+        "author_credit": "Series created by Hana Park and Studio Sunbeam"
       }
     },
     {
@@ -68,10 +68,10 @@
       "illustration_prompt": null,
       "illustration_asset_path": null,
       "slots": {
-        "guide_title": "Reading Guide · Stage 4 (20-Page Pattern)",
-        "before_reading": "BEFORE READING\n• Read the title and ask: What kinds of treasures might people keep in an attic?\n• Explain what a 'time capsule' is and ask what the child would put inside one.",
-        "during_reading": "DURING READING\n• Practice using expressive voices for quotation-marked dialogue.\n• Pause on page 8 and ask: Why do you think the map shows their own garden?\n• Notice sequence words like 'first', 'just then', and 'now'.",
-        "about_the_words": "ABOUT THE WORDS IN THIS BOOK\n• Story vocabulary: attic, brass, lantern, capsule, maple, rainbow, stepping stone\n• Focus grammar: past tense verbs, dialogue punctuation, compound sentences"
+        "guide_title": "Written by Hana Park\nIllustrated by Studio Sunbeam",
+        "before_reading": "BEFORE READING\nTalk together\n• Read the title and ask: What treasures might people keep in an attic?\n• Explain what a 'time capsule' is.",
+        "about_the_words": "About the words in this book\n• Story words:\n  attic   lantern   brass   maple   capsule\n• Focus grammar:\n  past tense verbs, quotation marks",
+        "during_reading": "DURING READING\nEnjoy the story together:\n• Use expressive voices for dialogue.\n• Pause on page 8 and predict who drew the map.\n• Notice time words like 'just then'."
       }
     },
     {
@@ -79,10 +79,10 @@
       "printed_page_number": 1,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Rainy afternoon living room. Sora (8) and Jun (7) look out at the rain.",
+      "illustration_prompt": "Rainy living room. Sora and Jun watch the rain.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "Rain tapped loudly on the window. Sora and Jun had to stay inside all afternoon."
+        "story_caption": "Rain tapped on the window.\nSora and Jun stayed inside."
       }
     },
     {
@@ -90,10 +90,10 @@
       "printed_page_number": 2,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Aunt Mei points toward the wooden attic stairs with a warm smile.",
+      "illustration_prompt": "Aunt Mei points toward the wooden attic stairs.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "\"Let us tidy the attic,\" said Aunt Mei. \"You might find an old board game.\""
+        "story_caption": "\"Let us tidy the attic,\" said Aunt Mei.\n\"You might find an old game.\""
       }
     },
     {
@@ -101,10 +101,10 @@
       "printed_page_number": 3,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Narrow wooden stairs leading up to a cozy, sunlit-through-skylight attic.",
+      "illustration_prompt": "Cozy attic stairs bathed in soft skylight.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "Sora climbed the creaking stairs first. Jun followed close behind with a flashlight."
+        "story_caption": "Sora climbed the creaking stairs.\nJun followed with a flashlight."
       }
     },
     {
@@ -112,10 +112,10 @@
       "printed_page_number": 4,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Wide view of the attic filled with labeled storage boxes and dusty trunks.",
+      "illustration_prompt": "Wide view of the organized vintage attic.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "The attic was full of neat cardboard boxes, old coats, and stacked picture frames."
+        "story_caption": "The attic was full of neat boxes,\nold coats, and picture frames."
       }
     },
     {
@@ -123,10 +123,10 @@
       "printed_page_number": 5,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Jun shines his flashlight on a glint of brass behind a blue vintage trunk.",
+      "illustration_prompt": "Jun shines his flashlight on brass behind a trunk.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "\"Look behind that blue trunk!\" whispered Jun. Something brass was shining in the corner."
+        "story_caption": "\"Look behind that blue trunk!\"\nwhispered Jun. Something shone."
       }
     },
     {
@@ -134,10 +134,10 @@
       "printed_page_number": 6,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Sora lifts a charming antique brass lantern with red, blue, and amber glass.",
+      "illustration_prompt": "Sora lifts a glowing antique brass lantern.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "Sora carefully pulled out a small brass lantern with colored glass panels."
+        "story_caption": "Sora pulled out a small brass lantern\nwith colored glass panels."
       }
     },
     {
@@ -145,10 +145,10 @@
       "printed_page_number": 7,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Close-up of the lantern lid open, revealing a neatly folded cream note.",
+      "illustration_prompt": "Close-up of the open lantern revealing a cream note.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "\"What is inside it?\" asked Jun. A folded piece of paper was tucked under the lid."
+        "story_caption": "\"What is inside?\" asked Jun.\nA folded note lay under the lid."
       }
     },
     {
@@ -156,10 +156,10 @@
       "printed_page_number": 8,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Sora and Jun study a hand-drawn garden map showing a pond, bench, and maple tree.",
+      "illustration_prompt": "Sora and Jun study a hand-drawn garden map.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "Sora opened the note. It was a hand-drawn map of their own garden!"
+        "story_caption": "Sora opened the folded paper.\nIt was a map of their garden!"
       }
     },
     {
@@ -167,10 +167,10 @@
       "printed_page_number": 9,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Sora points to a drawn star beside a maple tree on the map.",
+      "illustration_prompt": "Sora points to a drawn star beside a maple tree.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "\"Look at the star under the big maple tree,\" said Sora. \"Who drew this?\""
+        "story_caption": "\"Look at the star under the maple tree,\"\nsaid Sora. \"Who drew this?\""
       }
     },
     {
@@ -178,10 +178,10 @@
       "printed_page_number": 10,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Kitchen table. Aunt Mei smiles with recognition as she holds the map.",
+      "illustration_prompt": "Kitchen table. Aunt Mei smiles holding the map.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "They hurried downstairs to show Aunt Mei. She laughed as soon as she saw the paper."
+        "story_caption": "They hurried downstairs to Aunt Mei.\nShe laughed when she saw the map."
       }
     },
     {
@@ -189,10 +189,10 @@
       "printed_page_number": 11,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Aunt Mei tells the story while Sora and Jun lean in eagerly.",
+      "illustration_prompt": "Aunt Mei shares her childhood story.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "\"I made that map when I was your age!\" said Aunt Mei. \"I hid a time capsule.\""
+        "story_caption": "\"I drew that when I was your age!\"\nsaid Aunt Mei. \"I hid a time capsule.\""
       }
     },
     {
@@ -200,10 +200,10 @@
       "printed_page_number": 12,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Through the back door, sunlight streams onto the wet green garden and a rainbow.",
+      "illustration_prompt": "Sunlight and a rainbow appear over the wet lawn.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "Just then, the rain stopped and a bright rainbow appeared over the backyard."
+        "story_caption": "Just then, the rain stopped and\na bright rainbow lit the backyard."
       }
     },
     {
@@ -211,10 +211,10 @@
       "printed_page_number": 13,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "All three walk across the damp lawn in rain boots toward a large maple tree.",
+      "illustration_prompt": "All three walk across the lawn in rain boots.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "Sora, Jun, and Aunt Mei put on their boots and walked straight to the maple tree."
+        "story_caption": "They put on their boots and walked\nstraight to the big maple tree."
       }
     },
     {
@@ -222,10 +222,10 @@
       "printed_page_number": 14,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Jun kneels beside a moss-edged stepping stone under the maple roots.",
+      "illustration_prompt": "Jun kneels beside a mossy stepping stone.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "Jun spotted a flat stepping stone right where the star was marked on the map."
+        "story_caption": "Jun spotted a flat stepping stone\nright where the star was marked."
       }
     },
     {
@@ -233,10 +233,10 @@
       "printed_page_number": 15,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Open tin box revealing shiny marbles, a miniature wooden boat, and a faded photo.",
+      "illustration_prompt": "Open tin box holding marbles and a wooden boat.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "Under the stone sat a sealed tin box holding glass marbles and a tiny wooden boat."
+        "story_caption": "Under the stone sat a sealed tin\nwith glass marbles and a tiny boat."
       }
     },
     {
@@ -244,10 +244,10 @@
       "printed_page_number": 16,
       "page_role": "story_page",
       "layout_template_id": "STORY_PAGE_MID",
-      "illustration_prompt": "Sora and Jun place a new drawing inside the tin while the brass lantern shines nearby.",
+      "illustration_prompt": "Sora and Jun place a new drawing inside the tin.",
       "illustration_asset_path": null,
       "slots": {
-        "story_caption": "\"Now let us add our own note for the future!\" smiled Sora as the lantern glowed."
+        "story_caption": "\"Let us add our own note for the future!\"\nsmiled Sora as the lantern glowed."
       }
     },
     {
@@ -258,10 +258,9 @@
       "illustration_prompt": null,
       "illustration_asset_path": null,
       "slots": {
-        "after_reading_title": "After Reading",
-        "comprehension_questions": "TALK ABOUT THE STORY\n1. Why did Sora and Jun go up to the attic? (Pages 1-2.)\n2. What clue was hidden inside the brass lantern? (Pages 6-8.)\n3. Why did Aunt Mei laugh when she saw the map? (Pages 10-11.)\n4. What did Sora and Jun decide to do at the end? (Page 16.)",
-        "followup_activity": "FOLLOW-UP ACTIVITY\nDraw a map of your room or park and mark a secret spot with a star. Write three items you would save in a time capsule.",
-        "copyright_notice": "Sunbeam Readers Original Pilot Edition (2026). Created independently using ORT Series Blueprint v2.0 structural specifications. Original text and characters."
+        "comprehension_questions": "AFTER READING\n• Why did Sora and Jun go up to the attic? (Pages 1–2.)\n• What clue was hidden inside the brass lantern? (Pages 6–8.)\n• What did they decide to leave for the future? (Page 16.)",
+        "copyright_notice": "Text © Hana Park 2026\nIllustrations © Studio Sunbeam 2026\nIndependent Blueprint Pilot Edition\n\nAll rights reserved. Created strictly from verified structural specifications.",
+        "followup_activity": "TEACHERS & PARENTS:\nDraw a map of your room or park and mark a secret spot for your own time capsule."
       }
     },
     {
@@ -274,10 +273,11 @@
       "slots": {
         "series_brand": "Sunbeam Readers",
         "stage_badge": "Stage 4",
+        "book_band": "Book Band 4 Blue",
         "book_title": "The Lantern in the Attic",
-        "book_summary": "A rainy afternoon turns into a treasure hunt when Sora and Jun discover a brass lantern and a mysterious garden map hidden in Aunt Mei's attic.",
-        "vocabulary_list": "KEY WORDS: attic, flashlight, brass, lantern, folded, map, capsule, rainbow, marbles",
-        "publisher_mark": "Sunbeam Learning Press · Independent Blueprint Pilot · Stage 4 (472.8 x 543.6 pt)"
+        "book_summary": "A rainy afternoon turns into a garden treasure hunt.",
+        "vocabulary_list": "Sunbeam Stage 4\nStorybooks\n\nThe Lantern in the Attic\nBridge Over Willow Creek\nThe Clockmaker's Cat\nStorm at Cedar Camp",
+        "publisher_mark": "SUNBEAM LEARNING PRESS\nIndependent Format Reproduction Pilot · Stage 4 (472.8 × 543.6 pt)"
       }
     }
   ]

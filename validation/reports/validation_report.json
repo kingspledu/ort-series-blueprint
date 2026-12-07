@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-12-07T06:05:38.153315+00:00",
+  "generated_at": "2026-12-07T07:07:34.805328+00:00",
   "checks": {
     "source_integrity": {
       "core_zip_count_is_8": true,
@@ -32,6 +32,13 @@
         "book_id": "NEW_S4_PILOT_001_THE_LANTERN_IN_THE_ATTIC",
         "target_stage_id": "STAGE_4",
         "page_count": 20,
+        "status": "PASS",
+        "errors": []
+      },
+      {
+        "book_id": "NEW_S6_PILOT_001_THE_COMPASS_OF_TIDE_COVE",
+        "target_stage_id": "STAGE_6",
+        "page_count": 10,
         "status": "PASS",
         "errors": []
       }

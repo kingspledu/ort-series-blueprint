@@ -1,0 +1,174 @@
+{
+  "schema_version": "2.0",
+  "creation_mode": "new_original_creation",
+  "book_id": "NEW_S6_PILOT_001_THE_COMPASS_OF_TIDE_COVE",
+  "target_stage_id": "STAGE_6",
+  "reference_template_profile": "STAGE_6_UPPER_SERIF_CALIBRATED",
+  "title": "The Compass of Tide Cove",
+  "subtitle": null,
+  "brand_series_name": "Sunbeam Readers",
+  "author": "Hana Park",
+  "illustrator": "Studio Sunbeam",
+  "learning_objectives": [
+    "Multi-sentence literary paragraphs",
+    "Inference from descriptive clues",
+    "Upper-stage serif reading fluency"
+  ],
+  "page_count": 10,
+  "geometry": {
+    "width_pt": 464.4,
+    "height_pt": 611.5
+  },
+  "characters": [
+    {
+      "name": "Nora",
+      "appearance": "10-year-old girl in navy windbreaker",
+      "role": "protagonist",
+      "signature_props": [
+        "notebook"
+      ]
+    },
+    {
+      "name": "Owen",
+      "appearance": "9-year-old boy in striped sweater",
+      "role": "cousin",
+      "signature_props": [
+        "brass compass"
+      ]
+    },
+    {
+      "name": "Captain Cho",
+      "appearance": "Kind retired sailor with glasses",
+      "role": "elder",
+      "signature_props": [
+        "harbor bell"
+      ]
+    }
+  ],
+  "pages": [
+    {
+      "pdf_page_index": 1,
+      "printed_page_number": null,
+      "page_role": "cover",
+      "layout_template_id": "COVER_STANDARD",
+      "illustration_prompt": "Full-bleed coastal harbor cover: Nora and Owen holding a brass compass with a white lighthouse across the misty bay.",
+      "illustration_asset_path": null,
+      "slots": {
+        "series_brand": "Sunbeam Readers",
+        "stage_badge": "Stage 6",
+        "book_title": "The Compass of Tide Cove",
+        "author_credit": "Series created by Hana Park and Studio Sunbeam"
+      }
+    },
+    {
+      "pdf_page_index": 2,
+      "printed_page_number": null,
+      "page_role": "reading_guide",
+      "layout_template_id": "READING_GUIDE_STANDARD",
+      "illustration_prompt": null,
+      "illustration_asset_path": null,
+      "slots": {
+        "guide_title": "Written by Hana Park\nIllustrated by Studio Sunbeam",
+        "before_reading": "BEFORE READING\nTalk together\n• Look at the cover and ask: How does a compass help sailors navigate?\n• Discuss what clues an old object might reveal about its owner.",
+        "about_the_words": "About the words in this book\n• Rich vocabulary:\n  harbor   compass   engraved   lighthouse   weathered   gale\n• Literary format:\n  Book Serif typography with paragraph indents",
+        "during_reading": "DURING READING\nEncourage independent reading:\n• Notice how multi-sentence paragraphs build setting and suspense.\n• Pause on page 4 and infer who might own the compass."
+      }
+    },
+    {
+      "pdf_page_index": 3,
+      "printed_page_number": 1,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_UPPER",
+      "illustration_prompt": "Inset harbor watercolor: Nora and Owen walking down a coastal stone path toward Tide Cove.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "Every Saturday morning, Nora and her cousin Owen walked down the steep stone path to Tide Cove. The low tide always uncovered shiny shells, smooth sea glass, and tiny crabs hiding beneath wet pebbles."
+      }
+    },
+    {
+      "pdf_page_index": 4,
+      "printed_page_number": 2,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_UPPER",
+      "illustration_prompt": "Inset beach scene: Owen kneeling beside a wooden pier, uncovering a brass ring in wet sand.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "That morning, a cool mist hung over the harbor. Near the old wooden pier, Owen noticed a small brass ring half-buried in the damp sand. He knelt down and brushed away the shells carefully."
+      }
+    },
+    {
+      "pdf_page_index": 5,
+      "printed_page_number": 3,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_UPPER",
+      "illustration_prompt": "Inset close-up: Nora and Owen examining an old brass pocket compass.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "\"Look at this!\" called Owen. Attached to the ring was a heavy pocket compass with a cracked glass face. Even though it was salt-stained, the needle still spun smoothly and pointed north."
+      }
+    },
+    {
+      "pdf_page_index": 6,
+      "printed_page_number": 4,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_UPPER",
+      "illustration_prompt": "Inset bay view: The back of the compass held up with the distant lighthouse in view.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "On the back of the compass case, someone had engraved three neat initials and a tiny lighthouse. Nora looked across the bay toward Harbor Point, where the old white lighthouse stood silent."
+      }
+    },
+    {
+      "pdf_page_index": 7,
+      "printed_page_number": 5,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_UPPER",
+      "illustration_prompt": "Inset boathouse: Captain Cho smiling as he inspects the engraved brass compass.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "They walked up to Captain Cho's boat shed to ask if anyone had lost a compass. Captain Cho adjusted his glasses, turned the compass over in his weathered hands, and smiled warmly."
+      }
+    },
+    {
+      "pdf_page_index": 8,
+      "printed_page_number": 6,
+      "page_role": "story_page",
+      "layout_template_id": "STORY_PAGE_UPPER",
+      "illustration_prompt": "Inset harbor deck: Nora and Owen ringing the gleaming harbor bell in bright morning sun.",
+      "illustration_asset_path": null,
+      "slots": {
+        "story_caption": "\"This belonged to my grandfather sixty years ago,\" said Captain Cho. \"He dropped it during a winter gale.\" To thank them, he let Nora and Owen ring the brass harbor bell as the mist cleared."
+      }
+    },
+    {
+      "pdf_page_index": 9,
+      "printed_page_number": null,
+      "page_role": "after_reading",
+      "layout_template_id": "AFTER_READING_STANDARD",
+      "illustration_prompt": null,
+      "illustration_asset_path": null,
+      "slots": {
+        "comprehension_questions": "AFTER READING\n• What clue on the compass helped Nora think of Harbor Point? (Page 4.)\n• How had the compass been lost sixty years earlier? (Page 6.)\n• Why do you think Captain Cho felt so grateful?",
+        "copyright_notice": "Text © Hana Park 2026\nIllustrations © Studio Sunbeam 2026\nIndependent Blueprint Pilot Edition (Upper-Stage Format Demo)\n\nAll rights reserved.",
+        "followup_activity": "TEACHERS & PARENTS:\nWrite a short paragraph from Captain Cho's grandfather's diary about the winter gale."
+      }
+    },
+    {
+      "pdf_page_index": 10,
+      "printed_page_number": null,
+      "page_role": "end_matter",
+      "layout_template_id": "END_MATTER_STANDARD",
+      "illustration_prompt": null,
+      "illustration_asset_path": null,
+      "slots": {
+        "series_brand": "Sunbeam Readers",
+        "stage_badge": "Stage 6",
+        "book_band": "Book Band 6 Orange",
+        "book_title": "The Compass of Tide Cove",
+        "book_summary": "A salt-stained brass compass leads Nora and Owen to a sixty-year-old harbor mystery.",
+        "vocabulary_list": "Sunbeam Stage 6\nUpper Readers\n\nThe Compass of Tide Cove\nSignals from the Ridge\nThe Clocktower Map\nLanterns on the River",
+        "publisher_mark": "SUNBEAM LEARNING PRESS\nIndependent Format Reproduction Pilot · Stage 6–8 Format (464.4 × 611.5 pt)"
+      }
+    }
+  ]
+}

@@ -55,7 +55,8 @@
         <ul style="margin:0;padding-left:20px;line-height:1.9;font-size:13.5px;">
           <li><strong>Stage별 실측 판형 유지:</strong> 모든 Stage에 A4를 일괄 적용하지 않고, 확인된 6개 판형 그룹(<code>475.7×543.6</code>, <code>472.8×546.5</code>, <code>472.8×543.6</code>, <code>464.4×611.5</code>, 워크북 <code>595×842 pt</code>)을 분리 적용합니다.</li>
           <li><strong>페이지 인덱스 분리:</strong> 물리적 <code>pdf_page_index</code>(1..N)와 이야기 본문 인쇄 번호 <code>printed_page_number</code>(표지·안내·후속활동·마지막 페이지는 <code>null</code>)를 반드시 분리합니다.</li>
-          <li><strong>표준 페이지 역할 시퀀스:</strong> <code>cover</code>(1p) → <code>reading_guide</code>(1p) → <code>story_page</code>(8 / 12 / 16 / 24 / 32p) → <code>after_reading</code>(1p) → <code>end_matter</code>(1p).</li>
+          <li><strong>표지·읽기 안내·뒷표지 실측 구조:</strong> 표지는 풀블리드 삽화 + 좌상단 세로 브랜드 탭 + 상단 디스플레이 제목 오버레이 + 하단 Stage 컬러 크레딧 띠 구성이며, 읽기 안내(2p)는 비대칭 2단, 뒷표지는 우측 Stage·Book Band·시리즈 목록 사이드바 + 하단 네이비 풀폭 푸터 구조입니다.</li>
+          <li><strong>Stage 1+–5 vs Stage 6–8 판형·폰트 전환:</strong> Stage 1+–5는 상단 풀블리드 삽화 + 아동용 기하학적 산세리프(단층 <code>a</code>) 좌측 정렬을 사용하고, Stage 6–8은 사방 여백이 있는 인셋(inset) 삽화 + 클래식 북 세리프(Book Serif, 첫 줄 들여쓰기 22pt)로 전환됩니다. 페이지 번호는 전 Stage에서 홀수(우하단)/짝수(좌하단) 바깥쪽 모서리에 교차 배치됩니다.</li>
           <li><strong>고정 슬롯 &amp; 오버플로 차단:</strong> 텍스트가 슬롯의 최대 단어 수·줄 수·높이를 초과하면 글꼴 크기를 자동 축소하거나 페이지를 늘리지 않고 오류를 발생시켜 문장을 재작성합니다.</li>
           <li><strong>저작권 및 독립 창작:</strong> 이 공개 레퍼런스는 판형·구조·편집 규칙과 100% 독립 창작 파일럿만 포함하며, 제3자 저작권 원문·스캔 이미지·캐릭터·로고를 포함하지 않습니다.</li>
         </ul>
@@ -105,8 +106,9 @@
       </p>
       <div class="controls">
         <select id="pilot-select">
-          <option value="NEW_S1P_PILOT_001_MINA_AND_THE_RED_KITE">Stage 1+ (12p · 475.7×543.6 pt) — Mina and the Red Kite</option>
-          <option value="NEW_S4_PILOT_001_THE_LANTERN_IN_THE_ATTIC">Stage 4 (20p · 472.8×543.6 pt) — The Lantern in the Attic</option>
+          <option value="NEW_S1P_PILOT_001_MINA_AND_THE_RED_KITE">Stage 1+ (12p · 475.7×543.6 pt · 풀블리드+산세리프) — Mina and the Red Kite</option>
+          <option value="NEW_S4_PILOT_001_THE_LANTERN_IN_THE_ATTIC">Stage 4 (20p · 472.8×543.6 pt · 풀블리드+중급 산세리프) — The Lantern in the Attic</option>
+          <option value="NEW_S6_PILOT_001_THE_COMPASS_OF_TIDE_COVE">Stage 6 (10p 데모 · 464.4×611.5 pt · 인셋+북 세리프) — The Compass of Tide Cove</option>
         </select>
         <a id="pilot-pdf-btn" class="btn btn-primary" target="_blank">렌더링된 PDF 열기</a>
         <a id="pilot-json-btn" class="btn" target="_blank">도서 콘텐츠 JSON 보기</a>
