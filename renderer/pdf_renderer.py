@@ -272,9 +272,9 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
             for bw in brand_words[:2]:
                 c.drawCentredString(tx + tw * 0.5, by, bw)
                 by -= 9.5
-            # Stage label in bottom band
-            c.setFillColor(colors.white)
-            c.setFont(fn_b, 8.5)
+            # Stage label in bottom band (IKEA Yellow text on IKEA Blue band)
+            c.setFillColor(hex_c(palette.get("ikea_yellow", "#FFDB00")))
+            c.setFont(fn_b, 8.8)
             c.drawCentredString(tx + tw * 0.5, ty + th * 0.10, str(slots_data.get("stage_badge", "")))
             c.restoreState()
 
@@ -290,19 +290,21 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
                     t_style["line_height_pt"], rx, ry, rw, rh, 4, "center", hex_c(t_style["color"]), v_center=True
                 )
 
-            # 4. Full-width bottom Stage-colored credit strip
+            # 4. Full-width bottom IKEA Blue credit strip with IKEA Yellow top hairline
             cred_spec = tpl["slots"]["author_credit"]
             c_style = styles[cred_spec["style_id"]]
             cx, cy, cw, ch = norm_to_rl_rect(cred_spec["bbox_normalized"], page_w, page_h)
             c.saveState()
             c.setFillColor(accent_color)
             c.rect(cx, cy, cw, ch, stroke=0, fill=1)
+            c.setFillColor(hex_c(palette.get("ikea_yellow", "#FFDB00")))
+            c.rect(cx, cy + ch - 3, cw, 3, stroke=0, fill=1)
             lines, errs = check_and_wrap(cred_spec, slots_data.get("author_credit"), c_style, cw - 20, ch, pdf_idx)
             all_errors.extend(errs)
             if not errs:
                 render_wrapped_lines(
                     c, lines, resolve_font(c_style["substitute_font"]), c_style["size_pt"],
-                    c_style["line_height_pt"], cx, cy, cw, ch, 4, "center", colors.white, v_center=True
+                    c_style["line_height_pt"], cx, cy, cw, ch - 2, 4, "center", colors.white, v_center=True
                 )
             c.restoreState()
 
@@ -342,11 +344,11 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
                         st["line_height_pt"], rx, ry, rw, rh, 12, "left", hex_c(st["color"])
                     )
                 if skey == "during_reading":
-                    # Dark charcoal callout pill at bottom of right column
+                    # IKEA Yellow callout pill with Deep Blue text at bottom of right column
                     c.saveState()
-                    c.setFillColor(hex_c(palette["guide_callout_pill_bg"]))
+                    c.setFillColor(hex_c(palette.get("guide_callout_pill_bg", "#FFDB00")))
                     c.roundRect(rx + 10, ry + 10, rw - 20, 30, 8, stroke=0, fill=1)
-                    c.setFillColor(colors.white)
+                    c.setFillColor(hex_c(palette.get("guide_callout_pill_ink", "#003E75")))
                     c.setFont(resolve_font("TrebuchetMS-Bold"), 8)
                     c.drawCentredString(rx + rw / 2.0, ry + 26, "See the inside back cover")
                     c.drawCentredString(rx + rw / 2.0, ry + 16, "for more ideas.")
@@ -416,16 +418,16 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
                     c, lines, resolve_font(cp_st["substitute_font"]), cp_st["size_pt"],
                     cp_st["line_height_pt"], cx, cy, cw, ch, 2, "left", hex_c(cp_st["color"])
                 )
-            # 3. Bottom-right soft warm-gray dashed-border circular/rounded info badge
+            # 3. Bottom-right IKEA Yellow-soft dashed-border badge with IKEA Blue dashed stroke
             fb_spec = tpl["slots"]["followup_activity"]
             fb_st = styles[fb_spec["style_id"]]
             fx, fy, fw, fh = norm_to_rl_rect(fb_spec["bbox_normalized"], page_w, page_h)
             c.saveState()
-            c.setFillColor(hex_c(palette["after_reading_badge_bg"]))
-            c.setStrokeColor(hex_c("#9CA3AF"))
-            c.setLineWidth(2.2)
+            c.setFillColor(hex_c(palette.get("after_reading_badge_bg", "#FFFBE0")))
+            c.setStrokeColor(hex_c(palette.get("after_reading_badge_border", "#0058A3")))
+            c.setLineWidth(2.0)
             c.setDash(6, 4)
-            c.roundRect(fx, fy, fw, fh, 26, stroke=1, fill=1)
+            c.roundRect(fx, fy, fw, fh, 24, stroke=1, fill=1)
             c.restoreState()
             lines, errs = check_and_wrap(fb_spec, slots_data.get("followup_activity"), fb_st, fw - 26, fh - 16, pdf_idx)
             all_errors.extend(errs)
@@ -463,13 +465,13 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
             c.drawString(stx + 14, sty + 16, str(slots_data.get("stage_badge", "")))
             c.restoreState()
 
-            # 3. Right sidebar: Book Band pill
+            # 3. Right sidebar: IKEA Yellow Book Band pill with Deep Blue text
             bb_spec = tpl["slots"]["book_band"]
             bx, by, bw, bh = norm_to_rl_rect(bb_spec["bbox_normalized"], page_w, page_h)
             c.saveState()
-            c.setFillColor(hex_c(palette["book_band_pink"]))
+            c.setFillColor(hex_c(palette.get("book_band_pill_bg", "#FFDB00")))
             c.roundRect(bx, by, bw + 12, bh, 14, stroke=0, fill=1)
-            c.setFillColor(colors.white)
+            c.setFillColor(hex_c(palette.get("book_band_pill_ink", "#003E75")))
             c.setFont(resolve_font("TrebuchetMS-Bold"), 9.5)
             c.drawString(bx + 14, by + bh * 0.34, str(slots_data.get("book_band", "Guided Reading Band")))
             c.restoreState()
@@ -516,19 +518,21 @@ def render_book(book_json_path: Path, out_pdf_path: Path = None, export_previews
                 )
             c.restoreState()
 
-            # 7. Full-width dark navy bottom footer bar
+            # 7. Full-width Deep IKEA Blue bottom footer bar with IKEA Yellow top accent stripe
             pf_spec = tpl["slots"]["publisher_mark"]
             pf_st = styles[pf_spec["style_id"]]
             px, py, pw, ph = norm_to_rl_rect(pf_spec["bbox_normalized"], page_w, page_h)
             c.saveState()
-            c.setFillColor(hex_c(palette["back_cover_navy_footer"]))
+            c.setFillColor(hex_c(palette.get("back_cover_navy_footer", "#003E75")))
             c.rect(px, py, pw, ph, stroke=0, fill=1)
-            lines, errs = check_and_wrap(pf_spec, slots_data.get("publisher_mark"), pf_st, pw - 40, ph - 14, pdf_idx)
+            c.setFillColor(hex_c(palette.get("ikea_yellow", "#FFDB00")))
+            c.rect(px, py + ph - 3.5, pw, 3.5, stroke=0, fill=1)
+            lines, errs = check_and_wrap(pf_spec, slots_data.get("publisher_mark"), pf_st, pw - 40, ph - 16, pdf_idx)
             all_errors.extend(errs)
             if not errs:
                 render_wrapped_lines(
                     c, lines, resolve_font(pf_st["substitute_font"]), 9.5,
-                    13.5, px + 20, py, pw - 40, ph, 14, "left", colors.white, v_center=True
+                    13.5, px + 20, py, pw - 40, ph - 2, 14, "left", colors.white, v_center=True
                 )
             c.restoreState()
 
