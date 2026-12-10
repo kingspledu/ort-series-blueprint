@@ -1,0 +1,39 @@
+{
+  "schema_version": "2.1",
+  "brand": "Dugongbooks Readers",
+  "generated_at": "2026-12-10T12:21:58.607932+00:00",
+  "style_track": "british_ink_and_watercolor",
+  "style_core": "Classic British children's picture book illustration, hand-drawn fine dark sepia-black dip-pen ink outlines with light sketchy hatching, warm transparent watercolor and gentle gouache washes on textured cream cold-press watercolor paper, friendly expressive dot-eye character faces with subtle rosy cheeks, clear storytelling composition, bright natural daylight palette. Strictly traditional hand-painted ink-and-watercolor storybook illustration ONLY (NO photorealism, NO 3D CGI, NO anime, NO glossy digital airbrush, NO thick vector cartoon lines).",
+  "negative_tokens": [
+    "photorealistic",
+    "3D CGI",
+    "anime",
+    "glossy airbrush",
+    "thick black cartoon outlines",
+    "text",
+    "letters",
+    "watermarks"
+  ],
+  "stage_composition_rules": {
+    "STAGE_1_PLUS_TO_5": {
+      "bleed_mode": "full_bleed_top",
+      "height_ratio": "76% to 80% of page height",
+      "body_font": "Didact Gothic (single-story a)"
+    },
+    "STAGE_6_TO_8": {
+      "bleed_mode": "inset_margined",
+      "bbox_normalized": [
+        0.05,
+        0.05,
+        0.935,
+        0.66
+      ],
+      "body_font": "EB Garamond (22pt first-line indent)"
+    }
+  },
+  "canvas_watermark_isolation": {
+    "aspect_ratio": "16:9",
+    "artwork_zone": "left 86% (2x2 grid or single plate)",
+    "watermark_margin": "right 14% solid #FFFFFF (auto-trimmed via Pillow)"
+  }
+}

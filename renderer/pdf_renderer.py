@@ -35,6 +35,8 @@ LOCAL_FONTS_DIR = PROJECT_DIR / "assets/fonts"
 
 FONT_MAP = {
     "Ribeye": LOCAL_FONTS_DIR / "Ribeye-Regular.ttf",
+    "DidactGothic": LOCAL_FONTS_DIR / "DidactGothic-Regular.ttf",
+    "EBGaramond": LOCAL_FONTS_DIR / "EBGaramond-Regular.ttf",
     "Slackey": LOCAL_FONTS_DIR / "Slackey-Regular.ttf",
     "FreckleFace": LOCAL_FONTS_DIR / "FreckleFace-Regular.ttf",
     "LondrinaSolid": LOCAL_FONTS_DIR / "LondrinaSolid-Black.ttf",
@@ -116,7 +118,21 @@ def draw_illustration_area(c, rect, prompt_text, asset_path, bleed_mode, scene_t
     x, y, w, h = rect
     c.saveState()
     if asset_path and Path(asset_path).exists():
-        c.drawImage(str(asset_path), x, y, width=w, height=h, preserveAspectRatio=True, anchor="c")
+        # Clip cleanly to slot rect and cover-fill for full-bleed / fit for inset
+        p_clip = c.beginPath()
+        p_clip.rect(x, y, w, h)
+        c.clipPath(p_clip, stroke=0, fill=0)
+        if bleed_mode in ("full_bleed", "full_bleed_top"):
+            from PIL import Image as PILImage
+            with PILImage.open(asset_path) as im:
+                iw, ih = im.size
+            scale = max(w / iw, h / ih)
+            dw, dh = iw * scale, ih * scale
+            dx = x + (w - dw) / 2.0
+            dy = y + (h - dh) / 2.0
+            c.drawImage(str(asset_path), dx, dy, width=dw, height=dh)
+        else:
+            c.drawImage(str(asset_path), x, y, width=w, height=h, preserveAspectRatio=True, anchor="c")
     else:
         # Clean, soft storybook-toned full-bleed or inset illustration placeholder (NO loud colored frame!)
         c.setFillColor(hex_c("#DCEEFB") if bleed_mode == "full_bleed" else hex_c("#EDF5F0"))
